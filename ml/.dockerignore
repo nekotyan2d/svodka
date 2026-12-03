@@ -3,3 +3,5 @@
 !worker/
 !worker/*.py
 !worker/requirements.txt
+!embeddings/
+!embeddings/*.py

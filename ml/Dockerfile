@@ -18,6 +18,7 @@ RUN groupadd --gid 10001 svodka \
     && useradd --uid 10001 --gid 10001 --create-home svodka
 
 COPY worker/*.py ./ml/worker/
+COPY embeddings/*.py ./ml/embeddings/
 
 USER svodka
 STOPSIGNAL SIGINT

@@ -3,7 +3,10 @@ import unittest
 from pathlib import Path
 from uuid import uuid4
 
+from ml.embeddings.__main__ import store_embedding
+from ml.embeddings.encoder import DIMENSIONS, VERSION
 from ml.worker import service as news_worker
+from ml.worker import queue
 from ml.worker.entities import EntityExtractor
 from ml.worker.paths import MODEL_DIR
 from psycopg2 import connect, sql
@@ -162,3 +165,23 @@ class QueueTests(unittest.TestCase):
         self.assertFalse(news_worker.finish(self.connection, job, {}))
         self.assertEqual(self.query("SELECT status FROM processing_jobs WHERE id = %s", (job_id,)),
                          [("superseded",)])
+
+    def test_embeddings_and_categories_claim_independent_jobs(self):
+        if not self.query("SELECT 1 FROM pg_available_extensions WHERE name = 'vector'"):
+            self.skipTest("PostgreSQL requires pgvector for the embedding migration")
+        migration = Path(__file__).resolve().parents[1] / "sql/002_article_embeddings.sql"
+        self.query(migration.read_text(encoding="utf-8"))
+        article_id, classification_job_id = self.enqueue()
+        self.query("""
+            INSERT INTO processing_jobs(article_id, article_revision, pipeline_version)
+            VALUES (%s, 1, %s)
+        """, (article_id, VERSION))
+        job = queue.claim(self.connection, VERSION)
+        self.assertNotEqual(job["id"], classification_job_id)
+        self.assertTrue(queue.finish(self.connection, job, [1.0] + [0.0] * (DIMENSIONS - 1), store_embedding))
+        self.assertEqual(self.query("SELECT status FROM processing_jobs WHERE id = %s", (classification_job_id,)),
+                         [("pending",)])
+        self.assertEqual(self.query("SELECT article_id, public.vector_dims(embedding) FROM current_article_embedding"),
+                         [(article_id, DIMENSIONS)])
+        self.query("UPDATE articles SET content_revision = 2 WHERE id = %s", (article_id,))
+        self.assertEqual(self.query("SELECT article_id FROM current_article_embedding"), [])

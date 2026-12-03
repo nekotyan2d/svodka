@@ -13,4 +13,5 @@ __pycache__/
 # Model weights and generated artifacts
 *.safetensors
 /worker/assets/geonames.jsonl.gz
+/embeddings/assets/
 /training/runs/

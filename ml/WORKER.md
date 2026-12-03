@@ -10,6 +10,7 @@
 | `worker/assets/` | Активная модель в `model/` и готовый снимок GeoNames |
 | `worker/requirements.txt` | Зависимости воркера. Локальная установка в `worker/.deps/` также поддерживается |
 | `training/` | Скрипты, датасеты, исходные чекпойнты и отчёты модели |
+| `embeddings/` | Отдельный воркер векторизации и его локальная модель |
 | `sql/` и `tests/` | Миграция PostgreSQL и проверки воркера |
 
 Шаги обучения описаны отдельно. [Инструкция по обучению](training/README.md)
@@ -67,6 +68,31 @@ ON CONFLICT (article_id, article_revision, pipeline_version) DO NOTHING;
 При изменении заголовка или описания Go увеличивает `articles.content_revision` и добавляет задачу для новой ревизии в той же транзакции. Воркер резервирует задачу на 120 секунд. При временной ошибке он откладывает повторную попытку. После исчерпания попыток задача получает статус `failed` с причиной в `last_error`. Запись результата и завершение задачи проходят в одной транзакции.
 
 Лента читает статьи сразу после их сохранения. Чтобы получить метки, используйте `LEFT JOIN current_article_enrichment` по `article_id` с условием по активному `pipeline_version` в `ON`. Представление показывает только результаты для актуальной редакции. Пустой объект категорий означает, что обработка завершилась и ни одна метка не достигла порога.
+
+## Воркер эмбеддингов
+
+Эмбеддинги рассчитываются в отдельном процессе `ml.embeddings`. На вход идут заголовок и RSS-описание. Вектор из 384 чисел сохраняется в PostgreSQL с расширением pgvector. Используется `multilingual-e5-small` с зафиксированной версией. [Модель](https://huggingface.co/intfloat/multilingual-e5-small) · [Миграция](sql/002_article_embeddings.sql)
+
+```powershell
+python -X utf8 -m ml.embeddings --download-model
+python -X utf8 -m ml.embeddings --print-version
+psql $env:DATABASE_URL -v ON_ERROR_STOP=1 -f ml/sql/002_article_embeddings.sql
+python -X utf8 -m ml.embeddings
+```
+
+Для старта нужна применённая миграция `001_news_worker.sql`. Модель хранится в `ml/embeddings/assets/model/`. Локальный прогон можно сделать с `--title` и `--description`. Флаг `--once` обрабатывает максимум одну задачу.
+
+В Docker используется тот же образ. Запустите второй контейнер с отдельной точкой входа и каталогом модели.
+
+```powershell
+$assets = (Resolve-Path ml/embeddings/assets).Path
+$mount = "type=bind,source=$assets,target=/app/ml/embeddings/assets,readonly"
+docker run --rm --env-file .env --mount $mount --entrypoint python svodka-worker -m ml.embeddings
+```
+
+Go добавляет вторую строку в `processing_jobs` при сохранении статьи или изменении текста. Для неё использует версию из `ml.embeddings --print-version` и тот же ключ дедупликации. Оба процесса выбирают задачи своей версии. Для уже сохранённых статей Go может поставить задачи эмбеддингов на их текущие редакции с `ON CONFLICT DO NOTHING`.
+
+Go читает `current_article_embedding` с фильтром по активному `pipeline_version`. Для сравнения статей берите векторы одной версии и сортируйте по косинусному расстоянию `embedding <=> $1::vector`. Порог похожести подбирается на размеченных парах новостей.
 
 ## География
 
