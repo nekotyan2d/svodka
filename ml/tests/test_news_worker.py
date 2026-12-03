@@ -1,0 +1,164 @@
+import os
+import unittest
+from pathlib import Path
+from uuid import uuid4
+
+from ml.worker import service as news_worker
+from ml.worker.entities import EntityExtractor
+from ml.worker.paths import MODEL_DIR
+from psycopg2 import connect, sql
+
+
+class GeographyTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.extract = EntityExtractor()
+
+    def test_event_and_mention_have_separate_roles(self):
+        result = self.extract("В Москве сообщили о пожаре в Минске", "")
+        self.assertEqual(result["event_country_codes"], ["BY"])
+        self.assertEqual([place["role"] for place in result["locations"]], ["mention", "event"])
+
+    def test_offset_and_normalized_name(self):
+        title = "Яндекс открыл офис в Минске"
+        result = self.extract(title, "")
+        self.assertEqual([entity["kind"] for entity in result["entities"]], ["organization", "location"])
+        for entity in result["entities"]:
+            self.assertEqual(title[entity["start"]:entity["end"]], entity["text"])
+        self.assertEqual(result["entities"][-1]["normalized"], "Минск")
+
+    def test_ambiguous_place_needs_a_qualifier(self):
+        resolve = self.extract.gazetteer.resolve
+        self.assertEqual(resolve("Париже", "Париж", "")["resolution"], "ambiguous")
+        self.assertEqual(resolve("Париже", "Париж", " (Франция)")["geonames_id"], 2988507)
+        self.assertIsNone(resolve("Минске", "Минск", " (Франция)")["country_code"])
+
+    def test_country_and_city(self):
+        result = self.extract("В Нижнем Новгороде открылась выставка", "В Беларуси прошёл фестиваль.")
+        self.assertEqual(result["event_country_codes"], ["BY", "RU"])
+
+    def test_expanded_snapshot_resolves_regions_and_small_settlements(self):
+        examples = (
+            ("В Московской области открылся новый музей", "RU", "ADM1"),
+            ("В Приморском крае открылась выставка", "RU", "ADM1"),
+            ("В Баварии открылся новый музей", "DE", "ADM1"),
+            ("В посёлке Териберка прошёл фестиваль", "RU", "PPL"),
+            ("Масштабную модернизацию больницы провели в Хабаровском крае", "RU", "ADM1"),
+        )
+        for title, country, feature_code in examples:
+            with self.subTest(title=title):
+                result = self.extract(title, "")
+                self.assertEqual(result["event_country_codes"], [country])
+                self.assertEqual(result["locations"][0]["feature_code"], feature_code)
+
+    def test_small_homonym_can_override_capital_with_explicit_context(self):
+        resolve = self.extract.gazetteer.resolve
+        self.assertEqual(resolve("Минске", "Минск", "")["geonames_id"], 625144)
+        self.assertEqual(resolve("Минске", "Минск", " (Россия)")["geonames_id"], 1498696)
+        self.assertEqual(resolve("Минске", "Минск", "", rural=True)["geonames_id"], 1498696)
+
+
+@unittest.skipUnless(os.environ.get("WORKER_TEST_DSN"), "set WORKER_TEST_DSN for PostgreSQL tests")
+class QueueTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.dsn = os.environ["WORKER_TEST_DSN"]
+        cls.analyze = news_worker.Analyzer(MODEL_DIR)
+        cls.version = cls.analyze.version
+
+    def setUp(self):
+        self.schema = "worker_test_" + uuid4().hex
+        self.connection = connect(self.dsn)
+        self.addCleanup(self.connection.close)
+        with self.connection.cursor() as cur:
+            cur.execute(sql.SQL("CREATE SCHEMA {}").format(sql.Identifier(self.schema)))
+        self.connection.commit()
+        self.addCleanup(self.drop_schema)
+        self.set_search_path(self.connection)
+        migration = Path(__file__).resolve().parents[1] / "sql/001_news_worker.sql"
+        with self.connection.cursor() as cur:
+            cur.execute(migration.read_text(encoding="utf-8"))
+        self.connection.commit()
+
+    def set_search_path(self, conn):
+        with conn, conn.cursor() as cur:
+            cur.execute(sql.SQL("SET search_path TO {}").format(sql.Identifier(self.schema)))
+
+    def drop_schema(self):
+        self.connection.rollback()
+        with self.connection, self.connection.cursor() as cur:
+            cur.execute(sql.SQL("DROP SCHEMA {} CASCADE").format(sql.Identifier(self.schema)))
+
+    def query(self, query, args=()):
+        with self.connection, self.connection.cursor() as cur:
+            cur.execute(query, args)
+            return cur.fetchall() if cur.description else None
+
+    def enqueue(self, max_attempts=3):
+        with self.connection, self.connection.cursor() as cur:
+            cur.execute("INSERT INTO articles(title) VALUES ('Яндекс открыл офис в Минске') RETURNING id")
+            article_id, = cur.fetchone()
+            cur.execute("""
+                INSERT INTO processing_jobs(article_id, article_revision, pipeline_version, max_attempts)
+                VALUES (%s, 1, %s, %s) RETURNING id
+            """, (article_id, self.version, max_attempts))
+            job_id, = cur.fetchone()
+        return article_id, job_id
+
+    def test_real_model_saves_enrichment_and_hides_stale_revision(self):
+        article_id, job_id = self.enqueue()
+        self.assertTrue(news_worker.process_one(self.connection, type(self).analyze))
+        rows = self.query("""
+            SELECT categories, entities, locations, event_country_codes
+            FROM current_article_enrichment WHERE job_id = %s
+        """, (job_id,))
+        ((categories, entities, locations, countries),) = rows
+        self.assertIn("business", categories)
+        self.assertEqual(entities[0]["text"], "Яндекс")
+        self.assertEqual(locations[0]["geonames_id"], 625144)
+        self.assertEqual(countries, ["BY"])
+        self.assertFalse(news_worker.process_one(self.connection, type(self).analyze))
+        self.query("UPDATE articles SET content_revision = 2 WHERE id = %s", (article_id,))
+        self.assertEqual(self.query("SELECT job_id FROM current_article_enrichment"), [])
+
+    def test_claim_skips_locked_job_and_fences_old_attempt(self):
+        _, job_id = self.enqueue()
+        _, next_job_id = self.enqueue()
+        locker = connect(self.dsn)
+        self.addCleanup(locker.close)
+        self.set_search_path(locker)
+        with locker.cursor() as cur:
+            cur.execute("SELECT id FROM processing_jobs WHERE id = %s FOR UPDATE", (job_id,))
+            self.assertEqual(news_worker.claim(self.connection, self.version)["id"], next_job_id)
+        locker.commit()
+
+        old = news_worker.claim(self.connection, self.version)
+        self.assertEqual(old["id"], job_id)
+        self.query("UPDATE processing_jobs SET lease_until = clock_timestamp() WHERE id = %s", (job_id,))
+        new = news_worker.claim(self.connection, self.version)
+        self.assertEqual(new["attempts"], old["attempts"] + 1)
+        result = dict(model_version="test", taxonomy_version="2", categories={}, entities=[],
+                      locations=[], event_country_codes=[])
+        self.assertFalse(news_worker.finish(self.connection, old, result))
+        self.assertTrue(news_worker.finish(self.connection, new, result))
+        self.assertIsNone(news_worker.claim(self.connection, self.version))
+        self.assertEqual(self.query("SELECT categories FROM current_article_enrichment"), [({},)])
+
+    def test_failures_back_off_and_end_after_final_attempt(self):
+        _, job_id = self.enqueue(max_attempts=2)
+        job = news_worker.claim(self.connection, self.version)
+        news_worker.fail(self.connection, job, ValueError("invalid input"))
+        self.assertIsNone(news_worker.claim(self.connection, self.version))
+        self.query("UPDATE processing_jobs SET available_at = clock_timestamp() WHERE id = %s", (job_id,))
+        job = news_worker.claim(self.connection, self.version)
+        news_worker.fail(self.connection, job, ValueError("invalid input"))
+        self.assertEqual(self.query("SELECT status, last_error FROM processing_jobs"),
+                         [("failed", "ValueError: invalid input")])
+
+    def test_edit_during_processing_supersedes_job(self):
+        article_id, job_id = self.enqueue()
+        job = news_worker.claim(self.connection, self.version)
+        self.query("UPDATE articles SET content_revision = 2 WHERE id = %s", (article_id,))
+        self.assertFalse(news_worker.finish(self.connection, job, {}))
+        self.assertEqual(self.query("SELECT status FROM processing_jobs WHERE id = %s", (job_id,)),
+                         [("superseded",)])

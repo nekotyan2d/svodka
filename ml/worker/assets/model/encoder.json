@@ -1,0 +1,30 @@
+{
+  "labels": [
+    "politics",
+    "society",
+    "business",
+    "science",
+    "technology",
+    "sport",
+    "entertainment",
+    "health"
+  ],
+  "thresholds": [
+    0.4749999999999999,
+    0.6749999999999998,
+    0.475,
+    0.42499999999999993,
+    0.3,
+    0.29999999999999993,
+    0.32499999999999996,
+    0.32499999999999996
+  ],
+  "model_version": "rubert-base-2026-12-03-multilabel",
+  "taxonomy_version": "2",
+  "max_length": 128,
+  "learning_rate": 6e-06,
+  "seed": 741,
+  "epoch": 4,
+  "multi_weight": 1.4,
+  "validation_score": 0.7937281971561347
+}

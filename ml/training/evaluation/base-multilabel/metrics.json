@@ -1,0 +1,588 @@
+{
+  "train": 1100,
+  "train_multilabel": 224,
+  "validation_sizes": [
+    322,
+    123,
+    46
+  ],
+  "validation_baseline": 0.7347018501001403,
+  "validation_recalibrated": 0.778850255207166,
+  "candidates": [
+    {
+      "epoch": 1,
+      "multi_weight": 1.4,
+      "validation_score": 0.7712373555861127
+    },
+    {
+      "epoch": 2,
+      "multi_weight": 1.4,
+      "validation_score": 0.7844287756337524
+    },
+    {
+      "epoch": 3,
+      "multi_weight": 1.4,
+      "validation_score": 0.7850560665695454
+    },
+    {
+      "epoch": 4,
+      "multi_weight": 1.4,
+      "validation_score": 0.7937281971561347
+    },
+    {
+      "epoch": 1,
+      "multi_weight": 2.0,
+      "validation_score": 0.7764514346717051
+    },
+    {
+      "epoch": 2,
+      "multi_weight": 2.0,
+      "validation_score": 0.7862603538137648
+    },
+    {
+      "epoch": 3,
+      "multi_weight": 2.0,
+      "validation_score": 0.7836712064732138
+    },
+    {
+      "epoch": 4,
+      "multi_weight": 2.0,
+      "validation_score": 0.7835040605038236
+    }
+  ],
+  "tests": {
+    "fresh": {
+      "base": {
+        "n": 80,
+        "macro": 0.808402231303953,
+        "micro": 0.8252427184466019,
+        "classes": {
+          "politics": {
+            "precision": 0.9090909090909091,
+            "recall": 0.625,
+            "f1": 0.7407407407407407,
+            "support": 16
+          },
+          "society": {
+            "precision": 0.8888888888888888,
+            "recall": 0.6956521739130435,
+            "f1": 0.7804878048780488,
+            "support": 23
+          },
+          "business": {
+            "precision": 0.9285714285714286,
+            "recall": 0.8125,
+            "f1": 0.8666666666666667,
+            "support": 16
+          },
+          "science": {
+            "precision": 0.8823529411764706,
+            "recall": 0.8823529411764706,
+            "f1": 0.8823529411764706,
+            "support": 17
+          },
+          "technology": {
+            "precision": 0.7,
+            "recall": 0.7,
+            "f1": 0.7,
+            "support": 10
+          },
+          "sport": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 4
+          },
+          "entertainment": {
+            "precision": 0.6666666666666666,
+            "recall": 0.8,
+            "f1": 0.7272727272727273,
+            "support": 5
+          },
+          "health": {
+            "precision": 1.0,
+            "recall": 0.9411764705882353,
+            "f1": 0.9696969696969697,
+            "support": 17
+          }
+        },
+        "exact_match": 0.7125,
+        "multilabel_n": 28,
+        "multilabel_exact_match": 0.6071428571428571
+      },
+      "recalibrated": {
+        "n": 80,
+        "macro": 0.7927132318900612,
+        "micro": 0.8037383177570093,
+        "classes": {
+          "politics": {
+            "precision": 0.9,
+            "recall": 0.5625,
+            "f1": 0.6923076923076923,
+            "support": 16
+          },
+          "society": {
+            "precision": 0.8823529411764706,
+            "recall": 0.6521739130434783,
+            "f1": 0.75,
+            "support": 23
+          },
+          "business": {
+            "precision": 0.9285714285714286,
+            "recall": 0.8125,
+            "f1": 0.8666666666666667,
+            "support": 16
+          },
+          "science": {
+            "precision": 0.7083333333333334,
+            "recall": 1.0,
+            "f1": 0.8292682926829268,
+            "support": 17
+          },
+          "technology": {
+            "precision": 0.7272727272727273,
+            "recall": 0.8,
+            "f1": 0.7619047619047619,
+            "support": 10
+          },
+          "sport": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 4
+          },
+          "entertainment": {
+            "precision": 0.6666666666666666,
+            "recall": 0.8,
+            "f1": 0.7272727272727273,
+            "support": 5
+          },
+          "health": {
+            "precision": 0.8888888888888888,
+            "recall": 0.9411764705882353,
+            "f1": 0.9142857142857143,
+            "support": 17
+          }
+        },
+        "exact_match": 0.6375,
+        "multilabel_n": 28,
+        "multilabel_exact_match": 0.5714285714285714
+      },
+      "finetuned": {
+        "n": 80,
+        "macro": 0.8564735196404143,
+        "micro": 0.8663594470046083,
+        "classes": {
+          "politics": {
+            "precision": 0.8333333333333334,
+            "recall": 0.9375,
+            "f1": 0.8823529411764706,
+            "support": 16
+          },
+          "society": {
+            "precision": 0.95,
+            "recall": 0.8260869565217391,
+            "f1": 0.8837209302325582,
+            "support": 23
+          },
+          "business": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571,
+            "support": 16
+          },
+          "science": {
+            "precision": 0.7894736842105263,
+            "recall": 0.8823529411764706,
+            "f1": 0.8333333333333334,
+            "support": 17
+          },
+          "technology": {
+            "precision": 0.7272727272727273,
+            "recall": 0.8,
+            "f1": 0.7619047619047619,
+            "support": 10
+          },
+          "sport": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 4
+          },
+          "entertainment": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8888888888888888,
+            "support": 5
+          },
+          "health": {
+            "precision": 0.8947368421052632,
+            "recall": 1.0,
+            "f1": 0.9444444444444444,
+            "support": 17
+          }
+        },
+        "exact_match": 0.75,
+        "multilabel_n": 28,
+        "multilabel_exact_match": 0.6428571428571429
+      }
+    },
+    "fresh_mixed": {
+      "base": {
+        "n": 47,
+        "macro": 0.7312488596971356,
+        "micro": 0.7678571428571429,
+        "classes": {
+          "politics": {
+            "precision": 0.8571428571428571,
+            "recall": 0.75,
+            "f1": 0.8,
+            "support": 8
+          },
+          "society": {
+            "precision": 0.8333333333333334,
+            "recall": 0.6666666666666666,
+            "f1": 0.7407407407407407,
+            "support": 15
+          },
+          "business": {
+            "precision": 1.0,
+            "recall": 0.8125,
+            "f1": 0.896551724137931,
+            "support": 16
+          },
+          "science": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "support": 3
+          },
+          "technology": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "support": 6
+          },
+          "sport": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.8888888888888888,
+            "support": 4
+          },
+          "entertainment": {
+            "precision": 0.6,
+            "recall": 0.75,
+            "f1": 0.6666666666666666,
+            "support": 4
+          },
+          "health": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571,
+            "support": 4
+          }
+        },
+        "exact_match": 0.6808510638297872,
+        "multilabel_n": 14,
+        "multilabel_exact_match": 0.35714285714285715
+      },
+      "recalibrated": {
+        "n": 47,
+        "macro": 0.7769219366202125,
+        "micro": 0.7863247863247863,
+        "classes": {
+          "politics": {
+            "precision": 0.8571428571428571,
+            "recall": 0.75,
+            "f1": 0.8,
+            "support": 8
+          },
+          "society": {
+            "precision": 0.8333333333333334,
+            "recall": 0.6666666666666666,
+            "f1": 0.7407407407407407,
+            "support": 15
+          },
+          "business": {
+            "precision": 1.0,
+            "recall": 0.8125,
+            "f1": 0.896551724137931,
+            "support": 16
+          },
+          "science": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1": 0.8571428571428571,
+            "support": 3
+          },
+          "technology": {
+            "precision": 0.5714285714285714,
+            "recall": 0.6666666666666666,
+            "f1": 0.6153846153846154,
+            "support": 6
+          },
+          "sport": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.8888888888888888,
+            "support": 4
+          },
+          "entertainment": {
+            "precision": 0.6,
+            "recall": 0.75,
+            "f1": 0.6666666666666666,
+            "support": 4
+          },
+          "health": {
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75,
+            "support": 4
+          }
+        },
+        "exact_match": 0.6382978723404256,
+        "multilabel_n": 14,
+        "multilabel_exact_match": 0.35714285714285715
+      },
+      "finetuned": {
+        "n": 47,
+        "macro": 0.7638939763939764,
+        "micro": 0.7931034482758621,
+        "classes": {
+          "politics": {
+            "precision": 0.7,
+            "recall": 0.875,
+            "f1": 0.7777777777777778,
+            "support": 8
+          },
+          "society": {
+            "precision": 0.9166666666666666,
+            "recall": 0.7333333333333333,
+            "f1": 0.8148148148148148,
+            "support": 15
+          },
+          "business": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571,
+            "support": 16
+          },
+          "science": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "support": 3
+          },
+          "technology": {
+            "precision": 0.5714285714285714,
+            "recall": 0.6666666666666666,
+            "f1": 0.6153846153846154,
+            "support": 6
+          },
+          "sport": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.8888888888888888,
+            "support": 4
+          },
+          "entertainment": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571,
+            "support": 4
+          },
+          "health": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 4
+          }
+        },
+        "exact_match": 0.6808510638297872,
+        "multilabel_n": 14,
+        "multilabel_exact_match": 0.35714285714285715
+      }
+    },
+    "audit": {
+      "base": {
+        "n": 1000,
+        "macro": 0.8429078190313674,
+        "micro": 0.8422876949740035,
+        "classes": {
+          "politics": {
+            "precision": 0.8780487804878049,
+            "recall": 0.7152317880794702,
+            "f1": 0.7883211678832117,
+            "support": 151
+          },
+          "society": {
+            "precision": 0.8803418803418803,
+            "recall": 0.762962962962963,
+            "f1": 0.8174603174603174,
+            "support": 270
+          },
+          "business": {
+            "precision": 0.9214285714285714,
+            "recall": 0.8376623376623377,
+            "f1": 0.8775510204081632,
+            "support": 154
+          },
+          "science": {
+            "precision": 0.7340425531914894,
+            "recall": 0.7582417582417582,
+            "f1": 0.745945945945946,
+            "support": 91
+          },
+          "technology": {
+            "precision": 0.865,
+            "recall": 0.8917525773195877,
+            "f1": 0.8781725888324873,
+            "support": 194
+          },
+          "sport": {
+            "precision": 0.8352941176470589,
+            "recall": 0.9726027397260274,
+            "f1": 0.8987341772151899,
+            "support": 73
+          },
+          "entertainment": {
+            "precision": 0.838150289017341,
+            "recall": 0.8841463414634146,
+            "f1": 0.8605341246290801,
+            "support": 164
+          },
+          "health": {
+            "precision": 0.8765432098765432,
+            "recall": 0.8765432098765432,
+            "f1": 0.8765432098765432,
+            "support": 81
+          }
+        },
+        "exact_match": 0.721,
+        "multilabel_n": 194,
+        "multilabel_exact_match": 0.33505154639175255
+      },
+      "recalibrated": {
+        "n": 1000,
+        "macro": 0.8236971173783711,
+        "micro": 0.8240235195296094,
+        "classes": {
+          "politics": {
+            "precision": 0.8782608695652174,
+            "recall": 0.6688741721854304,
+            "f1": 0.7593984962406015,
+            "support": 151
+          },
+          "society": {
+            "precision": 0.8898678414096917,
+            "recall": 0.7481481481481481,
+            "f1": 0.8128772635814889,
+            "support": 270
+          },
+          "business": {
+            "precision": 0.9214285714285714,
+            "recall": 0.8376623376623377,
+            "f1": 0.8775510204081632,
+            "support": 154
+          },
+          "science": {
+            "precision": 0.515527950310559,
+            "recall": 0.9120879120879121,
+            "f1": 0.6587301587301587,
+            "support": 91
+          },
+          "technology": {
+            "precision": 0.8356807511737089,
+            "recall": 0.9175257731958762,
+            "f1": 0.8746928746928747,
+            "support": 194
+          },
+          "sport": {
+            "precision": 0.8352941176470589,
+            "recall": 0.9726027397260274,
+            "f1": 0.8987341772151899,
+            "support": 73
+          },
+          "entertainment": {
+            "precision": 0.838150289017341,
+            "recall": 0.8841463414634146,
+            "f1": 0.8605341246290801,
+            "support": 164
+          },
+          "health": {
+            "precision": 0.8089887640449438,
+            "recall": 0.8888888888888888,
+            "f1": 0.8470588235294118,
+            "support": 81
+          }
+        },
+        "exact_match": 0.686,
+        "multilabel_n": 194,
+        "multilabel_exact_match": 0.34536082474226804
+      },
+      "finetuned": {
+        "n": 1000,
+        "macro": 0.8496699663653068,
+        "micro": 0.850632911392405,
+        "classes": {
+          "politics": {
+            "precision": 0.8695652173913043,
+            "recall": 0.7947019867549668,
+            "f1": 0.8304498269896193,
+            "support": 151
+          },
+          "society": {
+            "precision": 0.8576923076923076,
+            "recall": 0.825925925925926,
+            "f1": 0.8415094339622642,
+            "support": 270
+          },
+          "business": {
+            "precision": 0.9020979020979021,
+            "recall": 0.8376623376623377,
+            "f1": 0.8686868686868687,
+            "support": 154
+          },
+          "science": {
+            "precision": 0.6635514018691588,
+            "recall": 0.7802197802197802,
+            "f1": 0.7171717171717171,
+            "support": 91
+          },
+          "technology": {
+            "precision": 0.8144796380090498,
+            "recall": 0.9278350515463918,
+            "f1": 0.8674698795180723,
+            "support": 194
+          },
+          "sport": {
+            "precision": 0.8554216867469879,
+            "recall": 0.9726027397260274,
+            "f1": 0.9102564102564102,
+            "support": 73
+          },
+          "entertainment": {
+            "precision": 0.9210526315789473,
+            "recall": 0.8536585365853658,
+            "f1": 0.8860759493670886,
+            "support": 164
+          },
+          "health": {
+            "precision": 0.8409090909090909,
+            "recall": 0.9135802469135802,
+            "f1": 0.8757396449704142,
+            "support": 81
+          }
+        },
+        "exact_match": 0.728,
+        "multilabel_n": 194,
+        "multilabel_exact_match": 0.3865979381443299
+      }
+    }
+  },
+  "cpu": {
+    "n": 64,
+    "p50_ms": 57.633100001112325,
+    "p95_ms": 110.21288999800163
+  }
+}

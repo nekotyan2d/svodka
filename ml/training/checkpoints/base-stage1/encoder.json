@@ -1,0 +1,31 @@
+{
+  "labels": [
+    "politics",
+    "society",
+    "business",
+    "science",
+    "technology",
+    "sport",
+    "entertainment",
+    "health"
+  ],
+  "thresholds": [
+    0.6999999999999998,
+    0.6499999999999999,
+    0.475,
+    0.7749999999999999,
+    0.575,
+    0.29999999999999993,
+    0.32499999999999996,
+    0.32499999999999996
+  ],
+  "epoch": 4,
+  "learning_rate": 2e-05,
+  "taxonomy_version": "2",
+  "max_length": 128,
+  "seed": 741,
+  "base": "ml\\rubert-base",
+  "model_version": "rubert-base-2026-12-02-v5",
+  "validation_macro_f1": 0.9047113103711109,
+  "base_revision": "5d5ff77c00c76b9304231b49567d102c8151f53e"
+}

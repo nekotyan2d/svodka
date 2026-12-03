@@ -1,0 +1,16 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+.deps/
+.cache/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+
+# Model weights and generated artifacts
+*.safetensors
+/worker/assets/geonames.jsonl.gz
+/training/runs/

@@ -1,0 +1,8 @@
+Babel==2.19.0
+geonamescache==3.0.2
+navec==0.10.0
+psycopg2-binary==2.9.13
+pymorphy3==2.0.6
+pymorphy3-dicts-ru==2.4.417150.4580142
+razdel==0.5.0
+slovnet==0.6.0

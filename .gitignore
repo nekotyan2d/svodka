@@ -1,0 +1,9 @@
+# Local configuration
+.env
+.env.*
+!.env.example
+*.log
+
+# Desktop files
+.DS_Store
+Thumbs.db
