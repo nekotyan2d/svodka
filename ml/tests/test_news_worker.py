@@ -5,6 +5,8 @@ from uuid import uuid4
 
 from ml.embeddings.__main__ import store_embedding
 from ml.embeddings.encoder import DIMENSIONS, VERSION
+from ml.quality.__main__ import store_quality
+from ml.quality.scorer import QualityScorer
 from ml.worker import service as news_worker
 from ml.worker import queue
 from ml.worker.entities import EntityExtractor
@@ -185,3 +187,29 @@ class QueueTests(unittest.TestCase):
                          [(article_id, DIMENSIONS)])
         self.query("UPDATE articles SET content_revision = 2 WHERE id = %s", (article_id,))
         self.assertEqual(self.query("SELECT article_id FROM current_article_embedding"), [])
+
+    def test_quality_keeps_its_own_result_for_the_current_revision(self):
+        migration = Path(__file__).resolve().parents[1] / "sql/003_article_quality.sql"
+        self.query(migration.read_text(encoding="utf-8"))
+        article_id, classification_job_id = self.enqueue()
+        self.query("UPDATE articles SET title = %s WHERE id = %s",
+                   ("Вы не поверите, что произошло дальше", article_id))
+        scorer = QualityScorer()
+        for version in (VERSION, scorer.version):
+            self.query("""
+                INSERT INTO processing_jobs(article_id, article_revision, pipeline_version)
+                VALUES (%s, 1, %s)
+            """, (article_id, version))
+        self.assertTrue(queue.process_one(self.connection, scorer, store_quality))
+        self.assertFalse(queue.process_one(self.connection, scorer, store_quality))
+        self.assertEqual(self.query("""
+            SELECT article_id, pipeline_version, clickbait_score, sensationalism_score
+            FROM current_article_quality
+        """), [(article_id, scorer.version, 1.0, 0.0)])
+        self.assertEqual(self.query("""
+            SELECT count(*) FROM processing_jobs WHERE article_id = %s AND status = 'pending'
+        """, (article_id,)), [(2,)])
+        self.assertEqual(self.query("SELECT status FROM processing_jobs WHERE id = %s", (classification_job_id,)),
+                         [("pending",)])
+        self.query("UPDATE articles SET content_revision = 2 WHERE id = %s", (article_id,))
+        self.assertEqual(self.query("SELECT article_id FROM current_article_quality"), [])

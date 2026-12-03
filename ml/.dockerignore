@@ -5,3 +5,5 @@
 !worker/requirements.txt
 !embeddings/
 !embeddings/*.py
+!quality/
+!quality/*.py
