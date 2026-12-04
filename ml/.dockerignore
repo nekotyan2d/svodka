@@ -7,3 +7,11 @@
 !embeddings/*.py
 !quality/
 !quality/*.py
+!topics/
+!topics/*.py
+!topics/data/
+!topics/data/registry.json
+!stories/
+!stories/*.py
+!contradictions/
+!contradictions/*.py

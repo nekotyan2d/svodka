@@ -20,6 +20,10 @@ RUN groupadd --gid 10001 svodka \
 COPY worker/*.py ./ml/worker/
 COPY embeddings/*.py ./ml/embeddings/
 COPY quality/*.py ./ml/quality/
+COPY topics/*.py ./ml/topics/
+COPY topics/data/registry.json ./ml/topics/data/registry.json
+COPY stories/*.py ./ml/stories/
+COPY contradictions/*.py ./ml/contradictions/
 
 USER svodka
 STOPSIGNAL SIGINT

@@ -1,12 +1,17 @@
 import os
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 from uuid import uuid4
 
+from ml.contradictions.__main__ import process_one as process_contradiction, version_for_story
 from ml.embeddings.__main__ import store_embedding
 from ml.embeddings.encoder import DIMENSIONS, VERSION
 from ml.quality.__main__ import store_quality
 from ml.quality.scorer import QualityScorer
+from ml.stories.__main__ import process_one as process_story, version_for
+from ml.topics.review import REGISTRY, load_registry
+from ml.topics.service import pipeline_version as topic_version, publish_registry, store_topics
 from ml.worker import service as news_worker
 from ml.worker import queue
 from ml.worker.entities import EntityExtractor
@@ -61,6 +66,35 @@ class GeographyTests(unittest.TestCase):
         self.assertEqual(resolve("Минске", "Минск", "")["geonames_id"], 625144)
         self.assertEqual(resolve("Минске", "Минск", " (Россия)")["geonames_id"], 1498696)
         self.assertEqual(resolve("Минске", "Минск", "", rural=True)["geonames_id"], 1498696)
+
+    def test_hyphenated_places_normalize_and_resolve(self):
+        examples = (
+            ("В Ростове-на-Дону открыли мост", "Ростов-на-Дону", ["RU"], "resolved"),
+            ("В Санкт-Петербурге (Россия) открылась выставка", "Санкт-Петербург", ["RU"], "ambiguous"),
+            ("В Нью-Йорке (США) прошёл форум", "Нью-Йорк", ["US"], "ambiguous"),
+        )
+        for title, normalized, countries, resolution in examples:
+            with self.subTest(title=title):
+                result = self.extract(title, "")
+                self.assertEqual(result["entities"][0]["normalized"], normalized)
+                self.assertEqual(result["locations"][0]["resolution"], resolution)
+                self.assertEqual(result["event_country_codes"], countries)
+
+
+class QueueFailureHandlingTests(unittest.TestCase):
+    def test_stories_and_contradictions_fail_job_on_finish_error(self):
+        fake_job = {"id": 42, "article_id": 7, "article_revision": 1, "attempts": 1,
+                    "title": "Заголовок", "description": ""}
+        for runner in (
+            lambda: process_story(object(), "topics-v1", "stories-v1"),
+            lambda: process_contradiction(object(), "stories-v1", "contradictions-v1"),
+        ):
+            with patch.object(queue, "claim", return_value=fake_job), \
+                 patch.object(queue, "finish", side_effect=RuntimeError("boom")), \
+                 patch.object(queue, "fail") as fail_mock:
+                self.assertTrue(runner())
+                fail_mock.assert_called_once()
+                self.assertIsInstance(fail_mock.call_args.args[2], RuntimeError)
 
 
 @unittest.skipUnless(os.environ.get("WORKER_TEST_DSN"), "set WORKER_TEST_DSN for PostgreSQL tests")
@@ -213,3 +247,69 @@ class QueueTests(unittest.TestCase):
                          [("pending",)])
         self.query("UPDATE articles SET content_revision = 2 WHERE id = %s", (article_id,))
         self.assertEqual(self.query("SELECT article_id FROM current_article_quality"), [])
+
+    def test_stories_wait_for_topics_and_use_hierarchy(self):
+        if not self.query("SELECT 1 FROM pg_available_extensions WHERE name = 'vector'"):
+            self.skipTest("PostgreSQL requires pgvector for stories")
+        for name in ("002_article_embeddings.sql", "003_article_quality.sql", "004_topics.sql",
+                     "005_stories.sql", "006_article_contradictions.sql"):
+            migration = Path(__file__).resolve().parents[1] / "sql" / name
+            self.query(migration.read_text(encoding="utf-8"))
+        registry, aliases = load_registry(REGISTRY)
+        published = publish_registry(self.connection, registry, aliases)
+        self.assertEqual(publish_registry(self.connection, registry, aliases), published)
+        self.assertEqual(self.query("SELECT count(*) FROM topics"), [(len(registry["topics"]),)])
+        topics_version = topic_version(registry)
+        story_version = version_for(topics_version)
+
+        def finish_inputs(title, topic, description=""):
+            [(article_id,)] = self.query(
+                "INSERT INTO articles(title, description) VALUES (%s, %s) RETURNING id", (title, description))
+            for version in (story_version, VERSION, topics_version):
+                self.query("""
+                    INSERT INTO processing_jobs(article_id, article_revision, pipeline_version)
+                    VALUES (%s, 1, %s)
+                """, (article_id, version))
+            self.assertFalse(process_story(self.connection, topics_version, story_version))
+            embedding_job = queue.claim(self.connection, VERSION)
+            self.assertTrue(queue.finish(self.connection, embedding_job, [1.0] + [0.0] * (DIMENSIONS - 1),
+                                         store_embedding))
+            topic_job = queue.claim(self.connection, topics_version)
+            result = dict(registry_version=published, direct={topic: topic}, candidates=[])
+            self.assertTrue(queue.finish(self.connection, topic_job, result, store_topics))
+            self.assertTrue(process_story(self.connection, topics_version, story_version))
+            return self.query("""
+                SELECT story_id, match_reason FROM current_story_articles WHERE article_id = %s
+            """, (article_id,))[0]
+
+        headline = "Собянин назвал сроки открытия метро в Химках"
+        first_id, reason = finish_inputs(headline, "metro")
+        self.assertEqual(reason, "separate_event")
+        second_id, reason = finish_inputs(headline, "public-transport")
+        self.assertEqual((second_id, reason), (first_id, "topic_hierarchy"))
+        third_id, reason = finish_inputs(headline, "football")
+        self.assertNotEqual(first_id, third_id)
+        self.assertEqual(reason, "separate_event")
+
+        excerpt = "Мэрия подтвердила открытие новой пересадочной станции возле северного вокзала."
+        original_story, _ = finish_inputs("Пассажиры получили новый маршрут", "metro", excerpt)
+        paraphrase_story, reason = finish_inputs("Поезда начнут останавливаться у вокзала", "metro", excerpt)
+        self.assertEqual((paraphrase_story, reason), (original_story, "direct_topic"))
+        unrelated_story, _ = finish_inputs("У вокзала появится новая остановка", "football", excerpt)
+        self.assertNotEqual(unrelated_story, original_story)
+
+        statement = "19 декабря 2026 года Банк России установил ключевую ставку на уровне 10%."
+        headline = "Банк России сообщил сегодняшнее решение по ключевой ставке"
+        rate_story, _ = finish_inputs(headline, "key-rate", statement)
+        other_story, _ = finish_inputs(headline, "key-rate", statement.replace("10%", "11%"))
+        self.assertEqual(rate_story, other_story)
+        contradiction_version = version_for_story(story_version)
+        self.query("""
+            INSERT INTO processing_jobs(article_id, article_revision, pipeline_version)
+            SELECT s.article_id, a.content_revision, %s
+            FROM current_story_articles AS s JOIN articles AS a ON a.id = s.article_id
+            WHERE story_id = %s
+        """, (contradiction_version, rate_story))
+        self.assertTrue(process_contradiction(self.connection, story_version, contradiction_version))
+        self.assertTrue(process_contradiction(self.connection, story_version, contradiction_version))
+        self.assertEqual(self.query("SELECT status FROM current_article_contradictions"), [("possible_conflict",)])
