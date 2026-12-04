@@ -1,0 +1,1213 @@
+{
+  "registry_version": "topics-bootstrap-v5",
+  "article_count": 628,
+  "unassigned_count": 447,
+  "source_count": 23,
+  "candidates": [
+    {
+      "phrase": "разговор макрона",
+      "unique_headlines": 6,
+      "source_count": 3,
+      "headline_mentions": 3,
+      "weight": 20.7846,
+      "examples": [
+        {
+          "article_id": "rss-982f388efcf2f609",
+          "title": "Медведев прокомментировал утечку разговора Макрона и Бернэма",
+          "source": "tass.ru",
+          "url": "https://tass.ru/politika/28378813"
+        },
+        {
+          "article_id": "rss-35e3f89f0066aac1",
+          "title": "Медведев оценил разговор Макрона и Бернэма",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/02/medvedev-otsenil-razgovor-makrona-i-bernema"
+        },
+        {
+          "article_id": "rss-ee06a7ab1f6bb69a",
+          "title": "Медведев: Макрон и Бернем наговорили то, что тянет на пожизненный срок",
+          "source": "aif.ru",
+          "url": "https://aif.ru/politics/medvedev-makron-i-bernem-nagovorili-to-chto-tyanet-na-pozhiznennyy-srok"
+        }
+      ],
+      "supporting_ids": [
+        "rss-13ffc079bb2ea84a",
+        "rss-31c3bb573893a1d9",
+        "rss-35e3f89f0066aac1",
+        "rss-537c87eb3d00a154",
+        "rss-982f388efcf2f609",
+        "rss-ee06a7ab1f6bb69a"
+      ]
+    },
+    {
+      "phrase": "ормузский пролив",
+      "unique_headlines": 3,
+      "source_count": 3,
+      "headline_mentions": 2,
+      "weight": 12.1244,
+      "examples": [
+        {
+          "article_id": "rss-5fbd2aa7248c0f23",
+          "title": "В Сети появились кадры покрасневшей воды в Ормузском проливе",
+          "source": "aif.ru",
+          "url": "https://aif.ru/society/nature/v-seti-poyavilis-kadry-pokrasnevshey-vody-v-ormuzskom-prolive"
+        },
+        {
+          "article_id": "rss-641a6af42fafdb5e",
+          "title": "В Ормузском проливе морская вода окрасилась в красный цвет. Видео",
+          "source": "rbc.ru",
+          "url": "https://rbc.ru/rbcfreenews/6b106b39d89b23be2227321b"
+        },
+        {
+          "article_id": "rss-3491161c5fdf19f6",
+          "title": "ЕК объявила устаревшими нормы запасов газа в Европе",
+          "source": "tass.ru",
+          "url": "https://tass.ru/ekonomika/28378755"
+        }
+      ],
+      "supporting_ids": [
+        "rss-3491161c5fdf19f6",
+        "rss-5fbd2aa7248c0f23",
+        "rss-641a6af42fafdb5e"
+      ]
+    },
+    {
+      "phrase": "военная операция",
+      "unique_headlines": 4,
+      "source_count": 3,
+      "headline_mentions": 1,
+      "weight": 10.3923,
+      "examples": [
+        {
+          "article_id": "rss-415085c5aa83a4e6",
+          "title": "Военная операция на Украине. Онлайн",
+          "source": "tass.ru",
+          "url": "https://tass.ru/armiya-i-opk/28375297"
+        },
+        {
+          "article_id": "rss-472e4128c42e9262",
+          "title": "Андрей Белоусов: СВО показала, что война - это гонка технологий",
+          "source": "aif.ru",
+          "url": "https://aif.ru/politics/belousov-zayavila-chto-svo-pokazala-chto-voyna-eto-gonka-tehnologiy"
+        },
+        {
+          "article_id": "rss-cd2f9c94b34e48d4",
+          "title": "Путин поручил рассказывать на посвященных СВО выставках об истоках русофобии",
+          "source": "kommersant.ru",
+          "url": "https://kommersant.ru/doc/9148242"
+        }
+      ],
+      "supporting_ids": [
+        "rss-415085c5aa83a4e6",
+        "rss-472e4128c42e9262",
+        "rss-bacf08cafc3bc92d",
+        "rss-cd2f9c94b34e48d4"
+      ]
+    },
+    {
+      "phrase": "спутниковая сеть",
+      "unique_headlines": 3,
+      "source_count": 2,
+      "headline_mentions": 2,
+      "weight": 9.8995,
+      "examples": [
+        {
+          "article_id": "rss-29f5b4715f12b4a1",
+          "title": "Британская Meridian Space получила первый контракт ESA на разработку спутниковой сети 5G",
+          "source": "ixbt.com",
+          "url": "https://ixbt.com/news/2026/12/02/britanskaia-meridian-space-polucila-pervyi-kontrakt-esa-na-razrabotku-sputnikovoi-seti-5g.html"
+        },
+        {
+          "article_id": "rss-852a4fef3bdf0fbf",
+          "title": "В Киеве в очередной раз пожаловались на ограничения в работе Starlink",
+          "source": "aif.ru",
+          "url": "https://aif.ru/politics/world/v-kieve-v-ocherednoy-raz-pozhalovalis-na-ogranicheniya-v-rabote-starlink"
+        }
+      ],
+      "supporting_ids": [
+        "rss-29f5b4715f12b4a1",
+        "rss-852a4fef3bdf0fbf",
+        "rss-9d7f7d0e398f523f"
+      ]
+    },
+    {
+      "phrase": "арктический бассейн",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 2,
+      "weight": 8.4853,
+      "examples": [
+        {
+          "article_id": "rss-417b14d59a79546f",
+          "title": "Путин считает благородным делом экологические экспедиции в Арктическом бассейне",
+          "source": "interfax.ru",
+          "url": "https://interfax.ru/russia/1132999"
+        },
+        {
+          "article_id": "rss-68abfe9938d5200f",
+          "title": "Путин поддержал проведение экологических экспедиций в Арктическом бассейне",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/03/putin-nazval-blagorodnym-delom-ekspeditsii-v-arkticheskom-basseyne"
+        }
+      ],
+      "supporting_ids": [
+        "rss-417b14d59a79546f",
+        "rss-68abfe9938d5200f"
+      ]
+    },
+    {
+      "phrase": "бабушка хоккеиста",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 2,
+      "weight": 8.4853,
+      "examples": [
+        {
+          "article_id": "rss-5fe02f1c7502824b",
+          "title": "Бабушка хоккеиста Панарина умерла через две недели после смерти его дедушки",
+          "source": "aif.ru",
+          "url": "https://aif.ru/sport/babushka-hokkeista-panarina-umerla-cherez-dve-nedeli-posle-smerti-ego-dedushki"
+        },
+        {
+          "article_id": "rss-d853ba394e075ed9",
+          "title": "Умерла бабушка хоккеиста Артемия Панарина",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/02/umerla-babushka-hokkeista-artemiya-panarina"
+        }
+      ],
+      "supporting_ids": [
+        "rss-5fe02f1c7502824b",
+        "rss-d853ba394e075ed9"
+      ]
+    },
+    {
+      "phrase": "вечный огонь",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 2,
+      "weight": 8.4853,
+      "examples": [
+        {
+          "article_id": "rss-8ae3a77079ca886c",
+          "title": "Жителя Петербурга осудили за сушку носков над Вечным огнем",
+          "source": "aif.ru",
+          "url": "https://aif.ru/society/zhitelya-peterburga-osudili-za-sushku-noskov-nad-vechnym-ognem"
+        },
+        {
+          "article_id": "rss-22d3ca9200b19456",
+          "title": "Промокшие носки над Вечным огнём обернулись для петербуржца штрафом",
+          "source": "mk.ru",
+          "url": "https://mk.ru/social/2026/12/03/promokshie-noski-nad-vechnym-ognyom-obernulis-dlya-peterburzhca-shtrafom.html"
+        }
+      ],
+      "supporting_ids": [
+        "rss-22d3ca9200b19456",
+        "rss-8ae3a77079ca886c"
+      ]
+    },
+    {
+      "phrase": "генсек нато",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 2,
+      "weight": 8.4853,
+      "examples": [
+        {
+          "article_id": "rss-f8440e507d955d1b",
+          "title": "Генсек НАТО признал факт о России",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/02/gensek-nato-priznal-fakt-o-rossii"
+        },
+        {
+          "article_id": "rss-1e3501b8107f4388",
+          "title": "Генсек НАТО признал один факт о России",
+          "source": "mk.ru",
+          "url": "https://mk.ru/politics/2026/12/03/gensek-nato-priznal-odin-fakt-o-rossii.html"
+        }
+      ],
+      "supporting_ids": [
+        "rss-1e3501b8107f4388",
+        "rss-f8440e507d955d1b"
+      ]
+    },
+    {
+      "phrase": "доступная среда",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 2,
+      "weight": 8.4853,
+      "examples": [
+        {
+          "article_id": "rss-4983675af0c93d5a",
+          "title": "Путин поручит властям изучить проект «Инвазорро» о доступной среде",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/03/putin-poruchit-vlastyam-izuchit-proekt-invazorro-o-dostupnoy-srede"
+        },
+        {
+          "article_id": "rss-f3cf59fa9ac8c81f",
+          "title": "Путин поручит изучить медиапроект о доступной среде для людей на колясках",
+          "source": "tass.ru",
+          "url": "https://tass.ru/obschestvo/28378743"
+        }
+      ],
+      "supporting_ids": [
+        "rss-4983675af0c93d5a",
+        "rss-f3cf59fa9ac8c81f"
+      ]
+    },
+    {
+      "phrase": "елка желания",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 2,
+      "weight": 8.4853,
+      "examples": [
+        {
+          "article_id": "rss-2d64a88944f4a104",
+          "title": "Путин исполнит мечты троих детей в рамках акции «Елка желаний»",
+          "source": "aif.ru",
+          "url": "https://aif.ru/society/putin-ispolnit-mechty-troih-detey-v-ramkah-akcii-elka-zhelaniy"
+        },
+        {
+          "article_id": "rss-b33662d8bd3cb744",
+          "title": "Путин принял участие в новогодней акции \"Елка желаний\"",
+          "source": "interfax.ru",
+          "url": "https://interfax.ru/russia/1132991"
+        }
+      ],
+      "supporting_ids": [
+        "rss-2d64a88944f4a104",
+        "rss-b33662d8bd3cb744"
+      ]
+    },
+    {
+      "phrase": "звездная война",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 2,
+      "weight": 8.4853,
+      "examples": [
+        {
+          "article_id": "rss-be9daa10aad50525",
+          "title": "Германия выделит миллиарды евро на «Звездные войны»",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/03/germaniya-vydelit-milliardy-evro-na-zvezdnye-voyny"
+        },
+        {
+          "article_id": "rss-047db0ac815981b2",
+          "title": "Германия решила выделить почти €7 млрд на «звездные войны»",
+          "source": "rbc.ru",
+          "url": "https://rbc.ru/politics/02/12/2026/6b1074cc887401b71a88f6ed"
+        }
+      ],
+      "supporting_ids": [
+        "rss-047db0ac815981b2",
+        "rss-be9daa10aad50525"
+      ]
+    },
+    {
+      "phrase": "новогодний праздник",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 2,
+      "weight": 8.4853,
+      "examples": [
+        {
+          "article_id": "rss-eb27aa00d1866767",
+          "title": "Врач Сидоркович рассказала, что может повредить зубы в новогодние праздники",
+          "source": "aif.ru",
+          "url": "https://aif.ru/health/vrach-sidorkovich-rasskazala-chto-mozhet-povredit-zuby-v-novogodnie-prazdniki"
+        },
+        {
+          "article_id": "rss-60494b2ec269c25f",
+          "title": "В ГД объяснили, какая оплата положена работающим в новогодние праздники",
+          "source": "tass.ru",
+          "url": "https://tass.ru/obschestvo/28378895"
+        }
+      ],
+      "supporting_ids": [
+        "rss-60494b2ec269c25f",
+        "rss-eb27aa00d1866767"
+      ]
+    },
+    {
+      "phrase": "опыт подготовки",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 2,
+      "weight": 8.4853,
+      "examples": [
+        {
+          "article_id": "rss-0366744a186a3c92",
+          "title": "Путин пообещал постараться обобщить опыт подготовки наставников по всей России",
+          "source": "interfax.ru",
+          "url": "https://interfax.ru/russia/1133003"
+        },
+        {
+          "article_id": "rss-3d4194019b118c26",
+          "title": "Путин обещал поручить обобщить опыт подготовки наставников",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/03/putin-obeschal-poruchit-obobschit-opyt-podgotovki-nastavnikov"
+        }
+      ],
+      "supporting_ids": [
+        "rss-0366744a186a3c92",
+        "rss-3d4194019b118c26"
+      ]
+    },
+    {
+      "phrase": "отопительный сезон",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 2,
+      "weight": 8.4853,
+      "examples": [
+        {
+          "article_id": "rss-4632e16b75c492f4",
+          "title": "Путин сообщил о начале отопительного сезона по всей России",
+          "source": "kommersant.ru",
+          "url": "https://kommersant.ru/doc/9148194"
+        },
+        {
+          "article_id": "rss-6889a0957897a7e8",
+          "title": "В ЕС решили изменить правила подготовки к отопительному сезону",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/03/v-es-reshili-izmenit-pravila-podgotovki-k-otopitelnomu-sezonu"
+        }
+      ],
+      "supporting_ids": [
+        "rss-4632e16b75c492f4",
+        "rss-6889a0957897a7e8"
+      ]
+    },
+    {
+      "phrase": "подготовка наставника",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 2,
+      "weight": 8.4853,
+      "examples": [
+        {
+          "article_id": "rss-0366744a186a3c92",
+          "title": "Путин пообещал постараться обобщить опыт подготовки наставников по всей России",
+          "source": "interfax.ru",
+          "url": "https://interfax.ru/russia/1133003"
+        },
+        {
+          "article_id": "rss-3d4194019b118c26",
+          "title": "Путин обещал поручить обобщить опыт подготовки наставников",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/03/putin-obeschal-poruchit-obobschit-opyt-podgotovki-nastavnikov"
+        }
+      ],
+      "supporting_ids": [
+        "rss-0366744a186a3c92",
+        "rss-3d4194019b118c26"
+      ]
+    },
+    {
+      "phrase": "правило подготовки",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 2,
+      "weight": 8.4853,
+      "examples": [
+        {
+          "article_id": "rss-846778a71db73206",
+          "title": "Физик Герасимова назвала главные правила подготовки садовых бочек к морозам",
+          "source": "aif.ru",
+          "url": "https://aif.ru/dacha/fizik-gerasimova-nazvala-glavnye-pravila-podgotovki-sadovyh-bochek-k-morozam"
+        },
+        {
+          "article_id": "rss-6889a0957897a7e8",
+          "title": "В ЕС решили изменить правила подготовки к отопительному сезону",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/03/v-es-reshili-izmenit-pravila-podgotovki-k-otopitelnomu-sezonu"
+        }
+      ],
+      "supporting_ids": [
+        "rss-6889a0957897a7e8",
+        "rss-846778a71db73206"
+      ]
+    },
+    {
+      "phrase": "седьмая партия",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 2,
+      "weight": 8.4853,
+      "examples": [
+        {
+          "article_id": "rss-bf52cae5aa9641e0",
+          "title": "Гукеш сыграл вничью с Синдаровым в седьмой партии матча за шахматную корону",
+          "source": "aif.ru",
+          "url": "https://aif.ru/sport/gukesh-sygral-vnichyu-s-sindarovym-v-sedmoy-partii-matcha-za-shahmatnuyu-koronu"
+        },
+        {
+          "article_id": "rss-c5e2a01b139051cc",
+          "title": "Синдаров и Гукеш сыграли вничью в седьмой партии",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/02/sindarov-i-gukesh-sygrali-vnichyu-v-sedmoy-partii"
+        }
+      ],
+      "supporting_ids": [
+        "rss-bf52cae5aa9641e0",
+        "rss-c5e2a01b139051cc"
+      ]
+    },
+    {
+      "phrase": "успешный диктатор",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 2,
+      "weight": 8.4853,
+      "examples": [
+        {
+          "article_id": "rss-d8b68e224b9fa135",
+          "title": "В Британии раскрыли секрет «успешного диктатора»",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/02/v-britanii-raskryli-sekret-uspeshnogo-diktatora"
+        },
+        {
+          "article_id": "rss-db64bf4d7f4e2e80",
+          "title": "Telegraph раскрыла «секрет успешного диктатора» Ким Чен Ына",
+          "source": "rbc.ru",
+          "url": "https://rbc.ru/politics/02/12/2026/6b10569040b6db86d2163b22"
+        }
+      ],
+      "supporting_ids": [
+        "rss-d8b68e224b9fa135",
+        "rss-db64bf4d7f4e2e80"
+      ]
+    },
+    {
+      "phrase": "экологическая экспедиция",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 2,
+      "weight": 8.4853,
+      "examples": [
+        {
+          "article_id": "rss-417b14d59a79546f",
+          "title": "Путин считает благородным делом экологические экспедиции в Арктическом бассейне",
+          "source": "interfax.ru",
+          "url": "https://interfax.ru/russia/1132999"
+        },
+        {
+          "article_id": "rss-68abfe9938d5200f",
+          "title": "Путин поддержал проведение экологических экспедиций в Арктическом бассейне",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/03/putin-nazval-blagorodnym-delom-ekspeditsii-v-arkticheskom-basseyne"
+        }
+      ],
+      "supporting_ids": [
+        "rss-417b14d59a79546f",
+        "rss-68abfe9938d5200f"
+      ]
+    },
+    {
+      "phrase": "беременная мать",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 1,
+      "weight": 5.6569,
+      "examples": [
+        {
+          "article_id": "rss-db7387f3334c41e4",
+          "title": "ВСУ убили четырехлетнюю девочку в российском регионе. Ее беременная мать оказалась в реанимации",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/02/long-ubili"
+        },
+        {
+          "article_id": "rss-415085c5aa83a4e6",
+          "title": "Военная операция на Украине. Онлайн",
+          "source": "tass.ru",
+          "url": "https://tass.ru/armiya-i-opk/28375297"
+        }
+      ],
+      "supporting_ids": [
+        "rss-415085c5aa83a4e6",
+        "rss-db7387f3334c41e4"
+      ]
+    },
+    {
+      "phrase": "бывший чемпион",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 1,
+      "weight": 5.6569,
+      "examples": [
+        {
+          "article_id": "rss-c14ba89d63333750",
+          "title": "Российский боец Копылов проведет поединок с бывшим чемпионом UFC Адесаньей",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/02/rossiyskiy-boets-kopylov-provedet-poedinok-s-byvshim-chempionom-ufc-adesaniey"
+        },
+        {
+          "article_id": "rss-7be4bbbe8dc64e0e",
+          "title": "Копылов может провести поединок с Адесаньей вместо Шары Буллета",
+          "source": "aif.ru",
+          "url": "https://aif.ru/sport/kopylov-mozhet-provesti-poedinok-s-adesaney-vmesto-shary-bulleta"
+        }
+      ],
+      "supporting_ids": [
+        "rss-7be4bbbe8dc64e0e",
+        "rss-c14ba89d63333750"
+      ]
+    },
+    {
+      "phrase": "бюджетный кодекс",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 1,
+      "weight": 5.6569,
+      "examples": [
+        {
+          "article_id": "rss-1af3a2dda1adec66",
+          "title": "Правительство рассмотрит поправки к Бюджетному кодексу и законопроекты о кадастровой оценке",
+          "source": "interfax.ru",
+          "url": "https://interfax.ru/russia/1133005"
+        },
+        {
+          "article_id": "rss-b1b0bdf2b97264fc",
+          "title": "Кабмин обсудит на очередном заседании несколько законопроектов",
+          "source": "tass.ru",
+          "url": "https://tass.ru/obschestvo/28378765"
+        }
+      ],
+      "supporting_ids": [
+        "rss-1af3a2dda1adec66",
+        "rss-b1b0bdf2b97264fc"
+      ]
+    },
+    {
+      "phrase": "дед мороза",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 1,
+      "weight": 5.6569,
+      "examples": [
+        {
+          "article_id": "rss-e9bfecd57f72108f",
+          "title": "В Москве откроется продажа билетов на посещение поезда Деда Мороза",
+          "source": "tass.ru",
+          "url": "https://tass.ru/obschestvo/28378779"
+        },
+        {
+          "article_id": "rss-6b027698423999e1",
+          "title": "Эксперт Храпунова рассказала о новогодних схемах обмана мошенников",
+          "source": "aif.ru",
+          "url": "https://aif.ru/society/ekspert-hrapunova-rasskazala-o-novogodnih-shemah-obmana-moshennikov"
+        }
+      ],
+      "supporting_ids": [
+        "rss-6b027698423999e1",
+        "rss-e9bfecd57f72108f"
+      ]
+    },
+    {
+      "phrase": "добрая воля",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 1,
+      "weight": 5.6569,
+      "examples": [
+        {
+          "article_id": "rss-2db3bb611d3db9e8",
+          "title": "Путин назвал добровольцев людьми с доброй волей",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/03/putin-nazval-dobrovoltsev-lyudmi-s-dobroy-voley"
+        },
+        {
+          "article_id": "rss-bf3968c06af4a1a5",
+          "title": "Владимир Путин назвал добрые дела частью культурного кода России",
+          "source": "aif.ru",
+          "url": "https://aif.ru/politics/vladimir-putin-nazval-dobrye-dela-chastyu-kulturnogo-koda-rossii"
+        }
+      ],
+      "supporting_ids": [
+        "rss-2db3bb611d3db9e8",
+        "rss-bf3968c06af4a1a5"
+      ]
+    },
+    {
+      "phrase": "космическое оружие",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 1,
+      "weight": 5.6569,
+      "examples": [
+        {
+          "article_id": "rss-b782c6b4574a8621",
+          "title": "SZ: ФРГ планирует потратить 6,7 млрд евро на создание космического оружия",
+          "source": "aif.ru",
+          "url": "https://aif.ru/politics/world/sz-frg-planiruet-potratit-6-7-mlrd-evro-na-sozdanie-kosmicheskogo-oruzhiya"
+        },
+        {
+          "article_id": "rss-047db0ac815981b2",
+          "title": "Германия решила выделить почти €7 млрд на «звездные войны»",
+          "source": "rbc.ru",
+          "url": "https://rbc.ru/politics/02/12/2026/6b1074cc887401b71a88f6ed"
+        }
+      ],
+      "supporting_ids": [
+        "rss-047db0ac815981b2",
+        "rss-b782c6b4574a8621"
+      ]
+    },
+    {
+      "phrase": "незарегистрированный смартфон",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 1,
+      "weight": 5.6569,
+      "examples": [
+        {
+          "article_id": "rss-86a2b1aff905ec3a",
+          "title": "В Минцифры высказались о массовом отключении незарегистрированных смартфонов",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/03/v-mintsifry-vyskazalis-o-massovom-otklyuchenii-nezaregistrirovannyh-smartfonov"
+        },
+        {
+          "article_id": "rss-31ab19f54d40e037",
+          "title": "Ульяновцев предупредили об ограничении связи на смартфонах с 1 апреля",
+          "source": "mk-ul.ru",
+          "url": "https://mk-ul.ru/social/2026/12/03/ulyanovcev-predupredili-ob-ogranichenii-svyazi-na-smartfonakh-s-1-aprelya.html"
+        }
+      ],
+      "supporting_ids": [
+        "rss-31ab19f54d40e037",
+        "rss-86a2b1aff905ec3a"
+      ]
+    },
+    {
+      "phrase": "российский боец",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 1,
+      "weight": 5.6569,
+      "examples": [
+        {
+          "article_id": "rss-c14ba89d63333750",
+          "title": "Российский боец Копылов проведет поединок с бывшим чемпионом UFC Адесаньей",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/02/rossiyskiy-boets-kopylov-provedet-poedinok-s-byvshim-chempionom-ufc-adesaniey"
+        },
+        {
+          "article_id": "rss-7be4bbbe8dc64e0e",
+          "title": "Копылов может провести поединок с Адесаньей вместо Шары Буллета",
+          "source": "aif.ru",
+          "url": "https://aif.ru/sport/kopylov-mozhet-provesti-poedinok-s-adesaney-vmesto-shary-bulleta"
+        }
+      ],
+      "supporting_ids": [
+        "rss-7be4bbbe8dc64e0e",
+        "rss-c14ba89d63333750"
+      ]
+    },
+    {
+      "phrase": "четырехлетняя девочка",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 1,
+      "weight": 5.6569,
+      "examples": [
+        {
+          "article_id": "rss-db7387f3334c41e4",
+          "title": "ВСУ убили четырехлетнюю девочку в российском регионе. Ее беременная мать оказалась в реанимации",
+          "source": "lenta.ru",
+          "url": "https://lenta.ru/news/2026/12/02/long-ubili"
+        },
+        {
+          "article_id": "rss-415085c5aa83a4e6",
+          "title": "Военная операция на Украине. Онлайн",
+          "source": "tass.ru",
+          "url": "https://tass.ru/armiya-i-opk/28375297"
+        }
+      ],
+      "supporting_ids": [
+        "rss-415085c5aa83a4e6",
+        "rss-db7387f3334c41e4"
+      ]
+    },
+    {
+      "phrase": "министр обороны",
+      "unique_headlines": 3,
+      "source_count": 2,
+      "headline_mentions": 0,
+      "weight": 4.2426,
+      "examples": [
+        {
+          "article_id": "rss-a4a00bde7cf2425e",
+          "title": "Минобороны создало совет по военно-гражданскому технологическому сотрудничеству",
+          "source": "kommersant.ru",
+          "url": "https://kommersant.ru/doc/9148331"
+        },
+        {
+          "article_id": "rss-6989afe037f8da9b",
+          "title": "Бывший продюсер Fox News стала ключевой советницей главы Пентагона",
+          "source": "mk.ru",
+          "url": "https://mk.ru/politics/2026/12/03/byvshiy-prodyuser-fox-news-stala-klyuchevoy-sovetnicey-glavy-pentagona.html"
+        }
+      ],
+      "supporting_ids": [
+        "rss-4f81bdaddbffcf75",
+        "rss-6989afe037f8da9b",
+        "rss-a4a00bde7cf2425e"
+      ]
+    },
+    {
+      "phrase": "специальная военная операция",
+      "unique_headlines": 3,
+      "source_count": 2,
+      "headline_mentions": 0,
+      "weight": 4.2426,
+      "examples": [
+        {
+          "article_id": "rss-472e4128c42e9262",
+          "title": "Андрей Белоусов: СВО показала, что война - это гонка технологий",
+          "source": "aif.ru",
+          "url": "https://aif.ru/politics/belousov-zayavila-chto-svo-pokazala-chto-voyna-eto-gonka-tehnologiy"
+        },
+        {
+          "article_id": "rss-cd2f9c94b34e48d4",
+          "title": "Путин поручил рассказывать на посвященных СВО выставках об истоках русофобии",
+          "source": "kommersant.ru",
+          "url": "https://kommersant.ru/doc/9148242"
+        }
+      ],
+      "supporting_ids": [
+        "rss-472e4128c42e9262",
+        "rss-bacf08cafc3bc92d",
+        "rss-cd2f9c94b34e48d4"
+      ]
+    },
+    {
+      "phrase": "вооруженный конфликт",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 0,
+      "weight": 2.8284,
+      "examples": [
+        {
+          "article_id": "rss-84de2bc102172406",
+          "title": "Лидер страны НАТО отказался отправлять солдат воевать за границу",
+          "source": "mk.ru",
+          "url": "https://mk.ru/politics/2026/12/03/lider-strany-nato-otkazalsya-otpravlyat-soldat-voevat-za-granicu.html"
+        },
+        {
+          "article_id": "rss-0ee51e437d44409d",
+          "title": "Эксперт Карасев: от попытки вторжения ЕС в РФ пострадают прежде всего европейцы",
+          "source": "tass.ru",
+          "url": "https://tass.ru/politika/28378821"
+        }
+      ],
+      "supporting_ids": [
+        "rss-0ee51e437d44409d",
+        "rss-84de2bc102172406"
+      ]
+    },
+    {
+      "phrase": "горячая вода",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 0,
+      "weight": 2.8284,
+      "examples": [
+        {
+          "article_id": "rss-e9d3c80c2f2bf62a",
+          "title": "Жителям Нижней Туры вернули 2,2 млн за некачественную воду",
+          "source": "eburg.mk.ru",
+          "url": "https://eburg.mk.ru/incident/2026/12/03/zhitelyam-nizhney-tury-vernuli-2-2-mln-za-nekachestvennuyu-vodu.html"
+        },
+        {
+          "article_id": "rss-ddf238710fce3166",
+          "title": "В Барнауле вернули тепло в 59 домов после аварии",
+          "source": "tass.ru",
+          "url": "https://tass.ru/obschestvo/28378961"
+        }
+      ],
+      "supporting_ids": [
+        "rss-ddf238710fce3166",
+        "rss-e9d3c80c2f2bf62a"
+      ]
+    },
+    {
+      "phrase": "местное управление",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 0,
+      "weight": 2.8284,
+      "examples": [
+        {
+          "article_id": "rss-530bbb23d8211e0f",
+          "title": "Мэра Воронежа допросили по делу о злоупотреблениях в дирекции благоустройства",
+          "source": "kommersant.ru",
+          "url": "https://kommersant.ru/doc/9148171"
+        },
+        {
+          "article_id": "rss-09af4286e999f601",
+          "title": "Они не должны заводить детей: мать школьника устроила скандал из-за беременности учительницы",
+          "source": "mk.ru",
+          "url": "https://mk.ru/social/2026/12/03/oni-ne-dolzhny-zavodit-detey-mat-shkolnika-ustroila-skandal-iz-za-beremennosti-uchitelnicy.html"
+        }
+      ],
+      "supporting_ids": [
+        "rss-09af4286e999f601",
+        "rss-530bbb23d8211e0f"
+      ]
+    },
+    {
+      "phrase": "млрд параметра",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 0,
+      "weight": 2.8284,
+      "examples": [
+        {
+          "article_id": "rss-ceb4a65960e99a7c",
+          "title": "Вышла модель для глубоких исследований — DR Tulu 2",
+          "source": "habr.com",
+          "url": "https://habr.com/ru/companies/selectel/articles/1114986"
+        },
+        {
+          "article_id": "rss-5155e4a8ac3bb264",
+          "title": "«Т-Технологии» выложили в открытый доступ экономные модели",
+          "source": "kommersant.ru",
+          "url": "https://kommersant.ru/doc/9148241"
+        }
+      ],
+      "supporting_ids": [
+        "rss-5155e4a8ac3bb264",
+        "rss-ceb4a65960e99a7c"
+      ]
+    },
+    {
+      "phrase": "пакет инвестиции",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 0,
+      "weight": 2.8284,
+      "examples": [
+        {
+          "article_id": "rss-c42df3763040f98b",
+          "title": "Германия планирует проинвестировать развитие военного потенциала в космосе",
+          "source": "kommersant.ru",
+          "url": "https://kommersant.ru/doc/9148432"
+        },
+        {
+          "article_id": "rss-047db0ac815981b2",
+          "title": "Германия решила выделить почти €7 млрд на «звездные войны»",
+          "source": "rbc.ru",
+          "url": "https://rbc.ru/politics/02/12/2026/6b1074cc887401b71a88f6ed"
+        }
+      ],
+      "supporting_ids": [
+        "rss-047db0ac815981b2",
+        "rss-c42df3763040f98b"
+      ]
+    },
+    {
+      "phrase": "палата представителя",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 0,
+      "weight": 2.8284,
+      "examples": [
+        {
+          "article_id": "rss-6a98f86f145fe365",
+          "title": "Сенат США единогласно проголосовал за публикацию дополнительных файлов Эпштейна",
+          "source": "kommersant.ru",
+          "url": "https://kommersant.ru/doc/9148400"
+        },
+        {
+          "article_id": "rss-978c13b7bdf4e361",
+          "title": "Новый удар по Хуангу: главу Nvidia ждут закрытые слушания в конгрессе",
+          "source": "mk.ru",
+          "url": "https://mk.ru/social/2026/12/03/novyy-udar-po-khuangu-glavu-nvidia-zhdut-zakrytye-slushaniya-v-kongresse.html"
+        }
+      ],
+      "supporting_ids": [
+        "rss-6a98f86f145fe365",
+        "rss-978c13b7bdf4e361"
+      ]
+    },
+    {
+      "phrase": "правовой акт",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 0,
+      "weight": 2.8284,
+      "examples": [
+        {
+          "article_id": "rss-0041caa5404ad7ac",
+          "title": "Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в КТК-Р",
+          "source": "kommersant.ru",
+          "url": "https://kommersant.ru/doc/9148266"
+        },
+        {
+          "article_id": "rss-f2272c35610e792d",
+          "title": "Эксперт Балынин назвал условия получения 13-й зарплаты",
+          "source": "tass.ru",
+          "url": "https://tass.ru/obschestvo/28378901"
+        }
+      ],
+      "supporting_ids": [
+        "rss-0041caa5404ad7ac",
+        "rss-f2272c35610e792d"
+      ]
+    },
+    {
+      "phrase": "председатель комитета",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 0,
+      "weight": 2.8284,
+      "examples": [
+        {
+          "article_id": "rss-978c13b7bdf4e361",
+          "title": "Новый удар по Хуангу: главу Nvidia ждут закрытые слушания в конгрессе",
+          "source": "mk.ru",
+          "url": "https://mk.ru/social/2026/12/03/novyy-udar-po-khuangu-glavu-nvidia-zhdut-zakrytye-slushaniya-v-kongresse.html"
+        },
+        {
+          "article_id": "rss-dba1ec6c25f50978",
+          "title": "В СФ отметили дуализм позиции Британии по европейской безопасности",
+          "source": "tass.ru",
+          "url": "https://tass.ru/politika/28378835"
+        }
+      ],
+      "supporting_ids": [
+        "rss-978c13b7bdf4e361",
+        "rss-dba1ec6c25f50978"
+      ]
+    },
+    {
+      "phrase": "североатлантический альянс",
+      "unique_headlines": 2,
+      "source_count": 2,
+      "headline_mentions": 0,
+      "weight": 2.8284,
+      "examples": [
+        {
+          "article_id": "rss-03b714ef339d6b20",
+          "title": "Трамп не стал гарантировать защиту НАТО",
+          "source": "aif.ru",
+          "url": "https://aif.ru/politics/tramp-ne-stal-garantirovat-zashchitu-nato"
+        },
+        {
+          "article_id": "rss-f2e8b732580335c0",
+          "title": "Рютте назвал глaвную угрозу странам НАТО",
+          "source": "mk.ru",
+          "url": "https://mk.ru/politics/2026/12/03/ryutte-nazval-glavnuyu-ugrozu-stranam-nato.html"
+        }
+      ],
+      "supporting_ids": [
+        "rss-03b714ef339d6b20",
+        "rss-f2e8b732580335c0"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "anchor": "разговор макрона",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "ормузский пролив",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "военная операция",
+      "review_status": "unreviewed",
+      "neighbors": [
+        {
+          "phrase": "специальная военная операция",
+          "cosine": 0.9652,
+          "shared_articles": 3
+        }
+      ]
+    },
+    {
+      "anchor": "спутниковая сеть",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "арктический бассейн",
+      "review_status": "unreviewed",
+      "neighbors": [
+        {
+          "phrase": "экологическая экспедиция",
+          "cosine": 0.9167,
+          "shared_articles": 2
+        }
+      ]
+    },
+    {
+      "anchor": "бабушка хоккеиста",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "вечный огонь",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "генсек нато",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "доступная среда",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "елка желания",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "звездная война",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "новогодний праздник",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "опыт подготовки",
+      "review_status": "unreviewed",
+      "neighbors": [
+        {
+          "phrase": "подготовка наставника",
+          "cosine": 0.9525,
+          "shared_articles": 2
+        },
+        {
+          "phrase": "правило подготовки",
+          "cosine": 0.9476,
+          "shared_articles": 0
+        }
+      ]
+    },
+    {
+      "anchor": "отопительный сезон",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "седьмая партия",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "успешный диктатор",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "беременная мать",
+      "review_status": "unreviewed",
+      "neighbors": [
+        {
+          "phrase": "четырехлетняя девочка",
+          "cosine": 0.9261,
+          "shared_articles": 2
+        }
+      ]
+    },
+    {
+      "anchor": "бывший чемпион",
+      "review_status": "unreviewed",
+      "neighbors": [
+        {
+          "phrase": "российский боец",
+          "cosine": 0.914,
+          "shared_articles": 2
+        }
+      ]
+    },
+    {
+      "anchor": "бюджетный кодекс",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "дед мороза",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "добрая воля",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "космическое оружие",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "незарегистрированный смартфон",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "министр обороны",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "вооруженный конфликт",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "горячая вода",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "местное управление",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "млрд параметра",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "пакет инвестиции",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "палата представителя",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "правовой акт",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "председатель комитета",
+      "review_status": "unreviewed",
+      "neighbors": []
+    },
+    {
+      "anchor": "североатлантический альянс",
+      "review_status": "unreviewed",
+      "neighbors": []
+    }
+  ]
+}

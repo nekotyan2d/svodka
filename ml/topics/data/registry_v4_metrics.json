@@ -1,0 +1,254 @@
+{
+  "registry_version": "topics-bootstrap-v4",
+  "articles": 27,
+  "scored_articles": 27,
+  "expected_assignments": 20,
+  "original_exact": {
+    "correct": 0,
+    "extra": 0,
+    "missed": 20,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "exact_articles": 7,
+    "abstained_articles": 27,
+    "spurious_articles": 0
+  },
+  "expanded_exact": {
+    "correct": 0,
+    "extra": 0,
+    "missed": 20,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "exact_articles": 7,
+    "abstained_articles": 27,
+    "spurious_articles": 0
+  },
+  "expanded_contextual": {
+    "correct": 19,
+    "extra": 0,
+    "missed": 1,
+    "precision": 1.0,
+    "recall": 0.95,
+    "f1": 0.9744,
+    "exact_articles": 26,
+    "abstained_articles": 8,
+    "spurious_articles": 0
+  },
+  "examples": [
+    {
+      "article_id": "rss-b0acc2e2d136efc1",
+      "expected": [
+        "tennis"
+      ],
+      "predicted": {
+        "tennis": "context: WTA + турнир"
+      }
+    },
+    {
+      "article_id": "rss-4e8dad5be70a8d45",
+      "expected": [
+        "tennis"
+      ],
+      "predicted": {
+        "tennis": "context: US Open + финал"
+      }
+    },
+    {
+      "article_id": "rss-6fce4a039a4a243d",
+      "expected": [
+        "tennis"
+      ],
+      "predicted": {
+        "tennis": "context: US Open + финал"
+      }
+    },
+    {
+      "article_id": "rss-7061c8748dcc2635",
+      "expected": [
+        "tennis"
+      ],
+      "predicted": {
+        "tennis": "context: теннисистка + сезон"
+      }
+    },
+    {
+      "article_id": "rss-e90a6de3870e061c",
+      "expected": [
+        "tennis"
+      ],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-8f4c09e8630694ec",
+      "expected": [
+        "tennis"
+      ],
+      "predicted": {
+        "tennis": "context: WTA + турнир"
+      }
+    },
+    {
+      "article_id": "rss-e4c3488a13c753fd",
+      "expected": [
+        "tennis"
+      ],
+      "predicted": {
+        "tennis": "context: WTA + круг"
+      }
+    },
+    {
+      "article_id": "rss-92f703ab06670a86",
+      "expected": [
+        "tennis"
+      ],
+      "predicted": {
+        "tennis": "context: US Open + турнир"
+      }
+    },
+    {
+      "article_id": "rss-2f52297690cd856e",
+      "expected": [
+        "tennis"
+      ],
+      "predicted": {
+        "tennis": "context: теннисист + матч"
+      }
+    },
+    {
+      "article_id": "rss-d12484899ecb469b",
+      "expected": [
+        "volleyball"
+      ],
+      "predicted": {
+        "volleyball": "context: волейбол + матч"
+      }
+    },
+    {
+      "article_id": "rss-af596ae7a4ac7d47",
+      "expected": [
+        "volleyball"
+      ],
+      "predicted": {
+        "volleyball": "context: волейбол + финал"
+      }
+    },
+    {
+      "article_id": "rss-cbb8fd1e98d8970e",
+      "expected": [
+        "political-elections"
+      ],
+      "predicted": {
+        "political-elections": "context: выборы + президентский"
+      }
+    },
+    {
+      "article_id": "rss-4ff68156082bb483",
+      "expected": [
+        "political-elections"
+      ],
+      "predicted": {
+        "political-elections": "context: выборы + президентский"
+      }
+    },
+    {
+      "article_id": "rss-e4792319d09f3a2c",
+      "expected": [
+        "political-elections"
+      ],
+      "predicted": {
+        "political-elections": "context: выборы + кандидат"
+      }
+    },
+    {
+      "article_id": "rss-32d587cea5f53762",
+      "expected": [
+        "political-elections"
+      ],
+      "predicted": {
+        "political-elections": "context: выборы + бюллетень"
+      }
+    },
+    {
+      "article_id": "rss-184f77a2c59c0366",
+      "expected": [
+        "political-elections"
+      ],
+      "predicted": {
+        "political-elections": "context: выборы + онлайн-голосование"
+      }
+    },
+    {
+      "article_id": "rss-b4713a2db68538e2",
+      "expected": [
+        "political-elections"
+      ],
+      "predicted": {
+        "political-elections": "context: выборы + конгресс"
+      }
+    },
+    {
+      "article_id": "rss-99eb3907e60fd5a7",
+      "expected": [
+        "political-elections"
+      ],
+      "predicted": {
+        "political-elections": "context: выборы + госдума"
+      }
+    },
+    {
+      "article_id": "rss-d972887b30385038",
+      "expected": [
+        "political-elections"
+      ],
+      "predicted": {
+        "political-elections": "context: выборы + промежуточный"
+      }
+    },
+    {
+      "article_id": "rss-004f88410db9ffa8",
+      "expected": [
+        "scientific-awards"
+      ],
+      "predicted": {
+        "scientific-awards": "context: Шнобелевская премия + премия"
+      }
+    },
+    {
+      "article_id": "rss-9122d8461d45e5c9",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-a351b602ff852649",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-14559ce9b58632ea",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-1cf444a87ffb1570",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-bac60dfffdacd049",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-711c080124fa5577",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-442ffbc49101ce2e",
+      "expected": [],
+      "predicted": {}
+    }
+  ]
+}

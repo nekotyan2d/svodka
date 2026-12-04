@@ -1,0 +1,4492 @@
+{
+  "category_model": "rubert-base-2026-12-03-multilabel",
+  "calibration_samples": [
+    "fall",
+    "holdout",
+    "validation"
+  ],
+  "candidate_thresholds": [
+    0.9,
+    0.92,
+    0.94,
+    0.96,
+    0.98
+  ],
+  "anchor_threshold": 0.92,
+  "samples": {
+    "calibration": {
+      "pair_count": 123,
+      "positive_pairs": 48,
+      "graph_route": {
+        "true_positive": 36,
+        "false_positive": 20,
+        "false_negative": 12
+      },
+      "category_route": {
+        "true_positive": 47,
+        "false_positive": 65,
+        "false_negative": 1
+      },
+      "baseline": {
+        "true_positive": 28,
+        "false_positive": 0,
+        "false_negative": 20
+      },
+      "strict": {
+        "true_positive": 32,
+        "false_positive": 1,
+        "false_negative": 16
+      },
+      "anchor": {
+        "true_positive": 32,
+        "false_positive": 0,
+        "false_negative": 16
+      },
+      "pairs": [
+        {
+          "left": "rss-b6094e79f7c26cc6",
+          "right": "rss-f28ab214be84da4c",
+          "same_event": false,
+          "reason": "Публикации о разных игровых днях US Open.",
+          "selection_stratum": "high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "sport"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9888440370559692,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-ef3d8f82b0047746",
+          "right": "rss-5ee6151917215d1a",
+          "same_event": false,
+          "reason": "Произвольные программы в разных категориях.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "sport"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9816127419471741,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-cfaf2e6a058bae28",
+          "right": "rss-6573927c35a6c972",
+          "same_event": true,
+          "reason": "Один запрос прокуратуры о 21 годе колонии для бывшего мэра Сочи.",
+          "selection_stratum": "high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9786043167114258,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-8b10acf4c7648e3e",
+          "right": "rss-d9246922c3222153",
+          "same_event": false,
+          "reason": "Выход Польши в финал и выход Финляндии в полуфинал.",
+          "selection_stratum": "high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "sport"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9551537036895752,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-96daafd21254a78e",
+          "right": "rss-bebe881e57584c69",
+          "same_event": true,
+          "reason": "Один результат расшифровки письма с помощью GPT-6 Astra в архивных заголовках.",
+          "selection_stratum": "high",
+          "topic_relation": "direct",
+          "shared_categories": [],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.946537971496582,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-8d647a42b182b30c",
+          "right": "rss-0d092a6b8e7a9de4",
+          "same_event": true,
+          "reason": "Один арест российской недвижимости в Осло по требованию «Нафтогаза».",
+          "selection_stratum": "high",
+          "topic_relation": "direct",
+          "shared_categories": [],
+          "shared_anchors": [
+            "event_city"
+          ],
+          "cosine": 0.9438784122467041,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-1b9b2e864abdfd23",
+          "right": "rss-b583b3f4030b37fc",
+          "same_event": true,
+          "reason": "Одна Нобелевская премия за работу обсерватории IceCube.",
+          "selection_stratum": "high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "science"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9408588409423828,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-2d20655a93987dc8",
+          "right": "rss-b7c74a1a2913ad7b",
+          "same_event": false,
+          "reason": "Разные статистические показатели Евросоюза.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "business"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9392467141151428,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-7b2a4ffb322eff73",
+          "right": "rss-ee16ff48e11a6733",
+          "same_event": false,
+          "reason": "Разные судебные дела об автомобилях.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.937676191329956,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-1ee3579c3bc9e3a2",
+          "right": "rss-0164d690701159f3",
+          "same_event": false,
+          "reason": "Две онлайн-выставки о разных предметах.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "entertainment"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9317258596420288,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-641526a730fe86bb",
+          "right": "rss-a145cea5dad02191",
+          "same_event": true,
+          "reason": "Один матч «Интер Майами» с «Атлантой» и дубль Месси.",
+          "selection_stratum": "high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "sport"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9313063621520996,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-4d76bd76811ab370",
+          "right": "rss-7fcbf20a42c97231",
+          "same_event": true,
+          "reason": "Один второй тур выборов в Бразилии, включая продление голосования.",
+          "selection_stratum": "high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9278188943862915,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-774f967b3dc34a0a",
+          "right": "rss-d1068d41219dafaa",
+          "same_event": true,
+          "reason": "Один проект изменений порядка приема в вузы.",
+          "selection_stratum": "high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9271751642227173,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-fa2ef338ec3e143e",
+          "right": "rss-e57e6e427d844c65",
+          "same_event": false,
+          "reason": "Две самостоятельные статьи об ИИ.",
+          "selection_stratum": "high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9268911480903625,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-7b28f497f7d50e14",
+          "right": "rss-22e6bb67804d547f",
+          "same_event": false,
+          "reason": "Разные сообщения о поведении продуктов Anthropic.",
+          "selection_stratum": "high",
+          "topic_relation": "hierarchy",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9260799884796143,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-fd0bbeaf465c5c18",
+          "right": "rss-ab25907af4ce8a43",
+          "same_event": true,
+          "reason": "Одна атака в Новороссийске, отдельно освещены раненые и ущерб.",
+          "selection_stratum": "high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9260331392288208,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-e799a9e2d6cdb346",
+          "right": "rss-ab9653fcc867326f",
+          "same_event": false,
+          "reason": "Торговля с Ираном и торговля с Китаем.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "business",
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9243903160095215,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-58ccee2828450c4d",
+          "right": "rss-d1b812751529f008",
+          "same_event": false,
+          "reason": "Публикация результата выборов и отдельное требование его отменить.",
+          "selection_stratum": "high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9241453409194946,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-13324c6ddc611ac7",
+          "right": "rss-27aed206263f67de",
+          "same_event": false,
+          "reason": "Разные медицинские вопросы.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "health"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9234333038330078,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-82e0322d7886b8f1",
+          "right": "rss-b66b36b91ed7fcfd",
+          "same_event": false,
+          "reason": "Разные вопросы о физических тренировках.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "health",
+            "sport"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.923265814781189,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-b9d5bdda58e298a0",
+          "right": "rss-500df25335129d17",
+          "same_event": false,
+          "reason": "Ежедневные обзоры трансферов с разными новостями.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "sport"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8997018933296204,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": true,
+          "anchor": false
+        },
+        {
+          "left": "rss-8980027c4866a78d",
+          "right": "rss-1df75c1e1d91353f",
+          "same_event": false,
+          "reason": "Два инцидента в разных школах.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8995069861412048,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-636f33dd1d068c55",
+          "right": "rss-dd597b5b459f4f6d",
+          "same_event": false,
+          "reason": "Разные решения правительства и Совета Федерации.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8991119861602783,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-3d80fb5cf65eb888",
+          "right": "rss-3f4cb544ff12f52c",
+          "same_event": true,
+          "reason": "Один матч «Реала» и «Интера», составы и первый гол.",
+          "selection_stratum": "mid",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "sport"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8986546993255615,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-ce85ad88df3fb830",
+          "right": "rss-de93da0310db63f2",
+          "same_event": false,
+          "reason": "Два отдельных сообщения об OpenAI и безопасности.",
+          "selection_stratum": "mid",
+          "topic_relation": "hierarchy",
+          "shared_categories": [],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8986114263534546,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-873b422ef17b542a",
+          "right": "rss-584cec992925a756",
+          "same_event": false,
+          "reason": "Разные школы в Сосьве и Южном Бутове.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8984609842300415,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-128f97f9923ae6dd",
+          "right": "rss-9c3dbef2bb71d864",
+          "same_event": false,
+          "reason": "Разные атаки в Брянской области и Петербурге.",
+          "selection_stratum": "mid",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics",
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8971729278564453,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-32e4b48a2725b587",
+          "right": "rss-741ab8195038f682",
+          "same_event": false,
+          "reason": "Разные судебные дела в Липецке и Белгороде.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8964015245437622,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-3f1819083c0d884d",
+          "right": "rss-754fc1bed521c999",
+          "same_event": false,
+          "reason": "Удар по судну и отдельный отчет об уничтожении дронов.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.896359920501709,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-38e4ad439b773406",
+          "right": "rss-e11d50899b5495ca",
+          "same_event": false,
+          "reason": "Два отдельных культурных события в Казани.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "entertainment"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8963578939437866,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-6adad8a48483131b",
+          "right": "rss-f59916576c23fefc",
+          "same_event": false,
+          "reason": "Два разных матча национальных сборных.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "sport"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8809537291526794,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-a41f185bc97f917f",
+          "right": "rss-cb70cc3fbebf95ab",
+          "same_event": false,
+          "reason": "Нобелевские премии по разным дисциплинам.",
+          "selection_stratum": "low",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "science"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8812916278839111,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-c63650fa74e19957",
+          "right": "rss-ec6ec762fdc951bc",
+          "same_event": false,
+          "reason": "Две археологические находки в разных местах.",
+          "selection_stratum": "low",
+          "topic_relation": "none",
+          "shared_categories": [
+            "science"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8629684448242188,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-2a41e37ea783e6dc",
+          "right": "rss-62376c3c8fa58cb7",
+          "same_event": false,
+          "reason": "Ветеринарная вакцина и исследование лечения Альцгеймера.",
+          "selection_stratum": "low",
+          "topic_relation": "none",
+          "shared_categories": [
+            "health"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.861187219619751,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-e5f06e0678067438",
+          "right": "rss-a81e04c698a7122d",
+          "same_event": false,
+          "reason": "Два независимых сообщения об атомной станции и когнитивном исследовании.",
+          "selection_stratum": "low",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.8600794672966003,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-452e5eb71ff10e95",
+          "right": "rss-3fa8078bdcb38da3",
+          "same_event": false,
+          "reason": "Разные космические запуски Starship и Crew-13.",
+          "selection_stratum": "low",
+          "topic_relation": "none",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8555805683135986,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-6ab4575afe96dd80",
+          "right": "rss-da86049c623a796b",
+          "same_event": true,
+          "reason": "Один парламентский запрет на использование умных очков.",
+          "selection_stratum": "cross_source_high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics",
+            "technology"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9736014604568481,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-b1de015381c09075",
+          "right": "rss-d51a0e44d39b9be3",
+          "same_event": true,
+          "reason": "Вручение одной премии «Волонтер года».",
+          "selection_stratum": "cross_source_high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "entertainment"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9667283296585083,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-d7032626393c7aab",
+          "right": "rss-593d8b1d26309eda",
+          "same_event": true,
+          "reason": "Одно выступление, в котором Макрон призвал к реформам и увеличению трудовых усилий.",
+          "selection_stratum": "cross_source_high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9619626402854919,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-9fe26edbdc1654bf",
+          "right": "rss-85a9b7d4063e2f34",
+          "same_event": true,
+          "reason": "Одна американская оценка расходов на постоянное базирование войск в Польше.",
+          "selection_stratum": "cross_source_high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9606823325157166,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-9aec5738e079d0db",
+          "right": "rss-a5356e3a0ba14145",
+          "same_event": true,
+          "reason": "Одна оценка РЗС российского экспорта зерновых в новом сезоне.",
+          "selection_stratum": "cross_source_high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "business"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9628314971923828,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-27a8ceb1061c6c8b",
+          "right": "rss-938c30482a44faa3",
+          "same_event": true,
+          "reason": "Один запрос о расходовании 4 млрд евро помощи Украине.",
+          "selection_stratum": "cross_source_high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity",
+            "headline_figure"
+          ],
+          "cosine": 0.9575139284133911,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": true,
+          "anchor": true
+        },
+        {
+          "left": "rss-7e929ecebe318060",
+          "right": "rss-dc14902edbcd4982",
+          "same_event": true,
+          "reason": "Одно судебное решение по делу о массовом убийстве на американской военной базе.",
+          "selection_stratum": "cross_source_high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9548548460006714,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-cb0848cebf04583a",
+          "right": "rss-e787d38f3e301f26",
+          "same_event": true,
+          "reason": "Одна атака с гибелью ребенка в Запорожской области.",
+          "selection_stratum": "cross_source_high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics",
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9530789852142334,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-732f324da6e861c0",
+          "right": "rss-6cc6b75b11cbcd85",
+          "same_event": true,
+          "reason": "Один взрыв на тюремной кухне в Теннесси.",
+          "selection_stratum": "cross_source_high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9437965154647827,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-bba70c6243a2bc62",
+          "right": "rss-8360e97143fef822",
+          "same_event": true,
+          "reason": "Один разговор с многодетной матерью о волонтерстве ее детей.",
+          "selection_stratum": "cross_source_high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9417377710342407,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-2427e9d8ee34ee36",
+          "right": "rss-84510896c36e2dca",
+          "same_event": true,
+          "reason": "Один анонс детских счетов итальянским правительством.",
+          "selection_stratum": "cross_source_high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9375051259994507,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-91d76fac8bc95f6c",
+          "right": "rss-a94af5cb8ded670f",
+          "same_event": true,
+          "reason": "Одна отмена ограничений в Пензе и Саратове.",
+          "selection_stratum": "cross_source_high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.93094801902771,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-417b14d59a79546f",
+          "right": "rss-68abfe9938d5200f",
+          "same_event": true,
+          "reason": "Один комментарий Путина об арктических экологических экспедициях.",
+          "selection_stratum": "cross_source_high",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.9289429187774658,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-b7c19beaae1d3900",
+          "right": "rss-78f77b523d301e44",
+          "same_event": true,
+          "reason": "Одна попытка атаки на Threod Systems под Таллином.",
+          "selection_stratum": "cross_source_high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9233919382095337,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": true,
+          "anchor": true
+        },
+        {
+          "left": "rss-c970e3338de29af9",
+          "right": "rss-b6782b12a7d7c650",
+          "same_event": true,
+          "reason": "Одна проверка ФАС цен производителей тепличных овощей.",
+          "selection_stratum": "cross_source_high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "business"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9231797456741333,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": true,
+          "anchor": true
+        },
+        {
+          "left": "rss-c752a4635d5d82d6",
+          "right": "rss-0fd02a27e4b14d99",
+          "same_event": false,
+          "reason": "Разные рынки и показатели цен.",
+          "selection_stratum": "cross_source_mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "business"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8799294233322144,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-2e84074f16ad1005",
+          "right": "rss-ea5b95b58b412bd1",
+          "same_event": false,
+          "reason": "Ограничения в разных аэропортах.",
+          "selection_stratum": "cross_source_mid",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8800813555717468,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-2942670ac6984639",
+          "right": "rss-ec042c26ad192b25",
+          "same_event": true,
+          "reason": "Один приговор Коваленко за ролик с Мамаева кургана.",
+          "selection_stratum": "cross_source_mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8796511888504028,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-0f135c8ad01dae9c",
+          "right": "rss-76eb2e5927651987",
+          "same_event": false,
+          "reason": "Начало отопительного сезона и поручение о страховании жилья.",
+          "selection_stratum": "cross_source_mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8803660273551941,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-bf3968c06af4a1a5",
+          "right": "rss-2db3bb611d3db9e8",
+          "same_event": false,
+          "reason": "Отдельные высказывания о добровольчестве без общей конкретной новости.",
+          "selection_stratum": "cross_source_mid",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.8805728554725647,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-a8e77e16364c0485",
+          "right": "rss-f5efcc8aa6166137",
+          "same_event": false,
+          "reason": "Диагностика осложнений и рекомендации по профилактике омикрона.",
+          "selection_stratum": "cross_source_mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "health",
+            "science"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8806718587875366,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-a5b6e1c785262cb9",
+          "right": "rss-96981f510fc057a6",
+          "same_event": false,
+          "reason": "Обсуждение полномочий НАТО и отдельное заявление генсека ООН.",
+          "selection_stratum": "cross_source_mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8781079053878784,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-003e0f7c0bbba4af",
+          "right": "rss-910b78faa4417095",
+          "same_event": false,
+          "reason": "Два ДТП в разных регионах.",
+          "selection_stratum": "cross_source_mid",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8780744671821594,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-5264e36982670dd7",
+          "right": "rss-b785ba09f2994b1b",
+          "same_event": false,
+          "reason": "Переброска резервов и реакция на инцидент с судном.",
+          "selection_stratum": "cross_source_mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8776856660842896,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-fe9e90eefb12ca40",
+          "right": "rss-e37b0cac445dedd4",
+          "same_event": false,
+          "reason": "Кадетский бал и членство в хоккейной федерации.",
+          "selection_stratum": "cross_source_mid",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.877609133720398,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-1f1ff4fd277fccb1",
+          "right": "rss-47021ef4986d979e",
+          "same_event": false,
+          "reason": "Перенаправление гражданского рейса и катастрофа военного самолета.",
+          "selection_stratum": "cross_source_mid",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8825973272323608,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-1f7e3660c3adee35",
+          "right": "rss-762d0179282234d6",
+          "same_event": false,
+          "reason": "Два высказывания разных спикеров о волонтерстве.",
+          "selection_stratum": "cross_source_mid",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.877352237701416,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-db6c105f952370d9",
+          "right": "rss-c5d5b3acfaa6a7e0",
+          "same_event": false,
+          "reason": "Отдельное высказывание на церемонии и вручение награды.",
+          "selection_stratum": "cross_source_mid",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.883293628692627,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-0f2e3d0ef8c669b5",
+          "right": "rss-d1f8d91349afb7f4",
+          "same_event": false,
+          "reason": "Разные разработки и производственные задачи.",
+          "selection_stratum": "cross_source_mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8837280869483948,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-aa29414d4ae6ad7c",
+          "right": "rss-85b60d33488708e5",
+          "same_event": false,
+          "reason": "Решение о мере пресечения и побег другого человека.",
+          "selection_stratum": "cross_source_low",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8375122547149658,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-8d7038e8ed81b8ec",
+          "right": "rss-8b6d003854289242",
+          "same_event": false,
+          "reason": "Военное применение спутников и эксперимент с термоядерной плазмой.",
+          "selection_stratum": "cross_source_low",
+          "topic_relation": "none",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8374547362327576,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-bec3e13485855330",
+          "right": "rss-1cadbdf3a036cc64",
+          "same_event": false,
+          "reason": "Прогноз погоды и ремонт городских сетей.",
+          "selection_stratum": "cross_source_low",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.8375513553619385,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-300f97ae75fe1181",
+          "right": "rss-cd0310bd693b3815",
+          "same_event": false,
+          "reason": "Два разных дела в разных регионах.",
+          "selection_stratum": "cross_source_low",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8374207019805908,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-6cb012d703b13278",
+          "right": "rss-846778a71db73206",
+          "same_event": false,
+          "reason": "Административные протоколы и рекомендации по подготовке бочек.",
+          "selection_stratum": "cross_source_low",
+          "topic_relation": "none",
+          "shared_categories": [
+            "science"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8375980257987976,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-57e79d5c5c2dcfed",
+          "right": "rss-fffb0ab7d640a9b7",
+          "same_event": true,
+          "reason": "Реакция российского МИД на один разговор Макрона и Бернэма.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9814244508743286,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-3d29d9a82761b3b0",
+          "right": "rss-4f62979a46ffdc1a",
+          "same_event": true,
+          "reason": "Один указ о присвоении звания Трутневу.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9800695776939392,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-07b40eaa72a303c0",
+          "right": "rss-3d4f4df34696692b",
+          "same_event": true,
+          "reason": "Одно задержание журналиста Михаила Акинченко.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9708528518676758,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-222969c8f1846f3e",
+          "right": "rss-53b74c2ad7e6651c",
+          "same_event": true,
+          "reason": "Одна поправка о льготном приёме олимпиадников.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9582359790802002,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-1b3156ca6e367029",
+          "right": "rss-6adab082e7ef849d",
+          "same_event": true,
+          "reason": "Один визит делегации КНДР в Россию.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9567107558250427,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-2ce2fcad6661ba53",
+          "right": "rss-a0f59defc5727a1c",
+          "same_event": true,
+          "reason": "Одно сообщение о возможном повышении пошлин до 45%.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "business",
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity",
+            "headline_figure"
+          ],
+          "cosine": 0.9547016620635986,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-46e0d5d87a227980",
+          "right": "rss-8a1e1ab98aae2582",
+          "same_event": true,
+          "reason": "Один эпизод с перехватом 15 дронов на московском направлении.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics",
+            "technology"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9533640742301941,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-4cc45deb7893141c",
+          "right": "rss-50626525253f14a9",
+          "same_event": true,
+          "reason": "Один призыв Меркель усилить участие Европы в переговорах.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9526017904281616,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-46e0d5d87a227980",
+          "right": "rss-c1698b067e8ea25c",
+          "same_event": true,
+          "reason": "Ещё одна публикация об эпизоде с 15 дронами.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics",
+            "technology"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9520546197891235,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-a9453d5db26ab926",
+          "right": "rss-c6ab1fdc9813077f",
+          "same_event": true,
+          "reason": "Один анонс автомобильного устройства Яндекса.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9496241807937622,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-4d006d975c5b76f3",
+          "right": "rss-39346ae3ef29577e",
+          "same_event": true,
+          "reason": "Сводка об одних и тех же четырёх толчках у Курил.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "science"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.945964515209198,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-420dd02f444c1977",
+          "right": "rss-44dc7e1900e142cb",
+          "same_event": true,
+          "reason": "Одно обращение Трампа за выделением 1,5 трлн долларов на оборону.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity",
+            "headline_figure"
+          ],
+          "cosine": 0.944750964641571,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-35f45473dc96a999",
+          "right": "rss-7e89da70394914bb",
+          "same_event": true,
+          "reason": "Одна утверждённая программа геологоразведки и её целевой показатель.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.943694531917572,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-35e3f89f0066aac1",
+          "right": "rss-537c87eb3d00a154",
+          "same_event": true,
+          "reason": "Две передачи одного ответа Медведева.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9231432676315308,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": true,
+          "anchor": true
+        },
+        {
+          "left": "rss-5ec3430cfa137f12",
+          "right": "rss-f9427897529d85d3",
+          "same_event": true,
+          "reason": "Одно землетрясение в Чечне магнитудой 3.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "science"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9212852120399475,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-16085f631deb658e",
+          "right": "rss-d75b13bb2d21e330",
+          "same_event": true,
+          "reason": "Одна переброска дополнительных беспилотников на Ближний Восток.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics",
+            "technology"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9202397465705872,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-1e3501b8107f4388",
+          "right": "rss-f04aa2908f1d572a",
+          "same_event": false,
+          "reason": "Одно заявление об истории альянса, другое о готовности сотрудничать.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9185391664505005,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-1a8cfc47fc3abee4",
+          "right": "rss-3f2641afd69b60d9",
+          "same_event": true,
+          "reason": "Одна публикация стенограммы одного разговора.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9183766841888428,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-26ece56735c4c26a",
+          "right": "rss-3074b33a26f980af",
+          "same_event": true,
+          "reason": "Одно объявление гендиректора Twitch об уходе.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "business"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.91737961769104,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-1956a97a8e9bc5db",
+          "right": "rss-6dbb8a5748a8d36e",
+          "same_event": true,
+          "reason": "Два сообщения об итогах одного обсуждения ПВО на встрече НАТО.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9155634641647339,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-410770d6c419cfd2",
+          "right": "rss-2a38f44c7a76cec4",
+          "same_event": true,
+          "reason": "Одна встреча Путина и Пашиняна в Кремле.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9138234853744507,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-5be8e6ed5f408b41",
+          "right": "rss-27ba0a6d22d04ecb",
+          "same_event": true,
+          "reason": "Одни ограничения на работу Нижнекамского аэропорта, в первом тексте также упомянута Бугульма.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9137108325958252,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-083d1cdccf6689e6",
+          "right": "rss-04677a67486e9737",
+          "same_event": false,
+          "reason": "Оценка политики НАТО и отдельное высказывание об отправке войск.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9127140045166016,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-c95465ad35cfe1b1",
+          "right": "rss-5700764381cc8326",
+          "same_event": false,
+          "reason": "В описаниях названы разные даты календарного события.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "science"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9119119048118591,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-472e4128c42e9262",
+          "right": "rss-b6351b2659a1175e",
+          "same_event": true,
+          "reason": "Оба текста передают одно высказывание Белоусова о роли технологий.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9115883111953735,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-038a8bb016de1dd6",
+          "right": "rss-d9fa6f27acc056d4",
+          "same_event": false,
+          "reason": "Разговор об исполнении желаний и отдельная шутка о еде.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.8794423937797546,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-1a8cfc47fc3abee4",
+          "right": "rss-31c3bb573893a1d9",
+          "same_event": false,
+          "reason": "Публикация стенограммы и последующая реакция на её появление.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8788428902626038,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-2de360a9c5f5420d",
+          "right": "rss-9e706b00aa8ed147",
+          "same_event": false,
+          "reason": "Статистика преступлений и сводка о перехватах дронов.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8785709738731384,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-57e79d5c5c2dcfed",
+          "right": "rss-35e3f89f0066aac1",
+          "same_event": false,
+          "reason": "Разные реакции на одну стенограмму от разных участников.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8785253763198853,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-f04aa2908f1d572a",
+          "right": "rss-f2e8b732580335c0",
+          "same_event": false,
+          "reason": "Разные утверждения Рютте, без установленного общего сообщения по RSS.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8783871531486511,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-2a38f44c7a76cec4",
+          "right": "rss-ba9685c247fbdfd4",
+          "same_event": false,
+          "reason": "Встреча в Кремле и самостоятельный экспертный прогноз об ЕАЭС.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8774545192718506,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-614cd4052b71449c",
+          "right": "rss-19a07786df01ac9e",
+          "same_event": false,
+          "reason": "Два разных случая гибели людей, населённые пункты различаются.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8772241473197937,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-550a7f3759761aee",
+          "right": "rss-19b76d26dd330af0",
+          "same_event": false,
+          "reason": "Разные публичные заявления о разных предметах.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.8770517110824585,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-f726d40687ac83b4",
+          "right": "rss-19a07786df01ac9e",
+          "same_event": false,
+          "reason": "Стрельба в Шарье и происшествие в Брянской области.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8768290281295776,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-06d8138aba52f721",
+          "right": "rss-3eb0bd88f3361b54",
+          "same_event": false,
+          "reason": "Разные землетрясения по месту и магнитуде.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "science"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8765214681625366,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-b4767c2da9a2e76f",
+          "right": "rss-4983675af0c93d5a",
+          "same_event": false,
+          "reason": "Полномочия по парковкам и отдельный проект по доступной среде.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8764245510101318,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-45ee36c77ce1f5b3",
+          "right": "rss-4983675af0c93d5a",
+          "same_event": false,
+          "reason": "Два разных поручения по импорту и доступной среде.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "business",
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8764051198959351,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-27ba0a6d22d04ecb",
+          "right": "rss-d14bc7f8a844238c",
+          "same_event": false,
+          "reason": "Аэропорты Нижнекамска и Тамбова.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8763759136199951,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-8e103b8854bf8374",
+          "right": "rss-16c64b17a093ee28",
+          "same_event": false,
+          "reason": "Муниципальная проверка дорог и политические события в другой стране.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.8763729333877563,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-45ee36c77ce1f5b3",
+          "right": "rss-818dcc740f4c0558",
+          "same_event": false,
+          "reason": "Разные поручения об импорте и инвестиционном вычете.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "business",
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8756872415542603,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-2c30b3a3c429c318",
+          "right": "rss-bb0e9f70678641af",
+          "same_event": true,
+          "reason": "Оба текста об ограблении одной ведущей в Лондоне.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8748051524162292,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-1956a97a8e9bc5db",
+          "right": "rss-f2e8b732580335c0",
+          "same_event": false,
+          "reason": "Один материал об итогах решения по ПВО, второй об общей оценке угроз.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8746231198310852,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-083d1cdccf6689e6",
+          "right": "rss-40942dc4219535bf",
+          "same_event": false,
+          "reason": "Два высказывания Пескова по разным предметам.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8742074370384216,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-ba1f42bad492efff",
+          "right": "rss-415085c5aa83a4e6",
+          "same_event": false,
+          "reason": "Новость о Борисовке, а предоставленный фрагмент онлайна описывает Перегор.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8732964396476746,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-6adab082e7ef849d",
+          "right": "rss-edffb72fbad8010c",
+          "same_event": false,
+          "reason": "Визит в Россию и отдельное событие с делегацией в Пекине.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8726736307144165,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-2de360a9c5f5420d",
+          "right": "rss-2dbf7cb6a93e59f4",
+          "same_event": false,
+          "reason": "Один спикер, разные данные о преступности и реновации.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8724702000617981,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-2d14269c4830f106",
+          "right": "rss-17edca4dd94d465c",
+          "same_event": false,
+          "reason": "Парковка самокатов и ограничения в аэропорту.",
+          "selection_stratum": "cross_source_neighbors",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8720904588699341,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-dfd6f667da9ddbc7",
+          "right": "rss-cd00e6f243c7f218",
+          "same_event": false,
+          "reason": "Использование ИИ в британских документах и модель для обучения роботов.",
+          "selection_stratum": "compatible_topics",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8608605861663818,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-1698a86e64ae009d",
+          "right": "rss-47a5d93297656f41",
+          "same_event": false,
+          "reason": "Оптимизация памяти агента и высказывание об угрозах от математических моделей.",
+          "selection_stratum": "compatible_topics",
+          "topic_relation": "hierarchy",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.853351354598999,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-3b8adb5f8b00b3a0",
+          "right": "rss-6c78ca7f6edd910f",
+          "same_event": false,
+          "reason": "Стандарт подключения инструментов и функция кратких пересказов аудиокниг.",
+          "selection_stratum": "compatible_topics",
+          "topic_relation": "hierarchy",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.848433256149292,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-47a5d93297656f41",
+          "right": "rss-cd00e6f243c7f218",
+          "same_event": false,
+          "reason": "Оценка угроз от моделей и выпуск модели для роботов.",
+          "selection_stratum": "compatible_topics",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8480737209320068,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-1817aef8197173cc",
+          "right": "rss-1698a86e64ae009d",
+          "same_event": false,
+          "reason": "Выпуск офисных приложений Amazon и независимый эксперимент с агентом.",
+          "selection_stratum": "compatible_topics",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8443852663040161,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-31b576848b0b838a",
+          "right": "rss-5fdaec80aa42bdcb",
+          "same_event": false,
+          "reason": "Выпуск модели с шифрованием и обзор инструментов для специалистов 1С.",
+          "selection_stratum": "compatible_topics",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.841794490814209,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        }
+      ]
+    },
+    "event_blind": {
+      "pair_count": 58,
+      "positive_pairs": 21,
+      "graph_route": {
+        "true_positive": 0,
+        "false_positive": 2,
+        "false_negative": 21
+      },
+      "category_route": {
+        "true_positive": 18,
+        "false_positive": 33,
+        "false_negative": 3
+      },
+      "baseline": {
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 21
+      },
+      "strict": {
+        "true_positive": 5,
+        "false_positive": 2,
+        "false_negative": 16
+      },
+      "anchor": {
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 21
+      },
+      "pairs": [
+        {
+          "left": "rss-056e3aa3301cf2c7",
+          "right": "rss-ab28911af85e0da4",
+          "same_event": true,
+          "reason": "Одно разъяснение Минцифры о проекте регулирования доменов.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society",
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9645117521286011,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-b93dddfae94f03b4",
+          "right": "rss-7783190820151f41",
+          "same_event": true,
+          "reason": "Одно объявление онлайн-олимпиады ко Дню математика.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9534779191017151,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-3ce32bf89ac54569",
+          "right": "rss-4a92f188be46180b",
+          "same_event": true,
+          "reason": "Одна юбилейная программа Музея Москвы.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "entertainment"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.944433331489563,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-9dd0dd5042803ddc",
+          "right": "rss-a1dbe9eaaf1a752d",
+          "same_event": false,
+          "reason": "Разные районные управы.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.943792462348938,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-d7a1eaa281db142d",
+          "right": "rss-fabd0fdca3268f08",
+          "same_event": true,
+          "reason": "Один анонс министерской сессии российско-арабского форума.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9422823190689087,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-da11b9620d8b553a",
+          "right": "rss-22f7739dfefdc547",
+          "same_event": false,
+          "reason": "Разные заявления о московской образовательной инфраструктуре.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9311833381652832,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-e880e03677a2a3a5",
+          "right": "rss-cbd4d74f4cd4943d",
+          "same_event": true,
+          "reason": "Одно обвинение Apple, в котором фигурирует 481 коммерческая тайна.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9309284090995789,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-af07dd64baf57ed2",
+          "right": "rss-2688d1d308e7345d",
+          "same_event": true,
+          "reason": "Один запрет продажи алкогольного глинтвейна на петербургской ярмарке.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.9248515367507935,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-f5e3cee1bc088f1a",
+          "right": "rss-aaeb03780a94cf30",
+          "same_event": false,
+          "reason": "Разные симптомы и рекомендации.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "health"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.92258620262146,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-889c7418ca6005e6",
+          "right": "rss-072b7da4ca6ed15d",
+          "same_event": true,
+          "reason": "Один приговор группе подростков в Ижевске за нападения и кражи.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9219402074813843,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-86aff5ede3361afb",
+          "right": "rss-fee1ae631dd24036",
+          "same_event": true,
+          "reason": "Один штраф Valve.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9216169118881226,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-937308ad64554667",
+          "right": "rss-ee5c709c0be13d2d",
+          "same_event": true,
+          "reason": "Один эпизод школьного отравления в Краснодарском крае.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9211406707763672,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-9f6f4a1d93fe3f84",
+          "right": "rss-fa6d909cf4764006",
+          "same_event": false,
+          "reason": "Разные события, связанные с одной теннисисткой.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "sport"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.921083927154541,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-86a83407d7ef7b8e",
+          "right": "rss-c02e47ffcf1be74c",
+          "same_event": true,
+          "reason": "Один анонс ленты Telegram.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9176554083824158,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": true,
+          "anchor": false
+        },
+        {
+          "left": "rss-27c36e1767432055",
+          "right": "rss-bced6196e42975c0",
+          "same_event": true,
+          "reason": "Один анонс ответа МИД РФ на закрытие границы Эстонией.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9198753833770752,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": true,
+          "anchor": false
+        },
+        {
+          "left": "rss-71f678f0c01e0e20",
+          "right": "rss-1c853ccdbd2c7f2c",
+          "same_event": true,
+          "reason": "Одно нападение школьницы в Канске.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9192430973052979,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-b3a8f1497d409e40",
+          "right": "rss-0cd26dd9d1331cbb",
+          "same_event": false,
+          "reason": "Психологическая рекомендация и медицинский комментарий.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "health"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9180330038070679,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-79d298bfc9fe08a8",
+          "right": "rss-dc079e1fb67b850d",
+          "same_event": false,
+          "reason": "Действия экспериментального ИИ и уход сотрудника компании.",
+          "selection_stratum": "high",
+          "topic_relation": "hierarchy",
+          "shared_categories": [],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.917259693145752,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-eedc20d763863a4e",
+          "right": "rss-b10aa2200424d290",
+          "same_event": false,
+          "reason": "Правила поступления в вуз и правила школьного сочинения.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.916982114315033,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-92ef0226990ff455",
+          "right": "rss-0fb26343bc8a63e5",
+          "same_event": true,
+          "reason": "Одна передача дела политолога в суд.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9168822169303894,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-eae816aaecf53935",
+          "right": "rss-d1b3e1c4c8b99026",
+          "same_event": false,
+          "reason": "Опровержение Албании и отдельное требование Ливии.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9167189598083496,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-0998be2417a015d0",
+          "right": "rss-65f6d4ab61f6468d",
+          "same_event": true,
+          "reason": "Один проект музея в усадьбе Ленинградской области.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "entertainment"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9161630868911743,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-253250e22ebf8f4a",
+          "right": "rss-455470416e3af9ce",
+          "same_event": true,
+          "reason": "Один эстонский проект запрета покупки недвижимости.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9153432846069336,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-a420977703b083a5",
+          "right": "rss-1d7ce16d9520d7e3",
+          "same_event": true,
+          "reason": "Одно обращение властей Нарвы о пересечении границы.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9151523113250732,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-3f940e0a81119de8",
+          "right": "rss-fa3024e6fda76f8e",
+          "same_event": false,
+          "reason": "Две независимые публикации о рынке труда и готовой еде.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "business"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9139983654022217,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-c8993268ba10e287",
+          "right": "rss-f69e3cf7a9419968",
+          "same_event": true,
+          "reason": "Одна поставка топлива второму блоку АЭС «Руппур».",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9135247468948364,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": true,
+          "anchor": false
+        },
+        {
+          "left": "rss-a04798cfdaf8ac88",
+          "right": "rss-498ee19ed06b474c",
+          "same_event": false,
+          "reason": "Разные итоги школьного сочинения по двум регионам.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9131761789321899,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-e0f1a196202b9421",
+          "right": "rss-6b2b9add7fbc222d",
+          "same_event": false,
+          "reason": "Разные медицинские рекомендации.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "health"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9121639728546143,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-6a98f86f145fe365",
+          "right": "rss-766560e5d20e0834",
+          "same_event": true,
+          "reason": "Одно голосование о публикации дополнительных материалов.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics",
+            "society"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8998017311096191,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-16a9e9d413063859",
+          "right": "rss-9bb74eeb2f98a118",
+          "same_event": false,
+          "reason": "Два отдельных концерта.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "entertainment"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8994868993759155,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-5a46057585b2904f",
+          "right": "rss-b4bbae3e12cbfc51",
+          "same_event": false,
+          "reason": "Разные судебные дела.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8994618654251099,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-7a7e85c646081932",
+          "right": "rss-cb7aa9045b55f34f",
+          "same_event": false,
+          "reason": "Два разных музыкальных мероприятия.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "entertainment"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8994084596633911,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-c7498ea54a1d5f21",
+          "right": "rss-fe6511c3bf35aac8",
+          "same_event": false,
+          "reason": "Публикации о разных заболеваниях.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "health"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8993929624557495,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-cf1c08a905121687",
+          "right": "rss-79d1ff0f68968741",
+          "same_event": false,
+          "reason": "Разные уголовные дела в разных городах.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8992319107055664,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-673dd36296c5ad4c",
+          "right": "rss-f0a09ec0b4360a4e",
+          "same_event": false,
+          "reason": "Разные презентации на несвязанных мероприятиях.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.8992086052894592,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-23487e53146721d8",
+          "right": "rss-da146af9fd0b9a30",
+          "same_event": false,
+          "reason": "Разные учебные мероприятия.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8991923332214355,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-63e28c90eff7db40",
+          "right": "rss-1da540e5c1445fc2",
+          "same_event": false,
+          "reason": "Разные объявления музыкальной школы.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "entertainment"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8991721868515015,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": true,
+          "anchor": false
+        },
+        {
+          "left": "rss-2da82efba502d177",
+          "right": "rss-b5c5121d1554f493",
+          "same_event": false,
+          "reason": "Подборка цитат и отдельное выступление.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "entertainment"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8990700840950012,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-429dea241dc043fc",
+          "right": "rss-cb723ec7d3f95181",
+          "same_event": false,
+          "reason": "Описание цифровой экосистемы и инструкция о переводе в другую школу.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8988399505615234,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-0b0b487fa0560e21",
+          "right": "rss-756d42a6d6b836e4",
+          "same_event": false,
+          "reason": "Разные судебные решения.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8987638354301453,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-be9abd78d5afa0a0",
+          "right": "rss-d4387914e5004780",
+          "same_event": false,
+          "reason": "Заявление о будущих действиях и сообщение об отдельном ударе.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8983776569366455,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-3061033e3ade5114",
+          "right": "rss-326b6b9cf5cee5ef",
+          "same_event": false,
+          "reason": "Два заявления разных ведомств о разных действиях.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8982661962509155,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-28b66ab521e77b4d",
+          "right": "rss-e7c416c8c0f5c114",
+          "same_event": false,
+          "reason": "Два отдельных концерта одной школы.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "entertainment"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8977358341217041,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": true,
+          "anchor": false
+        },
+        {
+          "left": "rss-3ec01718de517118",
+          "right": "rss-aca680c0201195dc",
+          "same_event": false,
+          "reason": "Разные медицинские темы.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "health"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8977046012878418,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-9f83990c46bf0a22",
+          "right": "rss-b91e484c531bcf9e",
+          "same_event": false,
+          "reason": "Отдельный проект обновления парка и сезонные работы в парках.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8976963758468628,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-d36dbc0000d5264c",
+          "right": "rss-13d0611418f4e3ee",
+          "same_event": true,
+          "reason": "Одна обложка Time о Макроне.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.897379457950592,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-476047406e81b734",
+          "right": "rss-b21c5528577add12",
+          "same_event": false,
+          "reason": "Два происшествия в разных странах.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8968966007232666,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-d030313e9f8a7c73",
+          "right": "rss-6618349428440344",
+          "same_event": true,
+          "reason": "Один иск об изъятии зданий в Петербурге.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8968067169189453,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-f418acd20920f4a8",
+          "right": "rss-5737e2288896cc5b",
+          "same_event": true,
+          "reason": "Один запуск доставки WB Track в Белоруссии.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "business",
+            "technology"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8960644006729126,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-6ea04312dc628b1f",
+          "right": "rss-7d740650c9c96933",
+          "same_event": false,
+          "reason": "Две разные публикации об ИИ.",
+          "selection_stratum": "mid",
+          "topic_relation": "hierarchy",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8958489298820496,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-7ef3b4f4cee5f2c1",
+          "right": "rss-1e496790916bfeab",
+          "same_event": false,
+          "reason": "Материалы о разных видеоиграх.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "entertainment"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8958308696746826,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-1917dbb402653bd2",
+          "right": "rss-db59a01595236d94",
+          "same_event": false,
+          "reason": "Два предупреждения для разных регионов и ситуаций.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.8953847885131836,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-e0b613e299b5bea1",
+          "right": "rss-366924a709acd219",
+          "same_event": false,
+          "reason": "Комментарии о разных матчах US Open.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "sport"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8953619003295898,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-2b099173f594a0ad",
+          "right": "rss-f56e7f7f3c19f70a",
+          "same_event": false,
+          "reason": "Медицинский материал и обзор компьютеров.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.8953099250793457,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-b8f03e1779835d96",
+          "right": "rss-af1f6efa9a682c88",
+          "same_event": false,
+          "reason": "Разные обзоры финансовых рынков.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "business"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8952503204345703,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-126a52d68afa899b",
+          "right": "rss-c09ede337be16049",
+          "same_event": false,
+          "reason": "Разные медицинские вопросы.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "health"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8950551748275757,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-612dd6e565f12156",
+          "right": "rss-58a10dbec625dc84",
+          "same_event": false,
+          "reason": "Закрытие консульства и отмена спортивного этапа.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.8950483202934265,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-42f9856391c49254",
+          "right": "rss-18fd219a9cdf4555",
+          "same_event": false,
+          "reason": "Два разных судебных дела.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8949138522148132,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        }
+      ]
+    },
+    "category_recent": {
+      "pair_count": 43,
+      "positive_pairs": 25,
+      "graph_route": {
+        "true_positive": 3,
+        "false_positive": 2,
+        "false_negative": 22
+      },
+      "category_route": {
+        "true_positive": 22,
+        "false_positive": 13,
+        "false_negative": 3
+      },
+      "baseline": {
+        "true_positive": 3,
+        "false_positive": 0,
+        "false_negative": 22
+      },
+      "strict": {
+        "true_positive": 12,
+        "false_positive": 0,
+        "false_negative": 13
+      },
+      "anchor": {
+        "true_positive": 10,
+        "false_positive": 0,
+        "false_negative": 15
+      },
+      "pairs": [
+        {
+          "left": "rss-fef0a02259a75ef0",
+          "right": "rss-ab964e3281ae5d18",
+          "same_event": true,
+          "reason": "Один прогноз дизайна юбилейного iPhone 20 Pro.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9817517995834351,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-b3f99174df32fa00",
+          "right": "rss-b7db2a898da28ee5",
+          "same_event": true,
+          "reason": "Один анонс состава модераторов прямой линии.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9675179719924927,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-9d6d11681a736b76",
+          "right": "rss-496f504c0e21141c",
+          "same_event": true,
+          "reason": "Одна публикация AP о доле США и ожидаемом доходе от сделки с активами ЛУКОЙЛа.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "business"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9673469066619873,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": true,
+          "anchor": true
+        },
+        {
+          "left": "rss-6143f4cdc026cfe1",
+          "right": "rss-ea003ee66962e458",
+          "same_event": true,
+          "reason": "Одна гибель сотрудника заповедника.",
+          "selection_stratum": "high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics",
+            "society"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9644620418548584,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-d275ee3ee635ddca",
+          "right": "rss-2059dd7e59872340",
+          "same_event": true,
+          "reason": "Одно задержание двух россиян в Сербии.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9599037766456604,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-cb1094fc7a850629",
+          "right": "rss-55e8d147a5142397",
+          "same_event": true,
+          "reason": "Одна сводка об ударах по объектам питания украинского ВПК.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9590498208999634,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": true,
+          "anchor": true
+        },
+        {
+          "left": "rss-eb4c5183dc91b2a6",
+          "right": "rss-89a4dc3bae2816a0",
+          "same_event": true,
+          "reason": "Один анонс строительства бомбоубежища в Афинах.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9557357430458069,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-0eb68cdc8a3f7a42",
+          "right": "rss-ad87503205870b8e",
+          "same_event": true,
+          "reason": "Один штраф туристам за повреждение рисунка в Чили.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9506452083587646,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-ec6a2e54db01ca73",
+          "right": "rss-fa16ac2d52dfc1cf",
+          "same_event": true,
+          "reason": "Одна депортация за запуск дрона над могилой Наполеона.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9494203329086304,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": true,
+          "anchor": true
+        },
+        {
+          "left": "rss-78ee1ba95ea7e2d8",
+          "right": "rss-7afd8c30e7de518b",
+          "same_event": true,
+          "reason": "Один анонс закупки вертолётов Норвегией.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9469952583312988,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-39a06962d4374345",
+          "right": "rss-3370cc944dca0230",
+          "same_event": true,
+          "reason": "Одно заявление председателя ОБСЕ о кризисе.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9459892511367798,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": true,
+          "anchor": true
+        },
+        {
+          "left": "rss-2089160913737a3d",
+          "right": "rss-3697d0573ba6660d",
+          "same_event": true,
+          "reason": "Один комментарий Рубио на закрытой встрече НАТО.",
+          "selection_stratum": "high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9450961947441101,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-66749b33a3932e1a",
+          "right": "rss-fb153beb105ac291",
+          "same_event": true,
+          "reason": "Один случай отравления угарным газом в Дагестане.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9445098042488098,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-6f0c624d5bb9cddf",
+          "right": "rss-7b794fab16b10264",
+          "same_event": true,
+          "reason": "Одно предупреждение о ледяном дожде в Московском регионе.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9425711631774902,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": true,
+          "anchor": true
+        },
+        {
+          "left": "rss-7606fb7a9e7fb807",
+          "right": "rss-98771d6d1cb76e53",
+          "same_event": true,
+          "reason": "Один инцидент на предприятии в Белгородской области.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9408896565437317,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-ba785036a730de4e",
+          "right": "rss-e0b2a63022516d80",
+          "same_event": true,
+          "reason": "Один швейцарский анонс об ограничениях на выдачу виз.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9405742883682251,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-b02a3640efe46f84",
+          "right": "rss-23444545e95022e5",
+          "same_event": true,
+          "reason": "Одно решение ЕС об освобождении Чехии от взноса.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.9404414892196655,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": true,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-0414d637c01090c9",
+          "right": "rss-e8bc12fea7e06349",
+          "same_event": true,
+          "reason": "Один ответ Хуанга о передаче данных и роли Элис Хуанг.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics",
+            "technology"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.939883828163147,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": true,
+          "anchor": true
+        },
+        {
+          "left": "rss-7a738a62cfe6c756",
+          "right": "rss-f6fb9299046791b7",
+          "same_event": true,
+          "reason": "Одно решение партии Вучича об участии в выборах.",
+          "selection_stratum": "high",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9389113783836365,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": true,
+          "strict": true,
+          "supported": false,
+          "anchor": true
+        },
+        {
+          "left": "rss-e11ed9396c688216",
+          "right": "rss-beb66c9ab1621987",
+          "same_event": true,
+          "reason": "Один анонс встречи американских переговорщиков с представителями трех европейских стран.",
+          "selection_stratum": "high",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.9384862184524536,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": true,
+          "anchor": true
+        },
+        {
+          "left": "rss-3203cc244e8b4f91",
+          "right": "rss-26b304d5cb776cc4",
+          "same_event": true,
+          "reason": "Один инфраструктурный сбой в Еврокомиссии.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8972477912902832,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-efc4008381712a85",
+          "right": "rss-74d89a2235e9ac3b",
+          "same_event": true,
+          "reason": "Один выпуск рекомендаций АНБ по постквантовой криптографии.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8922119736671448,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-a9e628ccc9ad6f0a",
+          "right": "rss-1221dc49a1b1f581",
+          "same_event": true,
+          "reason": "Одно заявление об условии Лагард для работы в ВЭФ.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8932442665100098,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": true,
+          "anchor": false
+        },
+        {
+          "left": "rss-1ca5592fbd060cc4",
+          "right": "rss-9a5bc741fb38a103",
+          "same_event": true,
+          "reason": "Один отчет о двух пострадавших после атак в Энергодаре.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8926500082015991,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-cb7b407c6b521fb9",
+          "right": "rss-93a7d7b46754766b",
+          "same_event": true,
+          "reason": "Одно объявление о поставке Германией ракет ПВО.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8890045285224915,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-229ac653635e4fdc",
+          "right": "rss-3924ce5503cfe2e6",
+          "same_event": false,
+          "reason": "Признание Хуанга и отдельное заявление Трампа о расследовании.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8969841003417969,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-d0f12c9249ebff2f",
+          "right": "rss-4b77de4a45745651",
+          "same_event": false,
+          "reason": "Рекомендации при росте гриппа и исследование о курении.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "health",
+            "science"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8927475214004517,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-5900e9bc9c37012e",
+          "right": "rss-78b130cf9b44d7eb",
+          "same_event": false,
+          "reason": "Вопрос о личном допуске к гостайне и проверка серверов Megaspeed.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8912641406059265,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-3016e78b4a162a88",
+          "right": "rss-8e813687ec3136b4",
+          "same_event": false,
+          "reason": "Прогнозы погоды для разных городов.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "science"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.890740692615509,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-dd410cf4e39993d8",
+          "right": "rss-0d72d188fe379f49",
+          "same_event": false,
+          "reason": "Отдельные происшествия в разных городах.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8900899887084961,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-b2ca5b9d9f8a4a71",
+          "right": "rss-13d51e0b7d8ab804",
+          "same_event": false,
+          "reason": "Две разные встречи губернаторов разных регионов.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8881546258926392,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-4a1befcf1511e47e",
+          "right": "rss-45146d4d842aae6e",
+          "same_event": false,
+          "reason": "Разные ответы Хуанга о чипах и о возвращении на пост главы.",
+          "selection_stratum": "mid",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8930725455284119,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-6143f4cdc026cfe1",
+          "right": "rss-98771d6d1cb76e53",
+          "same_event": false,
+          "reason": "Отдельные атаки в разных регионах.",
+          "selection_stratum": "related_different_events",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "society"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8439065217971802,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-66749b33a3932e1a",
+          "right": "rss-182e4dc8cc56b7cd",
+          "same_event": false,
+          "reason": "Отравление газом и ДТП с грузовиком.",
+          "selection_stratum": "related_different_events",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.8468614816665649,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-39a06962d4374345",
+          "right": "rss-3697d0573ba6660d",
+          "same_event": false,
+          "reason": "Заявление об институте ОБСЕ и комментарий Рубио о другой встрече.",
+          "selection_stratum": "related_different_events",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.809624433517456,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-ba785036a730de4e",
+          "right": "rss-fa16ac2d52dfc1cf",
+          "same_event": false,
+          "reason": "Визовые правила Швейцарии и депортация во Франции.",
+          "selection_stratum": "related_different_events",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8299496173858643,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-7a738a62cfe6c756",
+          "right": "rss-b7db2a898da28ee5",
+          "same_event": false,
+          "reason": "Отказ партии от выборов и объявление модераторов прямой линии.",
+          "selection_stratum": "related_different_events",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [],
+          "cosine": 0.7679312825202942,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-0414d637c01090c9",
+          "right": "rss-3924ce5503cfe2e6",
+          "same_event": false,
+          "reason": "Ответ о передаче данных и отдельное заявление Трампа.",
+          "selection_stratum": "related_different_events",
+          "topic_relation": "none",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8965269923210144,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-0414d637c01090c9",
+          "right": "rss-45146d4d842aae6e",
+          "same_event": false,
+          "reason": "Ответ о передаче данных и ответ о возвращении в Nvidia.",
+          "selection_stratum": "related_different_events",
+          "topic_relation": "none",
+          "shared_categories": [],
+          "shared_anchors": [
+            "entity"
+          ],
+          "cosine": 0.8953872323036194,
+          "graph_route": false,
+          "category_route": false,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-eb4c5183dc91b2a6",
+          "right": "rss-7afd8c30e7de518b",
+          "same_event": false,
+          "reason": "Строительство бомбоубежища и закупка вертолётов.",
+          "selection_stratum": "related_different_events",
+          "topic_relation": "none",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.7851448059082031,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-6f0c624d5bb9cddf",
+          "right": "rss-8e813687ec3136b4",
+          "same_event": false,
+          "reason": "Предупреждение в Московском регионе и прогноз для Смоленска.",
+          "selection_stratum": "related_different_events",
+          "topic_relation": "none",
+          "shared_categories": [
+            "science"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8319746255874634,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-fef0a02259a75ef0",
+          "right": "rss-26b304d5cb776cc4",
+          "same_event": false,
+          "reason": "Информация о дизайне телефона и сбой компьютерных систем.",
+          "selection_stratum": "related_different_events",
+          "topic_relation": "none",
+          "shared_categories": [
+            "technology"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.7734423875808716,
+          "graph_route": false,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        },
+        {
+          "left": "rss-2089160913737a3d",
+          "right": "rss-beb66c9ab1621987",
+          "same_event": false,
+          "reason": "Заявление Рубио на встрече НАТО и отдельные переговоры в Вашингтоне.",
+          "selection_stratum": "related_different_events",
+          "topic_relation": "direct",
+          "shared_categories": [
+            "politics"
+          ],
+          "shared_anchors": [],
+          "cosine": 0.8375886678695679,
+          "graph_route": true,
+          "category_route": true,
+          "baseline": false,
+          "strict": false,
+          "supported": false,
+          "anchor": false
+        }
+      ]
+    }
+  }
+}

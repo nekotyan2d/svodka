@@ -1,0 +1,203 @@
+{
+  "registry_version": "topics-bootstrap-v5",
+  "articles": 20,
+  "scored_articles": 20,
+  "expected_assignments": 16,
+  "original_exact": {
+    "correct": 0,
+    "extra": 0,
+    "missed": 16,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "exact_articles": 4,
+    "abstained_articles": 20,
+    "spurious_articles": 0
+  },
+  "expanded_exact": {
+    "correct": 1,
+    "extra": 0,
+    "missed": 15,
+    "precision": 1.0,
+    "recall": 0.0625,
+    "f1": 0.1176,
+    "exact_articles": 5,
+    "abstained_articles": 19,
+    "spurious_articles": 0
+  },
+  "expanded_contextual": {
+    "correct": 15,
+    "extra": 0,
+    "missed": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.9677,
+    "exact_articles": 19,
+    "abstained_articles": 5,
+    "spurious_articles": 0
+  },
+  "examples": [
+    {
+      "article_id": "rss-20650f5417112097",
+      "expected": [
+        "football"
+      ],
+      "predicted": {
+        "football": "context: МЛС + плей-офф"
+      }
+    },
+    {
+      "article_id": "rss-637769f3dc5f3d9e",
+      "expected": [
+        "asset-seizures"
+      ],
+      "predicted": {
+        "asset-seizures": "context: арестовать + актив"
+      }
+    },
+    {
+      "article_id": "rss-c3e6600d8d229582",
+      "expected": [
+        "crime-investigations"
+      ],
+      "predicted": {
+        "crime-investigations": "context: прокуратура + приговор"
+      }
+    },
+    {
+      "article_id": "rss-23592624e0ca543b",
+      "expected": [
+        "asset-seizures"
+      ],
+      "predicted": {
+        "asset-seizures": "context: изъять + актив"
+      }
+    },
+    {
+      "article_id": "rss-4a5f39c60d787cc2",
+      "expected": [
+        "asset-seizures"
+      ],
+      "predicted": {
+        "asset-seizures": "context: изъять + актив"
+      }
+    },
+    {
+      "article_id": "rss-4eb155ff45b66a4d",
+      "expected": [
+        "crime-investigations"
+      ],
+      "predicted": {
+        "crime-investigations": "context: прокуратура + приговор"
+      }
+    },
+    {
+      "article_id": "rss-ec39a7eabfdc41a6",
+      "expected": [
+        "grain-market"
+      ],
+      "predicted": {
+        "grain-market": "context: зерно + закупить"
+      }
+    },
+    {
+      "article_id": "rss-adab181579042442",
+      "expected": [
+        "grain-market"
+      ],
+      "predicted": {
+        "grain-market": "context: зерно + транзит"
+      }
+    },
+    {
+      "article_id": "rss-b64d1a880abf783c",
+      "expected": [
+        "smart-glasses"
+      ],
+      "predicted": {
+        "smart-glasses": "умные очки"
+      }
+    },
+    {
+      "article_id": "rss-64853669cb87ad46",
+      "expected": [
+        "volunteering"
+      ],
+      "predicted": {
+        "volunteering": "context: волонтер + гуманитарный груз"
+      }
+    },
+    {
+      "article_id": "rss-c036419f8e5b7ba2",
+      "expected": [
+        "volunteering"
+      ],
+      "predicted": {
+        "volunteering": "context: волонтер + выставка"
+      }
+    },
+    {
+      "article_id": "rss-c8ebb3772081a6ba",
+      "expected": [
+        "volunteering"
+      ],
+      "predicted": {
+        "volunteering": "context: волонтерство + проект"
+      }
+    },
+    {
+      "article_id": "rss-0f00b10cae25219b",
+      "expected": [
+        "volunteering"
+      ],
+      "predicted": {
+        "volunteering": "context: волонтер + форум"
+      }
+    },
+    {
+      "article_id": "rss-eec39ad072a82317",
+      "expected": [
+        "volunteering"
+      ],
+      "predicted": {
+        "volunteering": "context: волонтер + помощник"
+      }
+    },
+    {
+      "article_id": "rss-0ec82b969d6496c5",
+      "expected": [
+        "volunteering"
+      ],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-f15b9b47b13e8902",
+      "expected": [
+        "volunteering"
+      ],
+      "predicted": {
+        "volunteering": "context: волонтер + акция"
+      }
+    },
+    {
+      "article_id": "rss-874c1ef501d141c3",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-51c0b5e2a0160730",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-9506d5bd7a5d50d1",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-3ef03c7536c2082e",
+      "expected": [],
+      "predicted": {}
+    }
+  ]
+}

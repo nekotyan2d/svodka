@@ -1,0 +1,166 @@
+{
+  "registry_version": "topics-bootstrap-v2",
+  "articles": 19,
+  "scored_articles": 19,
+  "expected_assignments": 9,
+  "original_exact": {
+    "correct": 0,
+    "extra": 0,
+    "missed": 9,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "exact_articles": 10,
+    "abstained_articles": 19,
+    "spurious_articles": 0
+  },
+  "expanded_exact": {
+    "correct": 0,
+    "extra": 0,
+    "missed": 9,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "exact_articles": 10,
+    "abstained_articles": 19,
+    "spurious_articles": 0
+  },
+  "expanded_contextual": {
+    "correct": 6,
+    "extra": 0,
+    "missed": 3,
+    "precision": 1.0,
+    "recall": 0.6667,
+    "f1": 0.8,
+    "exact_articles": 16,
+    "abstained_articles": 13,
+    "spurious_articles": 0
+  },
+  "examples": [
+    {
+      "article_id": "rss-17e40fdfa91a28be",
+      "expected": [
+        "airport-disruptions"
+      ],
+      "predicted": {
+        "airport-disruptions": "context: аэропорт + приостановить"
+      }
+    },
+    {
+      "article_id": "rss-1f20c849e935ce7f",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-f7096faee212d4a5",
+      "expected": [
+        "airport-disruptions"
+      ],
+      "predicted": {
+        "airport-disruptions": "context: аэропорт + приостановить"
+      }
+    },
+    {
+      "article_id": "rss-c5041744716104f4",
+      "expected": [
+        "civil-aviation"
+      ],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-2034c60bc89a5932",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-dc7fbf02d6756e1f",
+      "expected": [
+        "defence-policy"
+      ],
+      "predicted": {
+        "defence-policy": "context: НАТО + вооруженные силы"
+      }
+    },
+    {
+      "article_id": "rss-03fc23a60d60af7e",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-5740c0e98ce24c42",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-9d7a59fd8869ee02",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-fa02fc0626216f12",
+      "expected": [
+        "diplomacy"
+      ],
+      "predicted": {
+        "diplomacy": "context: переговоры + президент"
+      }
+    },
+    {
+      "article_id": "rss-cf629acb8de1d043",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-a77b5bfe32a4b751",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-c6c32bd21c35f706",
+      "expected": [
+        "tax-policy"
+      ],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-729fee27f3eadab9",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-3365d067df0a1c5f",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-6e870e7ea7721881",
+      "expected": [
+        "museums"
+      ],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-c41ba7edc2a6e8ce",
+      "expected": [],
+      "predicted": {}
+    },
+    {
+      "article_id": "rss-2a86266fb7eb3663",
+      "expected": [
+        "school-education"
+      ],
+      "predicted": {
+        "school-education": "context: школа + учебник"
+      }
+    },
+    {
+      "article_id": "rss-a68edad48880500f",
+      "expected": [
+        "school-education"
+      ],
+      "predicted": {
+        "school-education": "context: школьный + буфет"
+      }
+    }
+  ]
+}

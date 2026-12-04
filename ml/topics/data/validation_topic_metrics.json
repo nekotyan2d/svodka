@@ -1,0 +1,139 @@
+{
+  "registry_version": "topics-bootstrap-v1",
+  "articles": 64,
+  "insufficient_context": 2,
+  "scored_articles": 62,
+  "expected_assignments": 19,
+  "without_registry_match": 45,
+  "with_outside_topic": 49,
+  "assignment": {
+    "aliases": {
+      "correct": 0,
+      "extra": 0,
+      "missed": 19,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_articles": 45,
+      "abstained_articles": 62,
+      "spurious_articles": 0
+    },
+    "e5_top1": {
+      "correct": 14,
+      "extra": 48,
+      "missed": 5,
+      "precision": 0.2258,
+      "recall": 0.7368,
+      "f1": 0.3457,
+      "exact_articles": 12,
+      "abstained_articles": 0,
+      "spurious_articles": 45
+    }
+  },
+  "candidate_retrieval": {
+    "e5_top4": {
+      "correct": 17,
+      "extra": 231,
+      "missed": 2,
+      "precision": 0.0685,
+      "recall": 0.8947,
+      "f1": 0.1273,
+      "exact_articles": 0,
+      "abstained_articles": 0,
+      "spurious_articles": 45
+    },
+    "aliases_plus_e5_top4": {
+      "correct": 17,
+      "extra": 231,
+      "missed": 2,
+      "precision": 0.0685,
+      "recall": 0.8947,
+      "f1": 0.1273,
+      "exact_articles": 0,
+      "abstained_articles": 0,
+      "spurious_articles": 45
+    }
+  },
+  "diagnostic_e5_top1_thresholds": {
+    "0.8": {
+      "correct": 12,
+      "extra": 22,
+      "missed": 7,
+      "precision": 0.3529,
+      "recall": 0.6316,
+      "f1": 0.4528,
+      "exact_articles": 35,
+      "abstained_articles": 28,
+      "spurious_articles": 20
+    },
+    "0.82": {
+      "correct": 8,
+      "extra": 5,
+      "missed": 11,
+      "precision": 0.6154,
+      "recall": 0.4211,
+      "f1": 0.5,
+      "exact_articles": 47,
+      "abstained_articles": 49,
+      "spurious_articles": 5
+    },
+    "0.84": {
+      "correct": 1,
+      "extra": 1,
+      "missed": 18,
+      "precision": 0.5,
+      "recall": 0.0526,
+      "f1": 0.0952,
+      "exact_articles": 45,
+      "abstained_articles": 60,
+      "spurious_articles": 1
+    },
+    "0.86": {
+      "correct": 0,
+      "extra": 0,
+      "missed": 19,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_articles": 45,
+      "abstained_articles": 62,
+      "spurious_articles": 0
+    }
+  },
+  "known_story_deduplication": {
+    "scored_articles": 59,
+    "aliases": {
+      "correct": 0,
+      "extra": 0,
+      "missed": 19,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_articles": 42,
+      "abstained_articles": 59,
+      "spurious_articles": 0
+    },
+    "e5_top1": {
+      "correct": 14,
+      "extra": 45,
+      "missed": 5,
+      "precision": 0.2373,
+      "recall": 0.7368,
+      "f1": 0.359,
+      "exact_articles": 12,
+      "abstained_articles": 0,
+      "spurious_articles": 42
+    },
+    "aliases_plus_e5_top4": {
+      "correct": 17,
+      "extra": 219,
+      "missed": 2,
+      "precision": 0.072,
+      "recall": 0.8947,
+      "f1": 0.1333,
+      "exact_articles": 0,
+      "abstained_articles": 0,
+      "spurious_articles": 42
+    }
+  }
+}

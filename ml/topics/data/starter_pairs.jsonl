@@ -1,0 +1,19 @@
+{"article_id":"rss-02a07abd8e06f8b9","topic_id":"artificial-intelligence","match":true,"reason":"В центре материала сравнение работы систем ИИ и мозга."}
+{"article_id":"rss-db6a54d9fa9a5a34","topic_id":"processors","match":true,"reason":"Материал о конкретных центральных процессорах и их конфигурации."}
+{"article_id":"rss-db6a54d9fa9a5a34","topic_id":"graphics-cards","match":false,"reason":"Описаны CPU, сведения о видеокартах отсутствуют."}
+{"article_id":"rss-0efdb8fae1b5280b","topic_id":"smartphones","match":true,"reason":"Правила учёта непосредственно касаются смартфонов."}
+{"article_id":"rss-dd9bfca9c54c03b3","topic_id":"metro","match":true,"reason":"Основная новость — сроки появления метрополитена."}
+{"article_id":"rss-dd9bfca9c54c03b3","topic_id":"ice-hockey","match":false,"reason":"Новость о строительстве транспортной инфраструктуры."}
+{"article_id":"rss-d65158edf37d869a","topic_id":"artificial-intelligence","match":true,"reason":"Описано применение ИИ для поиска лекарственных кандидатов."}
+{"article_id":"rss-d65158edf37d869a","topic_id":"vaccination","match":false,"reason":"Поиск лекарств против опухолевых клеток не связан с вакцинацией в предоставленном тексте."}
+{"article_id":"rss-b63ff7ce2162a0b7","topic_id":"video-games","match":false,"reason":"Речь о соревновании по робототехнике."}
+{"article_id":"rss-06093c2b7524e07a","topic_id":"key-rate","match":false,"reason":"Приведена статистика инфляции. Решение по ключевой ставке в RSS не описано."}
+{"article_id":"rss-a8790d340d6b4a0f","topic_id":"school-education","match":true,"reason":"Уроки для учащихся проходят в общеобразовательных школах."}
+{"article_id":"rss-e43f304fa5c4d7dc","topic_id":"spaceflight","match":false,"reason":"Прогноз магнитной бури не описывает космический полёт или миссию."}
+{"article_id":"rss-511d16579a2930cd","topic_id":"exoplanet-research","match":false,"reason":"Биологическое исследование о вылуплении эму."}
+{"article_id":"rss-ebd1459197220aaa","topic_id":"mental-disorders","match":true,"reason":"Исследование напрямую посвящено шизофрении."}
+{"article_id":"rss-ebd1459197220aaa","topic_id":"depression","match":false,"reason":"Шизофрения и депрессия — разные расстройства, исследование посвящено первому."}
+{"article_id":"rss-65aaa62f5622dfbc","topic_id":"artificial-intelligence","match":true,"reason":"Описано применение ИИ в московских школах."}
+{"article_id":"rss-65aaa62f5622dfbc","topic_id":"school-education","match":true,"reason":"Описано применение технологии в общеобразовательных школах."}
+{"article_id":"rss-1aaa976b64bc4138","topic_id":"artificial-intelligence","match":true,"reason":"Ключевой элемент материала — использование ИИ в разработке."}
+{"article_id":"rss-2abf70e8fbc21cdb","topic_id":"ice-hockey","match":false,"reason":"Спортивная новость посвящена киокушину, а не хоккею."}

@@ -1,0 +1,899 @@
+{
+  "registry_version": "topics-bootstrap-v6",
+  "features": [
+    "cosine",
+    "gap_from_top",
+    "rank",
+    "title_name_overlap",
+    "text_topic_overlap"
+  ],
+  "threshold": null,
+  "splits": {
+    "train": {
+      "articles": 52,
+      "dates": [
+        "2026-09-02",
+        "2026-11-30"
+      ],
+      "expected_assignments": 38,
+      "lexical": {
+        "correct": 3,
+        "extra": 0,
+        "missed": 35,
+        "precision": 1.0,
+        "recall": 0.0789,
+        "f1": 0.1463,
+        "exact_articles": 20,
+        "abstained_articles": 49,
+        "spurious_articles": 0
+      },
+      "candidate_recall": 0.9211,
+      "with_confirmation": {
+        "correct": 3,
+        "extra": 0,
+        "missed": 35,
+        "precision": 1.0,
+        "recall": 0.0789,
+        "f1": 0.1463,
+        "exact_articles": 20,
+        "abstained_articles": 49,
+        "spurious_articles": 0
+      },
+      "decisions": [
+        {
+          "article_id": "rss-81e38ed6aa7a3502",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-f35fc148513c5832",
+          "expected": [
+            "palaeontology"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-a57e91ff52236470",
+          "expected": [
+            "clinical-research"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-8c7c9a9693e5d213",
+          "expected": [
+            "football"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-f377ac6a1e5e5e18",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-cb9e48e67bdb689b",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-3752c69c4f68a4c3",
+          "expected": [
+            "internet-regulation"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-45088938b529c008",
+          "expected": [
+            "spaceflight"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-571c30467c43f256",
+          "expected": [
+            "literature"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-07be4c23c17435bc",
+          "expected": [
+            "delivery-logistics"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-8666546f29a8609b",
+          "expected": [
+            "navigation-systems"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-2ff5d37fae211278",
+          "expected": [
+            "literature"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-f8e0c580f1b7d0d9",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-141f7ea7d5c4f2ca",
+          "expected": [
+            "depression",
+            "clinical-research"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-6d85cea3e4ec3311",
+          "expected": [
+            "performing-arts"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-35f923ebb75c0e97",
+          "expected": [
+            "video-games"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-d31ccec03feabf1d",
+          "expected": [
+            "performing-arts"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-a57a135abfe305dd",
+          "expected": [
+            "performing-arts"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-14da082672896e98",
+          "expected": [
+            "road-infrastructure"
+          ],
+          "lexical": [
+            "road-infrastructure"
+          ],
+          "with_confirmation": [
+            "road-infrastructure"
+          ]
+        },
+        {
+          "article_id": "rss-7e92bc0cea6a21be",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-3d879432e44ba0a4",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-7eb08a8316dbc527",
+          "expected": [
+            "medical-devices"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-ebae1b0b32c5807a",
+          "expected": [
+            "clinical-research"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-39e99417cded18be",
+          "expected": [
+            "medical-devices",
+            "clinical-research"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-52bcd42159608147",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-66d58375d1b12b57",
+          "expected": [
+            "smartphones"
+          ],
+          "lexical": [
+            "smartphones"
+          ],
+          "with_confirmation": [
+            "smartphones"
+          ]
+        },
+        {
+          "article_id": "rss-6a43daf40b6e0de9",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-77a5a305acc189c6",
+          "expected": [
+            "graphics-cards"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-64efaec52648f139",
+          "expected": [
+            "clinical-research"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-a0e4ff4e528ef89f",
+          "expected": [
+            "smartphones"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-34c537cb9e10b6c2",
+          "expected": [
+            "archaeology"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-3afc05885d0377e1",
+          "expected": [
+            "zoology"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-0a70ff68d594135f",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-8a979e50bd783a9e",
+          "expected": [
+            "genetics"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-44c7fc3e50413e8c",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-344635e3f8a6d852",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-b673a49feeedbbcd",
+          "expected": [
+            "genetics"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-915b73883f79cc06",
+          "expected": [
+            "diplomacy"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-61f95454f848e177",
+          "expected": [
+            "zoology"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-0c3ae9523eb20e9f",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-1bf711583db6b27f",
+          "expected": [
+            "spaceflight"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-ed0105854341d3b8",
+          "expected": [
+            "depression",
+            "clinical-research"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-b186aeed7e577061",
+          "expected": [
+            "smartphones"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-8374244418cea9fe",
+          "expected": [
+            "video-games"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-178bd0f5bdffdf36",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-c9697f986761bafa",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-d3a000e09fb33631",
+          "expected": [
+            "artificial-intelligence"
+          ],
+          "lexical": [
+            "artificial-intelligence"
+          ],
+          "with_confirmation": [
+            "artificial-intelligence"
+          ]
+        },
+        {
+          "article_id": "rss-8127b39eeb7f1b11",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-f3d18faf7c71c252",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-301fa0eff5de68e9",
+          "expected": [
+            "clinical-research"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-6bc4944623e7ec26",
+          "expected": [
+            "archaeology"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-7b7ccb47e99cd32b",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        }
+      ]
+    },
+    "calibration": {
+      "articles": 25,
+      "dates": [
+        "2026-12-01",
+        "2026-12-01"
+      ],
+      "expected_assignments": 13,
+      "lexical": {
+        "correct": 2,
+        "extra": 1,
+        "missed": 11,
+        "precision": 0.6667,
+        "recall": 0.1538,
+        "f1": 0.25,
+        "exact_articles": 15,
+        "abstained_articles": 22,
+        "spurious_articles": 0
+      },
+      "candidate_recall": 1.0,
+      "with_confirmation": {
+        "correct": 2,
+        "extra": 1,
+        "missed": 11,
+        "precision": 0.6667,
+        "recall": 0.1538,
+        "f1": 0.25,
+        "exact_articles": 15,
+        "abstained_articles": 22,
+        "spurious_articles": 0
+      },
+      "decisions": [
+        {
+          "article_id": "rss-992d270489a415db",
+          "expected": [
+            "internet-regulation",
+            "online-platforms"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-23adf2d74c74d70e",
+          "expected": [
+            "video-games"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-09a19567919e19a8",
+          "expected": [
+            "football"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-e94bb9705a46fb15",
+          "expected": [
+            "road-infrastructure"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-c1d48335151640e3",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-97da939e52fdd2bf",
+          "expected": [
+            "artificial-intelligence"
+          ],
+          "lexical": [
+            "artificial-intelligence"
+          ],
+          "with_confirmation": [
+            "artificial-intelligence"
+          ]
+        },
+        {
+          "article_id": "rss-a9647dd747a1d0b8",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-7a2b9e98dde061f9",
+          "expected": [
+            "literature"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-033996dfc62a50c4",
+          "expected": [
+            "archaeology"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-84c5a4a38ca7c83b",
+          "expected": [
+            "processors"
+          ],
+          "lexical": [
+            "processors"
+          ],
+          "with_confirmation": [
+            "processors"
+          ]
+        },
+        {
+          "article_id": "rss-b715609c2bdd346d",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-cb1182ba2b5ec57c",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-60c6d7db05f99edb",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-09e1ba1a1f1bf6aa",
+          "expected": [
+            "literature"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-95834538b1720c51",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-a027d9036d561c46",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-5acf3cbebe328c52",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-5c1cb87b8a0f306a",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-81cfa0514a4f2072",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-64a16b7d73a7c0c7",
+          "expected": [
+            "video-games"
+          ],
+          "lexical": [
+            "artificial-intelligence"
+          ],
+          "with_confirmation": [
+            "artificial-intelligence"
+          ]
+        },
+        {
+          "article_id": "rss-5922fd7c78c701dd",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-62bdc614d0520fbe",
+          "expected": [
+            "key-rate"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-f967e9057d83b7c5",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-57b06a3ffe6db7fe",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-feba7c3664df75cf",
+          "expected": [
+            "archaeology"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        }
+      ]
+    },
+    "test": {
+      "articles": 28,
+      "dates": [
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "expected_assignments": 15,
+      "lexical": {
+        "correct": 2,
+        "extra": 0,
+        "missed": 13,
+        "precision": 1.0,
+        "recall": 0.1333,
+        "f1": 0.2353,
+        "exact_articles": 17,
+        "abstained_articles": 26,
+        "spurious_articles": 0
+      },
+      "candidate_recall": 0.9333,
+      "with_confirmation": {
+        "correct": 2,
+        "extra": 0,
+        "missed": 13,
+        "precision": 1.0,
+        "recall": 0.1333,
+        "f1": 0.2353,
+        "exact_articles": 17,
+        "abstained_articles": 26,
+        "spurious_articles": 0
+      },
+      "decisions": [
+        {
+          "article_id": "rss-16d88bbc481d503b",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-8c32a6624b493f02",
+          "expected": [
+            "online-platforms",
+            "internet-regulation"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-bd71f23397644221",
+          "expected": [
+            "defence-policy"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-e740bedbf915ed2d",
+          "expected": [
+            "archaeology"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-574a04b2fbd7c2fd",
+          "expected": [
+            "video-games"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-a3b3af97e5410994",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-0c48f8f7242dfb1f",
+          "expected": [
+            "astronomy"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-505838189bd38d58",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-a8e1d054421018b4",
+          "expected": [
+            "diplomacy",
+            "press-freedom"
+          ],
+          "lexical": [
+            "press-freedom"
+          ],
+          "with_confirmation": [
+            "press-freedom"
+          ]
+        },
+        {
+          "article_id": "rss-e68ac55ac50777d0",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-db64bf4d7f4e2e80",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-9167e97a2267db43",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-aa00401d20dd0430",
+          "expected": [
+            "diplomacy"
+          ],
+          "lexical": [
+            "diplomacy"
+          ],
+          "with_confirmation": [
+            "diplomacy"
+          ]
+        },
+        {
+          "article_id": "rss-3c37d12650902e5f",
+          "expected": [
+            "diplomacy"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-56b4edfc4395c055",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-9a7e8e5bad45c44b",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-1139dfc4f29dfb2a",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-9b611d9718cce949",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-65e4a98871150e8f",
+          "expected": [
+            "smartphones"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-7a5bf3bbfadcd3a4",
+          "expected": [
+            "diplomacy"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-923c1a4502ae8861",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-ee95edc95b593e47",
+          "expected": [
+            "internet-regulation",
+            "generative-ai"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-e8bf2629082c4017",
+          "expected": [
+            "genetics"
+          ],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-88212fcebf27ec7c",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-1afa5d35cb9577fe",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-1adbd4bbd216663a",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-fd15beb9bb8b8ce7",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        },
+        {
+          "article_id": "rss-5e8b62449b72f3d6",
+          "expected": [],
+          "lexical": [],
+          "with_confirmation": []
+        }
+      ]
+    }
+  }
+}

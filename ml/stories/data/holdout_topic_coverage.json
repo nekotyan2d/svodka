@@ -1,0 +1,1264 @@
+{
+  "pair_count": 34,
+  "correct": 30,
+  "pairs": [
+    {
+      "left": "rss-6ab4575afe96dd80",
+      "right": "rss-da86049c623a796b",
+      "same_event": true,
+      "reason": "Один парламентский запрет на использование умных очков.",
+      "selection_stratum": "cross_source_high",
+      "predicted": true,
+      "cosine": 0.9736,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": false,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": true,
+      "graph_current": false
+    },
+    {
+      "left": "rss-b1de015381c09075",
+      "right": "rss-d51a0e44d39b9be3",
+      "same_event": true,
+      "reason": "Вручение одной премии «Волонтер года».",
+      "selection_stratum": "cross_source_high",
+      "predicted": true,
+      "cosine": 0.9667,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": true,
+      "stories_top1": true,
+      "graph_top4": true,
+      "stories_top4": true,
+      "graph_current": false
+    },
+    {
+      "left": "rss-d7032626393c7aab",
+      "right": "rss-593d8b1d26309eda",
+      "same_event": true,
+      "reason": "Одно выступление, в котором Макрон призвал к реформам и увеличению трудовых усилий.",
+      "selection_stratum": "cross_source_high",
+      "predicted": true,
+      "cosine": 0.962,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": false,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": true,
+      "graph_current": false
+    },
+    {
+      "left": "rss-9fe26edbdc1654bf",
+      "right": "rss-85a9b7d4063e2f34",
+      "same_event": true,
+      "reason": "Одна американская оценка расходов на постоянное базирование войск в Польше.",
+      "selection_stratum": "cross_source_high",
+      "predicted": false,
+      "cosine": 0.9607,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": true,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": false,
+      "graph_current": false
+    },
+    {
+      "left": "rss-9aec5738e079d0db",
+      "right": "rss-a5356e3a0ba14145",
+      "same_event": true,
+      "reason": "Одна оценка РЗС российского экспорта зерновых в новом сезоне.",
+      "selection_stratum": "cross_source_high",
+      "predicted": true,
+      "cosine": 0.9628,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": true,
+      "stories_top1": true,
+      "graph_top4": true,
+      "stories_top4": true,
+      "graph_current": false
+    },
+    {
+      "left": "rss-27a8ceb1061c6c8b",
+      "right": "rss-938c30482a44faa3",
+      "same_event": true,
+      "reason": "Один запрос о расходовании 4 млрд евро помощи Украине.",
+      "selection_stratum": "cross_source_high",
+      "predicted": true,
+      "cosine": 0.9575,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": false,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": true,
+      "graph_current": false
+    },
+    {
+      "left": "rss-7e929ecebe318060",
+      "right": "rss-dc14902edbcd4982",
+      "same_event": true,
+      "reason": "Одно судебное решение по делу о массовом убийстве на американской военной базе.",
+      "selection_stratum": "cross_source_high",
+      "predicted": true,
+      "cosine": 0.9549,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": true,
+      "stories_top1": true,
+      "graph_top4": true,
+      "stories_top4": true,
+      "graph_current": false
+    },
+    {
+      "left": "rss-cb0848cebf04583a",
+      "right": "rss-e787d38f3e301f26",
+      "same_event": true,
+      "reason": "Одна атака с гибелью ребенка в Запорожской области.",
+      "selection_stratum": "cross_source_high",
+      "predicted": true,
+      "cosine": 0.9531,
+      "topic_relation": "direct",
+      "time_window": true,
+      "with_topic_gate": true,
+      "graph_top1": true,
+      "stories_top1": true,
+      "graph_top4": true,
+      "stories_top4": true,
+      "graph_current": true
+    },
+    {
+      "left": "rss-732f324da6e861c0",
+      "right": "rss-6cc6b75b11cbcd85",
+      "same_event": true,
+      "reason": "Один взрыв на тюремной кухне в Теннесси.",
+      "selection_stratum": "cross_source_high",
+      "predicted": true,
+      "cosine": 0.9438,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": false,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": true,
+      "graph_current": false
+    },
+    {
+      "left": "rss-bba70c6243a2bc62",
+      "right": "rss-8360e97143fef822",
+      "same_event": true,
+      "reason": "Один разговор с многодетной матерью о волонтерстве ее детей.",
+      "selection_stratum": "cross_source_high",
+      "predicted": true,
+      "cosine": 0.9417,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": false,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": true,
+      "graph_current": false
+    },
+    {
+      "left": "rss-2427e9d8ee34ee36",
+      "right": "rss-84510896c36e2dca",
+      "same_event": true,
+      "reason": "Один анонс детских счетов итальянским правительством.",
+      "selection_stratum": "cross_source_high",
+      "predicted": false,
+      "cosine": 0.9375,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": true,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": false,
+      "graph_current": false
+    },
+    {
+      "left": "rss-91d76fac8bc95f6c",
+      "right": "rss-a94af5cb8ded670f",
+      "same_event": true,
+      "reason": "Одна отмена ограничений в Пензе и Саратове.",
+      "selection_stratum": "cross_source_high",
+      "predicted": true,
+      "cosine": 0.9309,
+      "topic_relation": "direct",
+      "time_window": true,
+      "with_topic_gate": true,
+      "graph_top1": true,
+      "stories_top1": true,
+      "graph_top4": true,
+      "stories_top4": true,
+      "graph_current": true
+    },
+    {
+      "left": "rss-417b14d59a79546f",
+      "right": "rss-68abfe9938d5200f",
+      "same_event": true,
+      "reason": "Один комментарий Путина об арктических экологических экспедициях.",
+      "selection_stratum": "cross_source_high",
+      "predicted": true,
+      "cosine": 0.9289,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": false,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": true,
+      "graph_current": false
+    },
+    {
+      "left": "rss-b7c19beaae1d3900",
+      "right": "rss-78f77b523d301e44",
+      "same_event": true,
+      "reason": "Одна попытка атаки на Threod Systems под Таллином.",
+      "selection_stratum": "cross_source_high",
+      "predicted": true,
+      "cosine": 0.9234,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": true,
+      "stories_top1": true,
+      "graph_top4": true,
+      "stories_top4": true,
+      "graph_current": false
+    },
+    {
+      "left": "rss-c970e3338de29af9",
+      "right": "rss-b6782b12a7d7c650",
+      "same_event": true,
+      "reason": "Одна проверка ФАС цен производителей тепличных овощей.",
+      "selection_stratum": "cross_source_high",
+      "predicted": false,
+      "cosine": 0.9232,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": true,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": false,
+      "graph_current": false
+    },
+    {
+      "left": "rss-c752a4635d5d82d6",
+      "right": "rss-0fd02a27e4b14d99",
+      "same_event": false,
+      "reason": "Разные рынки и показатели цен.",
+      "selection_stratum": "cross_source_mid",
+      "predicted": false,
+      "cosine": 0.8799,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": true,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": false,
+      "graph_current": false
+    },
+    {
+      "left": "rss-2e84074f16ad1005",
+      "right": "rss-ea5b95b58b412bd1",
+      "same_event": false,
+      "reason": "Ограничения в разных аэропортах.",
+      "selection_stratum": "cross_source_mid",
+      "predicted": false,
+      "cosine": 0.8801,
+      "topic_relation": "direct",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": true,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": false,
+      "graph_current": true
+    },
+    {
+      "left": "rss-2942670ac6984639",
+      "right": "rss-ec042c26ad192b25",
+      "same_event": true,
+      "reason": "Один приговор Коваленко за ролик с Мамаева кургана.",
+      "selection_stratum": "cross_source_mid",
+      "predicted": true,
+      "cosine": 0.8797,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": true,
+      "stories_top1": true,
+      "graph_top4": true,
+      "stories_top4": true,
+      "graph_current": false
+    },
+    {
+      "left": "rss-0f135c8ad01dae9c",
+      "right": "rss-76eb2e5927651987",
+      "same_event": false,
+      "reason": "Начало отопительного сезона и поручение о страховании жилья.",
+      "selection_stratum": "cross_source_mid",
+      "predicted": false,
+      "cosine": 0.8804,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": false,
+      "stories_top1": false,
+      "graph_top4": false,
+      "stories_top4": false,
+      "graph_current": false
+    },
+    {
+      "left": "rss-bf3968c06af4a1a5",
+      "right": "rss-2db3bb611d3db9e8",
+      "same_event": false,
+      "reason": "Отдельные высказывания о добровольчестве без общей конкретной новости.",
+      "selection_stratum": "cross_source_mid",
+      "predicted": false,
+      "cosine": 0.8806,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": false,
+      "stories_top1": false,
+      "graph_top4": false,
+      "stories_top4": false,
+      "graph_current": false
+    },
+    {
+      "left": "rss-a8e77e16364c0485",
+      "right": "rss-f5efcc8aa6166137",
+      "same_event": false,
+      "reason": "Диагностика осложнений и рекомендации по профилактике омикрона.",
+      "selection_stratum": "cross_source_mid",
+      "predicted": false,
+      "cosine": 0.8807,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": false,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": false,
+      "graph_current": false
+    },
+    {
+      "left": "rss-a5b6e1c785262cb9",
+      "right": "rss-96981f510fc057a6",
+      "same_event": false,
+      "reason": "Обсуждение полномочий НАТО и отдельное заявление генсека ООН.",
+      "selection_stratum": "cross_source_mid",
+      "predicted": false,
+      "cosine": 0.8781,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": true,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": false,
+      "graph_current": false
+    },
+    {
+      "left": "rss-003e0f7c0bbba4af",
+      "right": "rss-910b78faa4417095",
+      "same_event": false,
+      "reason": "Два ДТП в разных регионах.",
+      "selection_stratum": "cross_source_mid",
+      "predicted": false,
+      "cosine": 0.8781,
+      "topic_relation": "direct",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": true,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": false,
+      "graph_current": true
+    },
+    {
+      "left": "rss-5264e36982670dd7",
+      "right": "rss-b785ba09f2994b1b",
+      "same_event": false,
+      "reason": "Переброска резервов и реакция на инцидент с судном.",
+      "selection_stratum": "cross_source_mid",
+      "predicted": false,
+      "cosine": 0.8777,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": true,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": false,
+      "graph_current": false
+    },
+    {
+      "left": "rss-fe9e90eefb12ca40",
+      "right": "rss-e37b0cac445dedd4",
+      "same_event": false,
+      "reason": "Кадетский бал и членство в хоккейной федерации.",
+      "selection_stratum": "cross_source_mid",
+      "predicted": false,
+      "cosine": 0.8776,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": false,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": false,
+      "graph_current": false
+    },
+    {
+      "left": "rss-1f1ff4fd277fccb1",
+      "right": "rss-47021ef4986d979e",
+      "same_event": false,
+      "reason": "Перенаправление гражданского рейса и катастрофа военного самолета.",
+      "selection_stratum": "cross_source_mid",
+      "predicted": false,
+      "cosine": 0.8826,
+      "topic_relation": "direct",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": true,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": false,
+      "graph_current": true
+    },
+    {
+      "left": "rss-1f7e3660c3adee35",
+      "right": "rss-762d0179282234d6",
+      "same_event": false,
+      "reason": "Два высказывания разных спикеров о волонтерстве.",
+      "selection_stratum": "cross_source_mid",
+      "predicted": false,
+      "cosine": 0.8774,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": false,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": false,
+      "graph_current": false
+    },
+    {
+      "left": "rss-db6c105f952370d9",
+      "right": "rss-c5d5b3acfaa6a7e0",
+      "same_event": false,
+      "reason": "Отдельное высказывание на церемонии и вручение награды.",
+      "selection_stratum": "cross_source_mid",
+      "predicted": true,
+      "cosine": 0.8833,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": false,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": true,
+      "graph_current": false
+    },
+    {
+      "left": "rss-0f2e3d0ef8c669b5",
+      "right": "rss-d1f8d91349afb7f4",
+      "same_event": false,
+      "reason": "Разные разработки и производственные задачи.",
+      "selection_stratum": "cross_source_mid",
+      "predicted": false,
+      "cosine": 0.8837,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": false,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": false,
+      "graph_current": false
+    },
+    {
+      "left": "rss-aa29414d4ae6ad7c",
+      "right": "rss-85b60d33488708e5",
+      "same_event": false,
+      "reason": "Решение о мере пресечения и побег другого человека.",
+      "selection_stratum": "cross_source_low",
+      "predicted": false,
+      "cosine": 0.8375,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": true,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": false,
+      "graph_current": false
+    },
+    {
+      "left": "rss-8d7038e8ed81b8ec",
+      "right": "rss-8b6d003854289242",
+      "same_event": false,
+      "reason": "Военное применение спутников и эксперимент с термоядерной плазмой.",
+      "selection_stratum": "cross_source_low",
+      "predicted": false,
+      "cosine": 0.8375,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": false,
+      "stories_top1": false,
+      "graph_top4": false,
+      "stories_top4": false,
+      "graph_current": false
+    },
+    {
+      "left": "rss-bec3e13485855330",
+      "right": "rss-1cadbdf3a036cc64",
+      "same_event": false,
+      "reason": "Прогноз погоды и ремонт городских сетей.",
+      "selection_stratum": "cross_source_low",
+      "predicted": false,
+      "cosine": 0.8376,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": false,
+      "stories_top1": false,
+      "graph_top4": false,
+      "stories_top4": false,
+      "graph_current": false
+    },
+    {
+      "left": "rss-300f97ae75fe1181",
+      "right": "rss-cd0310bd693b3815",
+      "same_event": false,
+      "reason": "Два разных дела в разных регионах.",
+      "selection_stratum": "cross_source_low",
+      "predicted": false,
+      "cosine": 0.8374,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": false,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": false,
+      "graph_current": false
+    },
+    {
+      "left": "rss-6cb012d703b13278",
+      "right": "rss-846778a71db73206",
+      "same_event": false,
+      "reason": "Административные протоколы и рекомендации по подготовке бочек.",
+      "selection_stratum": "cross_source_low",
+      "predicted": false,
+      "cosine": 0.8376,
+      "topic_relation": "none",
+      "time_window": true,
+      "with_topic_gate": false,
+      "graph_top1": true,
+      "stories_top1": false,
+      "graph_top4": true,
+      "stories_top4": false,
+      "graph_current": false
+    }
+  ],
+  "registry_version": "topics-bootstrap-v3",
+  "positive_pairs": 16,
+  "predicted": {
+    "true_positive": 13,
+    "false_positive": 1,
+    "false_negative": 3
+  },
+  "with_topic_gate": {
+    "true_positive": 2,
+    "false_positive": 0,
+    "false_negative": 14
+  },
+  "positive_without_compatible_topics": 14,
+  "graph_current": {
+    "true_positive": 2,
+    "false_positive": 3,
+    "false_negative": 14
+  },
+  "graph_top1": {
+    "true_positive": 10,
+    "false_positive": 8,
+    "false_negative": 6
+  },
+  "graph_top4": {
+    "true_positive": 16,
+    "false_positive": 14,
+    "false_negative": 0
+  },
+  "stories_top1": {
+    "true_positive": 7,
+    "false_positive": 0,
+    "false_negative": 9
+  },
+  "stories_top4": {
+    "true_positive": 13,
+    "false_positive": 1,
+    "false_negative": 3
+  },
+  "topic_evidence": {
+    "rss-003e0f7c0bbba4af": {
+      "direct": [
+        "road-accidents"
+      ],
+      "e5_top4": [
+        "road-accidents",
+        "military-drone-events",
+        "road-infrastructure",
+        "football"
+      ]
+    },
+    "rss-0f135c8ad01dae9c": {
+      "direct": [],
+      "e5_top4": [
+        "spaceflight",
+        "football",
+        "electrical-supply",
+        "civil-aviation"
+      ]
+    },
+    "rss-0f2e3d0ef8c669b5": {
+      "direct": [],
+      "e5_top4": [
+        "metro",
+        "military-drone-events",
+        "earthquakes",
+        "road-infrastructure"
+      ]
+    },
+    "rss-0fd02a27e4b14d99": {
+      "direct": [],
+      "e5_top4": [
+        "inflation",
+        "football",
+        "tax-policy",
+        "monetary-policy"
+      ]
+    },
+    "rss-1cadbdf3a036cc64": {
+      "direct": [
+        "road-infrastructure"
+      ],
+      "e5_top4": [
+        "airport-disruptions",
+        "road-infrastructure",
+        "metro",
+        "road-accidents"
+      ]
+    },
+    "rss-1f1ff4fd277fccb1": {
+      "direct": [
+        "civil-aviation"
+      ],
+      "e5_top4": [
+        "airport-disruptions",
+        "military-drone-events",
+        "civil-aviation",
+        "road-accidents"
+      ]
+    },
+    "rss-1f7e3660c3adee35": {
+      "direct": [],
+      "e5_top4": [
+        "defence-policy",
+        "football",
+        "social-benefits",
+        "ice-hockey"
+      ]
+    },
+    "rss-2427e9d8ee34ee36": {
+      "direct": [],
+      "e5_top4": [
+        "social-benefits",
+        "tax-policy",
+        "football",
+        "monetary-policy"
+      ]
+    },
+    "rss-27a8ceb1061c6c8b": {
+      "direct": [],
+      "e5_top4": [
+        "military-drone-events",
+        "football",
+        "depression",
+        "social-benefits"
+      ]
+    },
+    "rss-2942670ac6984639": {
+      "direct": [],
+      "e5_top4": [
+        "crime-investigations",
+        "football",
+        "ice-hockey",
+        "military-drone-events"
+      ]
+    },
+    "rss-2db3bb611d3db9e8": {
+      "direct": [],
+      "e5_top4": [
+        "social-benefits",
+        "military-drone-events",
+        "public-awards",
+        "civil-aviation"
+      ]
+    },
+    "rss-2e84074f16ad1005": {
+      "direct": [
+        "airport-disruptions"
+      ],
+      "e5_top4": [
+        "airport-disruptions",
+        "civil-aviation",
+        "military-drone-events",
+        "spaceflight"
+      ]
+    },
+    "rss-300f97ae75fe1181": {
+      "direct": [],
+      "e5_top4": [
+        "social-benefits",
+        "football",
+        "crime-investigations",
+        "tax-policy"
+      ]
+    },
+    "rss-417b14d59a79546f": {
+      "direct": [],
+      "e5_top4": [
+        "military-drone-events",
+        "official-visits",
+        "mineral-exploration",
+        "metro"
+      ]
+    },
+    "rss-47021ef4986d979e": {
+      "direct": [
+        "civil-aviation"
+      ],
+      "e5_top4": [
+        "military-drone-events",
+        "airport-disruptions",
+        "civil-aviation",
+        "road-accidents"
+      ]
+    },
+    "rss-5264e36982670dd7": {
+      "direct": [],
+      "e5_top4": [
+        "military-drone-events",
+        "defence-policy",
+        "ai-agents",
+        "airport-disruptions"
+      ]
+    },
+    "rss-593d8b1d26309eda": {
+      "direct": [],
+      "e5_top4": [
+        "depression",
+        "official-visits",
+        "tax-policy",
+        "airport-disruptions"
+      ]
+    },
+    "rss-68abfe9938d5200f": {
+      "direct": [],
+      "e5_top4": [
+        "official-visits",
+        "military-drone-events",
+        "spaceflight",
+        "mineral-exploration"
+      ]
+    },
+    "rss-6ab4575afe96dd80": {
+      "direct": [],
+      "e5_top4": [
+        "military-drone-events",
+        "cybersecurity",
+        "artificial-intelligence",
+        "economic-sanctions"
+      ]
+    },
+    "rss-6cb012d703b13278": {
+      "direct": [],
+      "e5_top4": [
+        "earthquakes",
+        "airport-disruptions",
+        "crime-investigations",
+        "ice-hockey"
+      ]
+    },
+    "rss-6cc6b75b11cbcd85": {
+      "direct": [],
+      "e5_top4": [
+        "earthquakes",
+        "military-drone-events",
+        "crime-investigations",
+        "road-accidents"
+      ]
+    },
+    "rss-732f324da6e861c0": {
+      "direct": [],
+      "e5_top4": [
+        "military-drone-events",
+        "crime-investigations",
+        "earthquakes",
+        "road-accidents"
+      ]
+    },
+    "rss-762d0179282234d6": {
+      "direct": [],
+      "e5_top4": [
+        "official-visits",
+        "defence-policy",
+        "military-drone-events",
+        "depression"
+      ]
+    },
+    "rss-76eb2e5927651987": {
+      "direct": [],
+      "e5_top4": [
+        "monetary-policy",
+        "military-drone-events",
+        "defence-policy",
+        "metro"
+      ]
+    },
+    "rss-78f77b523d301e44": {
+      "direct": [],
+      "e5_top4": [
+        "military-drone-events",
+        "cybersecurity",
+        "exoplanet-research",
+        "ai-agents"
+      ]
+    },
+    "rss-7e929ecebe318060": {
+      "direct": [],
+      "e5_top4": [
+        "airport-disruptions",
+        "military-drone-events",
+        "crime-investigations",
+        "economic-sanctions"
+      ]
+    },
+    "rss-8360e97143fef822": {
+      "direct": [],
+      "e5_top4": [
+        "social-benefits",
+        "military-drone-events",
+        "defence-policy",
+        "large-language-models"
+      ]
+    },
+    "rss-84510896c36e2dca": {
+      "direct": [],
+      "e5_top4": [
+        "social-benefits",
+        "tax-policy",
+        "key-rate",
+        "monetary-policy"
+      ]
+    },
+    "rss-846778a71db73206": {
+      "direct": [],
+      "e5_top4": [
+        "earthquakes",
+        "road-infrastructure",
+        "military-drone-events",
+        "processors"
+      ]
+    },
+    "rss-85a9b7d4063e2f34": {
+      "direct": [],
+      "e5_top4": [
+        "defence-policy",
+        "military-drone-events",
+        "spaceflight",
+        "tax-policy"
+      ]
+    },
+    "rss-85b60d33488708e5": {
+      "direct": [],
+      "e5_top4": [
+        "crime-investigations",
+        "exoplanet-research",
+        "depression",
+        "airport-disruptions"
+      ]
+    },
+    "rss-8b6d003854289242": {
+      "direct": [],
+      "e5_top4": [
+        "spaceflight",
+        "metro",
+        "exoplanet-research",
+        "electrical-supply"
+      ]
+    },
+    "rss-8d7038e8ed81b8ec": {
+      "direct": [
+        "military-drone-events"
+      ],
+      "e5_top4": [
+        "military-drone-events",
+        "cybersecurity",
+        "ai-agents",
+        "neural-networks"
+      ]
+    },
+    "rss-910b78faa4417095": {
+      "direct": [
+        "road-accidents"
+      ],
+      "e5_top4": [
+        "road-accidents",
+        "military-drone-events",
+        "social-benefits",
+        "crime-investigations"
+      ]
+    },
+    "rss-91d76fac8bc95f6c": {
+      "direct": [
+        "airport-disruptions"
+      ],
+      "e5_top4": [
+        "airport-disruptions",
+        "civil-aviation",
+        "military-drone-events",
+        "spaceflight"
+      ]
+    },
+    "rss-938c30482a44faa3": {
+      "direct": [],
+      "e5_top4": [
+        "football",
+        "military-drone-events",
+        "press-freedom",
+        "depression"
+      ]
+    },
+    "rss-96981f510fc057a6": {
+      "direct": [],
+      "e5_top4": [
+        "military-drone-events",
+        "airport-disruptions",
+        "official-visits",
+        "defence-policy"
+      ]
+    },
+    "rss-9aec5738e079d0db": {
+      "direct": [],
+      "e5_top4": [
+        "football",
+        "depression",
+        "military-drone-events",
+        "economic-sanctions"
+      ]
+    },
+    "rss-9fe26edbdc1654bf": {
+      "direct": [],
+      "e5_top4": [
+        "defence-policy",
+        "military-drone-events",
+        "key-rate",
+        "spaceflight"
+      ]
+    },
+    "rss-a5356e3a0ba14145": {
+      "direct": [],
+      "e5_top4": [
+        "football",
+        "depression",
+        "military-drone-events",
+        "spaceflight"
+      ]
+    },
+    "rss-a5b6e1c785262cb9": {
+      "direct": [],
+      "e5_top4": [
+        "military-drone-events",
+        "defence-policy",
+        "airport-disruptions",
+        "key-rate"
+      ]
+    },
+    "rss-a8e77e16364c0485": {
+      "direct": [],
+      "e5_top4": [
+        "depression",
+        "vaccination",
+        "neurodegenerative-diseases",
+        "airport-disruptions"
+      ]
+    },
+    "rss-a94af5cb8ded670f": {
+      "direct": [
+        "airport-disruptions"
+      ],
+      "e5_top4": [
+        "airport-disruptions",
+        "civil-aviation",
+        "military-drone-events",
+        "spaceflight"
+      ]
+    },
+    "rss-aa29414d4ae6ad7c": {
+      "direct": [
+        "crime-investigations"
+      ],
+      "e5_top4": [
+        "crime-investigations",
+        "neurodegenerative-diseases",
+        "vaccination",
+        "depression"
+      ]
+    },
+    "rss-b1de015381c09075": {
+      "direct": [],
+      "e5_top4": [
+        "public-awards",
+        "football",
+        "social-benefits",
+        "literature"
+      ]
+    },
+    "rss-b6782b12a7d7c650": {
+      "direct": [],
+      "e5_top4": [
+        "inflation",
+        "economic-sanctions",
+        "monetary-policy",
+        "processors"
+      ]
+    },
+    "rss-b785ba09f2994b1b": {
+      "direct": [],
+      "e5_top4": [
+        "military-drone-events",
+        "airport-disruptions",
+        "defence-policy",
+        "spaceflight"
+      ]
+    },
+    "rss-b7c19beaae1d3900": {
+      "direct": [],
+      "e5_top4": [
+        "military-drone-events",
+        "earthquakes",
+        "cybersecurity",
+        "exoplanet-research"
+      ]
+    },
+    "rss-bba70c6243a2bc62": {
+      "direct": [],
+      "e5_top4": [
+        "football",
+        "military-drone-events",
+        "spaceflight",
+        "ice-hockey"
+      ]
+    },
+    "rss-bec3e13485855330": {
+      "direct": [],
+      "e5_top4": [
+        "ice-hockey",
+        "cybersecurity",
+        "football",
+        "earthquakes"
+      ]
+    },
+    "rss-bf3968c06af4a1a5": {
+      "direct": [],
+      "e5_top4": [
+        "football",
+        "video-games",
+        "school-education",
+        "crime-investigations"
+      ]
+    },
+    "rss-c5d5b3acfaa6a7e0": {
+      "direct": [],
+      "e5_top4": [
+        "public-awards",
+        "literature",
+        "social-benefits",
+        "depression"
+      ]
+    },
+    "rss-c752a4635d5d82d6": {
+      "direct": [],
+      "e5_top4": [
+        "inflation",
+        "football",
+        "military-drone-events",
+        "tax-policy"
+      ]
+    },
+    "rss-c970e3338de29af9": {
+      "direct": [],
+      "e5_top4": [
+        "inflation",
+        "key-rate",
+        "defence-policy",
+        "monetary-policy"
+      ]
+    },
+    "rss-cb0848cebf04583a": {
+      "direct": [
+        "military-drone-events"
+      ],
+      "e5_top4": [
+        "military-drone-events",
+        "football",
+        "crime-investigations",
+        "spaceflight"
+      ]
+    },
+    "rss-cd0310bd693b3815": {
+      "direct": [],
+      "e5_top4": [
+        "military-drone-events",
+        "crime-investigations",
+        "depression",
+        "vaccination"
+      ]
+    },
+    "rss-d1f8d91349afb7f4": {
+      "direct": [],
+      "e5_top4": [
+        "large-language-models",
+        "spaceflight",
+        "military-drone-events",
+        "metro"
+      ]
+    },
+    "rss-d51a0e44d39b9be3": {
+      "direct": [],
+      "e5_top4": [
+        "public-awards",
+        "literature",
+        "football",
+        "social-benefits"
+      ]
+    },
+    "rss-d7032626393c7aab": {
+      "direct": [],
+      "e5_top4": [
+        "tax-policy",
+        "depression",
+        "key-rate",
+        "road-infrastructure"
+      ]
+    },
+    "rss-da86049c623a796b": {
+      "direct": [],
+      "e5_top4": [
+        "cybersecurity",
+        "military-drone-events",
+        "economic-sanctions",
+        "crime-investigations"
+      ]
+    },
+    "rss-db6c105f952370d9": {
+      "direct": [],
+      "e5_top4": [
+        "social-benefits",
+        "military-drone-events",
+        "literature",
+        "civil-aviation"
+      ]
+    },
+    "rss-dc14902edbcd4982": {
+      "direct": [
+        "crime-investigations"
+      ],
+      "e5_top4": [
+        "airport-disruptions",
+        "military-drone-events",
+        "crime-investigations",
+        "economic-sanctions"
+      ]
+    },
+    "rss-e37b0cac445dedd4": {
+      "direct": [],
+      "e5_top4": [
+        "ice-hockey",
+        "diplomacy",
+        "military-drone-events",
+        "official-visits"
+      ]
+    },
+    "rss-e787d38f3e301f26": {
+      "direct": [
+        "military-drone-events"
+      ],
+      "e5_top4": [
+        "military-drone-events",
+        "spaceflight",
+        "cybersecurity",
+        "video-games"
+      ]
+    },
+    "rss-ea5b95b58b412bd1": {
+      "direct": [
+        "airport-disruptions"
+      ],
+      "e5_top4": [
+        "airport-disruptions",
+        "civil-aviation",
+        "military-drone-events",
+        "spaceflight"
+      ]
+    },
+    "rss-ec042c26ad192b25": {
+      "direct": [],
+      "e5_top4": [
+        "crime-investigations",
+        "military-drone-events",
+        "airport-disruptions",
+        "depression"
+      ]
+    },
+    "rss-f5efcc8aa6166137": {
+      "direct": [],
+      "e5_top4": [
+        "vaccination",
+        "cybersecurity",
+        "spaceflight",
+        "military-drone-events"
+      ]
+    },
+    "rss-fe9e90eefb12ca40": {
+      "direct": [],
+      "e5_top4": [
+        "official-visits",
+        "military-drone-events",
+        "diplomacy",
+        "monetary-policy"
+      ]
+    }
+  }
+}

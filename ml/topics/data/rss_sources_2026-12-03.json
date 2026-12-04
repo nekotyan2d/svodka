@@ -1,0 +1,82 @@
+[
+  {
+    "source": "habr.com",
+    "feed_url": "https://habr.com/ru/rss/news/",
+    "items": 40
+  },
+  {
+    "source": "ixbt.com",
+    "feed_url": "https://www.ixbt.com/export/news.rss",
+    "items": 50
+  },
+  {
+    "source": "3dnews.ru",
+    "feed_url": "https://3dnews.ru/news/rss/",
+    "items": 0,
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)>"
+  },
+  {
+    "source": "vc.ru",
+    "feed_url": "https://vc.ru/rss/all",
+    "items": 0,
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)>"
+  },
+  {
+    "source": "lenta.ru",
+    "feed_url": "https://lenta.ru/rss/news",
+    "items": 100
+  },
+  {
+    "source": "rbc.ru",
+    "feed_url": "https://rssexport.rbc.ru/rbcnews/news/30/full.rss",
+    "items": 30
+  },
+  {
+    "source": "ria.ru",
+    "feed_url": "https://ria.ru/export/rss2/archive/index.xml",
+    "items": 0,
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+  },
+  {
+    "source": "tass.ru",
+    "feed_url": "https://tass.ru/rss/v2.xml",
+    "items": 99
+  },
+  {
+    "source": "interfax.ru",
+    "feed_url": "https://www.interfax.ru/rss.asp",
+    "items": 25
+  },
+  {
+    "source": "kommersant.ru",
+    "feed_url": "https://www.kommersant.ru/RSS/news.xml",
+    "items": 100
+  },
+  {
+    "source": "nplus1.ru",
+    "feed_url": "https://nplus1.ru/rss",
+    "items": 10
+  },
+  {
+    "source": "championat.com",
+    "feed_url": "https://www.championat.com/xml/rss_all.xml",
+    "items": 0,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "source": "rg.ru",
+    "feed_url": "https://rg.ru/xml/index.xml",
+    "items": 0,
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)>"
+  },
+  {
+    "source": "aif.ru",
+    "feed_url": "https://aif.ru/rss/news.php",
+    "items": 100
+  },
+  {
+    "source": "mk.ru",
+    "feed_url": "https://www.mk.ru/rss/index.xml",
+    "items": 75
+  }
+]

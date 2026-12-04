@@ -1,0 +1,1051 @@
+{
+  "registry_version": "topics-bootstrap-v1",
+  "model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+  "revision": "1427fd652930e4ba29e8149678df786c240d8825",
+  "score_kind": "logit",
+  "pair_count": 159,
+  "cpu_seconds": 6.91,
+  "articles": 39,
+  "groups": 36,
+  "min_extra_precision": 0.9,
+  "aliases": {
+    "correct": 19,
+    "extra": 0,
+    "missed": 5,
+    "precision": 1.0,
+    "recall": 0.7917,
+    "f1": 0.8837,
+    "exact_articles": 34,
+    "abstained_articles": 20,
+    "spurious_articles": 0
+  },
+  "e5_top1": {
+    "correct": 10,
+    "extra": 29,
+    "missed": 14,
+    "precision": 0.2564,
+    "recall": 0.4167,
+    "f1": 0.3175,
+    "exact_articles": 9,
+    "abstained_articles": 0,
+    "spurious_articles": 17
+  },
+  "reranker_top1": {
+    "correct": 11,
+    "extra": 28,
+    "missed": 13,
+    "precision": 0.2821,
+    "recall": 0.4583,
+    "f1": 0.3492,
+    "exact_articles": 10,
+    "abstained_articles": 0,
+    "spurious_articles": 17
+  },
+  "aliases_plus_reranker": {
+    "correct": 19,
+    "extra": 0,
+    "missed": 5,
+    "precision": 1.0,
+    "recall": 0.7917,
+    "f1": 0.8837,
+    "exact_articles": 34,
+    "abstained_articles": 20,
+    "spurious_articles": 0
+  },
+  "articles_with_accepted_extras": [],
+  "scored_topics": [
+    {
+      "article_id": "rss-02a07abd8e06f8b9",
+      "expected": [
+        "artificial-intelligence"
+      ],
+      "aliases": [
+        "artificial-intelligence"
+      ],
+      "ranked": [
+        {
+          "topic_id": "artificial-intelligence",
+          "score": -2.454773
+        },
+        {
+          "topic_id": "neural-networks",
+          "score": -3.30484
+        },
+        {
+          "topic_id": "generative-ai",
+          "score": -4.40615
+        },
+        {
+          "topic_id": "ai-agents",
+          "score": -5.371067
+        }
+      ]
+    },
+    {
+      "article_id": "rss-db6a54d9fa9a5a34",
+      "expected": [
+        "processors"
+      ],
+      "aliases": [
+        "processors"
+      ],
+      "ranked": [
+        {
+          "topic_id": "processors",
+          "score": -5.015439
+        },
+        {
+          "topic_id": "smartphones",
+          "score": -5.073606
+        },
+        {
+          "topic_id": "computer-hardware",
+          "score": -5.788421
+        },
+        {
+          "topic_id": "graphics-cards",
+          "score": -6.027561
+        }
+      ]
+    },
+    {
+      "article_id": "rss-0efdb8fae1b5280b",
+      "expected": [
+        "smartphones"
+      ],
+      "aliases": [
+        "smartphones"
+      ],
+      "ranked": [
+        {
+          "topic_id": "generative-ai",
+          "score": -3.790872
+        },
+        {
+          "topic_id": "ai-agents",
+          "score": -4.6308
+        },
+        {
+          "topic_id": "smartphones",
+          "score": -6.14245
+        },
+        {
+          "topic_id": "cybersecurity",
+          "score": -6.674975
+        }
+      ]
+    },
+    {
+      "article_id": "rss-dd9bfca9c54c03b3",
+      "expected": [
+        "metro"
+      ],
+      "aliases": [
+        "metro"
+      ],
+      "ranked": [
+        {
+          "topic_id": "metro",
+          "score": -6.592852
+        },
+        {
+          "topic_id": "ice-hockey",
+          "score": -8.115434
+        },
+        {
+          "topic_id": "football",
+          "score": -8.629828
+        },
+        {
+          "topic_id": "depression",
+          "score": -9.173383
+        }
+      ]
+    },
+    {
+      "article_id": "rss-d65158edf37d869a",
+      "expected": [
+        "artificial-intelligence"
+      ],
+      "aliases": [
+        "artificial-intelligence"
+      ],
+      "ranked": [
+        {
+          "topic_id": "neural-networks",
+          "score": -3.702302
+        },
+        {
+          "topic_id": "artificial-intelligence",
+          "score": -3.944149
+        },
+        {
+          "topic_id": "generative-ai",
+          "score": -4.389724
+        },
+        {
+          "topic_id": "ai-agents",
+          "score": -5.367734
+        },
+        {
+          "topic_id": "vaccination",
+          "score": -6.839936
+        }
+      ]
+    },
+    {
+      "article_id": "rss-b59807eb97ba07bd",
+      "expected": [
+        "artificial-intelligence"
+      ],
+      "aliases": [
+        "artificial-intelligence"
+      ],
+      "ranked": [
+        {
+          "topic_id": "artificial-intelligence",
+          "score": -5.141036
+        },
+        {
+          "topic_id": "generative-ai",
+          "score": -5.717147
+        },
+        {
+          "topic_id": "ai-agents",
+          "score": -6.555086
+        },
+        {
+          "topic_id": "large-language-models",
+          "score": -6.962558
+        }
+      ]
+    },
+    {
+      "article_id": "rss-01bc20b2015d706c",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "key-rate",
+          "score": -5.663225
+        },
+        {
+          "topic_id": "monetary-policy",
+          "score": -6.927684
+        },
+        {
+          "topic_id": "large-language-models",
+          "score": -7.25321
+        },
+        {
+          "topic_id": "school-education",
+          "score": -8.409751
+        }
+      ]
+    },
+    {
+      "article_id": "rss-a99544f971caff04",
+      "expected": [
+        "artificial-intelligence",
+        "large-language-models"
+      ],
+      "aliases": [
+        "artificial-intelligence"
+      ],
+      "ranked": [
+        {
+          "topic_id": "neural-networks",
+          "score": -4.119368
+        },
+        {
+          "topic_id": "artificial-intelligence",
+          "score": -5.030172
+        },
+        {
+          "topic_id": "generative-ai",
+          "score": -5.31463
+        },
+        {
+          "topic_id": "ai-agents",
+          "score": -5.839667
+        }
+      ]
+    },
+    {
+      "article_id": "rss-07ea38c8107bc364",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "smartphones",
+          "score": -4.700182
+        },
+        {
+          "topic_id": "computer-hardware",
+          "score": -5.155493
+        },
+        {
+          "topic_id": "processors",
+          "score": -6.768268
+        },
+        {
+          "topic_id": "cybersecurity",
+          "score": -7.172698
+        }
+      ]
+    },
+    {
+      "article_id": "rss-b63ff7ce2162a0b7",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "neural-networks",
+          "score": -3.469215
+        },
+        {
+          "topic_id": "artificial-intelligence",
+          "score": -3.937755
+        },
+        {
+          "topic_id": "video-games",
+          "score": -5.941247
+        },
+        {
+          "topic_id": "computer-hardware",
+          "score": -6.869562
+        }
+      ]
+    },
+    {
+      "article_id": "rss-06093c2b7524e07a",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "key-rate",
+          "score": -3.573029
+        },
+        {
+          "topic_id": "monetary-policy",
+          "score": -3.986489
+        },
+        {
+          "topic_id": "economic-sanctions",
+          "score": -5.320333
+        },
+        {
+          "topic_id": "football",
+          "score": -6.204633
+        }
+      ]
+    },
+    {
+      "article_id": "rss-1126452aba93bb2a",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "key-rate",
+          "score": -8.394317
+        },
+        {
+          "topic_id": "processors",
+          "score": -9.030073
+        },
+        {
+          "topic_id": "monetary-policy",
+          "score": -9.067134
+        },
+        {
+          "topic_id": "metro",
+          "score": -9.139503
+        }
+      ]
+    },
+    {
+      "article_id": "rss-0f5bf9116f24f6bb",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "economic-sanctions",
+          "score": -3.839979
+        },
+        {
+          "topic_id": "key-rate",
+          "score": -4.457193
+        },
+        {
+          "topic_id": "monetary-policy",
+          "score": -5.576086
+        },
+        {
+          "topic_id": "cybersecurity",
+          "score": -6.664364
+        }
+      ]
+    },
+    {
+      "article_id": "rss-73d054a8886ceec2",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "monetary-policy",
+          "score": -7.743659
+        },
+        {
+          "topic_id": "football",
+          "score": -7.77865
+        },
+        {
+          "topic_id": "depression",
+          "score": -8.42487
+        },
+        {
+          "topic_id": "public-transport",
+          "score": -8.982937
+        }
+      ]
+    },
+    {
+      "article_id": "rss-0cec0440c3f1620b",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "economic-sanctions",
+          "score": -5.736628
+        },
+        {
+          "topic_id": "literature",
+          "score": -6.094915
+        },
+        {
+          "topic_id": "metro",
+          "score": -6.584125
+        },
+        {
+          "topic_id": "public-transport",
+          "score": -7.838452
+        }
+      ]
+    },
+    {
+      "article_id": "rss-a8790d340d6b4a0f",
+      "expected": [
+        "school-education"
+      ],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "artificial-intelligence",
+          "score": -4.049128
+        },
+        {
+          "topic_id": "ai-agents",
+          "score": -5.817832
+        },
+        {
+          "topic_id": "school-education",
+          "score": -6.222373
+        },
+        {
+          "topic_id": "literature",
+          "score": -6.882782
+        }
+      ]
+    },
+    {
+      "article_id": "rss-e43f304fa5c4d7dc",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "astronomy",
+          "score": -4.257672
+        },
+        {
+          "topic_id": "key-rate",
+          "score": -7.02232
+        },
+        {
+          "topic_id": "spaceflight",
+          "score": -7.502931
+        },
+        {
+          "topic_id": "cybersecurity",
+          "score": -8.011582
+        }
+      ]
+    },
+    {
+      "article_id": "rss-511d16579a2930cd",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "neurodegenerative-diseases",
+          "score": -3.586821
+        },
+        {
+          "topic_id": "exoplanet-research",
+          "score": -5.578521
+        },
+        {
+          "topic_id": "vaccination",
+          "score": -7.127458
+        },
+        {
+          "topic_id": "depression",
+          "score": -7.442016
+        }
+      ]
+    },
+    {
+      "article_id": "rss-047db0ac815981b2",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "astronomy",
+          "score": -5.598986
+        },
+        {
+          "topic_id": "spaceflight",
+          "score": -6.092656
+        },
+        {
+          "topic_id": "exoplanet-research",
+          "score": -7.931797
+        },
+        {
+          "topic_id": "video-games",
+          "score": -8.277934
+        }
+      ]
+    },
+    {
+      "article_id": "rss-b014b325dbce0ffa",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "neurodegenerative-diseases",
+          "score": -5.238121
+        },
+        {
+          "topic_id": "depression",
+          "score": -6.038706
+        },
+        {
+          "topic_id": "alzheimers-disease",
+          "score": -7.48726
+        },
+        {
+          "topic_id": "economic-sanctions",
+          "score": -8.247244
+        }
+      ]
+    },
+    {
+      "article_id": "rss-1b76502205cd453f",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "neurodegenerative-diseases",
+          "score": -6.062999
+        },
+        {
+          "topic_id": "literature",
+          "score": -7.896489
+        },
+        {
+          "topic_id": "alzheimers-disease",
+          "score": -8.706748
+        },
+        {
+          "topic_id": "cybersecurity",
+          "score": -9.400671
+        }
+      ]
+    },
+    {
+      "article_id": "rss-ebd1459197220aaa",
+      "expected": [
+        "mental-disorders"
+      ],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "neurodegenerative-diseases",
+          "score": -2.899509
+        },
+        {
+          "topic_id": "neural-networks",
+          "score": -3.546006
+        },
+        {
+          "topic_id": "mental-disorders",
+          "score": -3.780017
+        },
+        {
+          "topic_id": "depression",
+          "score": -4.726681
+        }
+      ]
+    },
+    {
+      "article_id": "rss-d7acf393b7fb4a11",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "ai-agents",
+          "score": -4.148695
+        },
+        {
+          "topic_id": "cybersecurity",
+          "score": -6.341296
+        },
+        {
+          "topic_id": "depression",
+          "score": -6.649634
+        },
+        {
+          "topic_id": "vaccination",
+          "score": -7.523743
+        }
+      ]
+    },
+    {
+      "article_id": "rss-09ac47e5b10a5989",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "literature",
+          "score": -6.391968
+        },
+        {
+          "topic_id": "football",
+          "score": -7.645483
+        },
+        {
+          "topic_id": "spaceflight",
+          "score": -8.046154
+        },
+        {
+          "topic_id": "processors",
+          "score": -9.53404
+        }
+      ]
+    },
+    {
+      "article_id": "rss-2abf70e8fbc21cdb",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "ice-hockey",
+          "score": -3.840961
+        },
+        {
+          "topic_id": "football",
+          "score": -6.215659
+        },
+        {
+          "topic_id": "literature",
+          "score": -6.418577
+        },
+        {
+          "topic_id": "spaceflight",
+          "score": -8.186455
+        }
+      ]
+    },
+    {
+      "article_id": "rss-2b5f97d52c3aaf64",
+      "expected": [
+        "artificial-intelligence"
+      ],
+      "aliases": [
+        "artificial-intelligence"
+      ],
+      "ranked": [
+        {
+          "topic_id": "artificial-intelligence",
+          "score": -4.696919
+        },
+        {
+          "topic_id": "generative-ai",
+          "score": -5.595226
+        },
+        {
+          "topic_id": "key-rate",
+          "score": -6.412382
+        },
+        {
+          "topic_id": "cybersecurity",
+          "score": -7.024255
+        }
+      ]
+    },
+    {
+      "article_id": "rss-65aaa62f5622dfbc",
+      "expected": [
+        "artificial-intelligence",
+        "school-education"
+      ],
+      "aliases": [
+        "artificial-intelligence"
+      ],
+      "ranked": [
+        {
+          "topic_id": "artificial-intelligence",
+          "score": -3.632923
+        },
+        {
+          "topic_id": "generative-ai",
+          "score": -5.081583
+        },
+        {
+          "topic_id": "large-language-models",
+          "score": -6.113885
+        },
+        {
+          "topic_id": "ai-agents",
+          "score": -6.188816
+        }
+      ]
+    },
+    {
+      "article_id": "rss-91bf97e593712495",
+      "expected": [
+        "metro"
+      ],
+      "aliases": [
+        "metro"
+      ],
+      "ranked": [
+        {
+          "topic_id": "metro",
+          "score": -6.64006
+        },
+        {
+          "topic_id": "key-rate",
+          "score": -8.158007
+        },
+        {
+          "topic_id": "spaceflight",
+          "score": -9.106404
+        },
+        {
+          "topic_id": "processors",
+          "score": -9.652443
+        }
+      ]
+    },
+    {
+      "article_id": "rss-239dc3aade6bf7e7",
+      "expected": [
+        "artificial-intelligence"
+      ],
+      "aliases": [
+        "artificial-intelligence"
+      ],
+      "ranked": [
+        {
+          "topic_id": "artificial-intelligence",
+          "score": -4.428273
+        },
+        {
+          "topic_id": "ai-agents",
+          "score": -4.976783
+        },
+        {
+          "topic_id": "cybersecurity",
+          "score": -5.969633
+        },
+        {
+          "topic_id": "depression",
+          "score": -6.459895
+        }
+      ]
+    },
+    {
+      "article_id": "rss-2f3faaee3067bf41",
+      "expected": [
+        "metro"
+      ],
+      "aliases": [
+        "metro"
+      ],
+      "ranked": [
+        {
+          "topic_id": "metro",
+          "score": -4.973723
+        },
+        {
+          "topic_id": "video-games",
+          "score": -6.186186
+        },
+        {
+          "topic_id": "football",
+          "score": -7.067308
+        },
+        {
+          "topic_id": "processors",
+          "score": -7.988021
+        }
+      ]
+    },
+    {
+      "article_id": "rss-1aaa976b64bc4138",
+      "expected": [
+        "artificial-intelligence"
+      ],
+      "aliases": [
+        "artificial-intelligence"
+      ],
+      "ranked": [
+        {
+          "topic_id": "neural-networks",
+          "score": -5.084162
+        },
+        {
+          "topic_id": "generative-ai",
+          "score": -5.202637
+        },
+        {
+          "topic_id": "artificial-intelligence",
+          "score": -5.738907
+        },
+        {
+          "topic_id": "ai-agents",
+          "score": -6.026989
+        },
+        {
+          "topic_id": "processors",
+          "score": -8.302941
+        }
+      ]
+    },
+    {
+      "article_id": "rss-36cb89f4fe215f0f",
+      "expected": [
+        "artificial-intelligence"
+      ],
+      "aliases": [
+        "artificial-intelligence"
+      ],
+      "ranked": [
+        {
+          "topic_id": "neural-networks",
+          "score": -3.160541
+        },
+        {
+          "topic_id": "artificial-intelligence",
+          "score": -3.191101
+        },
+        {
+          "topic_id": "generative-ai",
+          "score": -4.176851
+        },
+        {
+          "topic_id": "smartphones",
+          "score": -6.795572
+        }
+      ]
+    },
+    {
+      "article_id": "rss-3cd73cb1453b6718",
+      "expected": [
+        "artificial-intelligence"
+      ],
+      "aliases": [
+        "artificial-intelligence"
+      ],
+      "ranked": [
+        {
+          "topic_id": "ai-agents",
+          "score": -3.991362
+        },
+        {
+          "topic_id": "artificial-intelligence",
+          "score": -4.517577
+        },
+        {
+          "topic_id": "generative-ai",
+          "score": -5.325832
+        },
+        {
+          "topic_id": "processors",
+          "score": -7.845757
+        }
+      ]
+    },
+    {
+      "article_id": "rss-e10df176a84ebc3b",
+      "expected": [
+        "artificial-intelligence"
+      ],
+      "aliases": [
+        "artificial-intelligence"
+      ],
+      "ranked": [
+        {
+          "topic_id": "ai-agents",
+          "score": 0.017183
+        },
+        {
+          "topic_id": "artificial-intelligence",
+          "score": -2.470789
+        },
+        {
+          "topic_id": "large-language-models",
+          "score": -3.442158
+        },
+        {
+          "topic_id": "generative-ai",
+          "score": -3.460384
+        }
+      ]
+    },
+    {
+      "article_id": "rss-f370831c5ac2ef45",
+      "expected": [
+        "artificial-intelligence"
+      ],
+      "aliases": [
+        "artificial-intelligence"
+      ],
+      "ranked": [
+        {
+          "topic_id": "artificial-intelligence",
+          "score": -3.849103
+        },
+        {
+          "topic_id": "neural-networks",
+          "score": -3.971508
+        },
+        {
+          "topic_id": "ai-agents",
+          "score": -5.695611
+        },
+        {
+          "topic_id": "generative-ai",
+          "score": -5.702157
+        }
+      ]
+    },
+    {
+      "article_id": "rss-be621786de4927f6",
+      "expected": [
+        "artificial-intelligence"
+      ],
+      "aliases": [
+        "artificial-intelligence"
+      ],
+      "ranked": [
+        {
+          "topic_id": "neural-networks",
+          "score": -4.4434
+        },
+        {
+          "topic_id": "artificial-intelligence",
+          "score": -5.65659
+        },
+        {
+          "topic_id": "generative-ai",
+          "score": -6.032977
+        },
+        {
+          "topic_id": "ai-agents",
+          "score": -6.549816
+        },
+        {
+          "topic_id": "large-language-models",
+          "score": -6.565664
+        }
+      ]
+    },
+    {
+      "article_id": "rss-ffe87101234aae97",
+      "expected": [
+        "artificial-intelligence"
+      ],
+      "aliases": [
+        "artificial-intelligence"
+      ],
+      "ranked": [
+        {
+          "topic_id": "artificial-intelligence",
+          "score": -4.841413
+        },
+        {
+          "topic_id": "generative-ai",
+          "score": -5.890522
+        },
+        {
+          "topic_id": "video-games",
+          "score": -6.854801
+        },
+        {
+          "topic_id": "cybersecurity",
+          "score": -7.22603
+        }
+      ]
+    },
+    {
+      "article_id": "rss-9c535afebda0e8d9",
+      "expected": [
+        "smartphones"
+      ],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "generative-ai",
+          "score": -6.243438
+        },
+        {
+          "topic_id": "smartphones",
+          "score": -6.673549
+        },
+        {
+          "topic_id": "economic-sanctions",
+          "score": -7.16113
+        },
+        {
+          "topic_id": "cybersecurity",
+          "score": -7.302727
+        }
+      ]
+    },
+    {
+      "article_id": "rss-03b714ef339d6b20",
+      "expected": [],
+      "aliases": [],
+      "ranked": [
+        {
+          "topic_id": "football",
+          "score": -6.961804
+        },
+        {
+          "topic_id": "key-rate",
+          "score": -7.126851
+        },
+        {
+          "topic_id": "economic-sanctions",
+          "score": -7.319043
+        },
+        {
+          "topic_id": "cybersecurity",
+          "score": -8.841032
+        }
+      ]
+    }
+  ]
+}
