@@ -28,6 +28,9 @@ CREATE TABLE processing_jobs (
 CREATE INDEX processing_jobs_ready ON processing_jobs (pipeline_version, available_at, id)
     WHERE status IN ('pending', 'running');
 
+CREATE INDEX processing_jobs_expired_leases ON processing_jobs (pipeline_version, lease_until)
+    WHERE status = 'running';
+
 CREATE TABLE article_enrichments (
     job_id bigint PRIMARY KEY REFERENCES processing_jobs (id) ON DELETE CASCADE,
     model_version text NOT NULL,

@@ -145,19 +145,34 @@ class EntityExtractor:
             head = self.morph.parse(tokens[-1].text)[0]
             if head.normal_form in ADMIN_NOUNS:
                 admin_gender = head.tag.gender
+        def inflect_word(word):
+            if word.isupper():
+                return word
+            form = self.morph.parse(word)[0]
+            grammemes = {"nomn"}
+            if admin_gender and form.tag.POS == "ADJF":
+                grammemes.update((admin_gender, "sing"))
+            nominative = form.inflect(grammemes)
+            value = nominative.word if nominative else form.normal_form
+            return value.capitalize() if word[0].isupper() else value
+
         for token in tokens:
             words.append(text[cursor:token.start])
             original = token.text
-            if original.isupper() or not re.fullmatch(r"[А-Яа-яЁё]+", original):
-                words.append(original)
+            if re.fullmatch(r"[А-Яа-яЁё]+", original):
+                words.append(inflect_word(original))
+            elif re.fullmatch(r"[А-Яа-яЁё]+(?:-[А-Яа-яЁё]+)+", original):
+                raw_parts = original.split("-")
+                parts = []
+                for idx, part in enumerate(raw_parts):
+                    after_preposition = idx > 0 and raw_parts[idx - 1].islower() and len(raw_parts[idx - 1]) <= 3
+                    if (part.islower() and len(part) <= 3) or after_preposition:
+                        parts.append(part)
+                    else:
+                        parts.append(inflect_word(part))
+                words.append("-".join(parts))
             else:
-                form = self.morph.parse(original)[0]
-                grammemes = {"nomn"}
-                if admin_gender and form.tag.POS == "ADJF":
-                    grammemes.update((admin_gender, "sing"))
-                nominative = form.inflect(grammemes)
-                value = nominative.word if nominative else form.normal_form
-                words.append(value.capitalize() if original[0].isupper() else value)
+                words.append(original)
             cursor = token.stop
         words.append(text[cursor:])
         return "".join(words)

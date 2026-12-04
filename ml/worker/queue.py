@@ -10,7 +10,7 @@ POLL_SECONDS = 2
 LOG = logging.getLogger(__name__)
 
 
-def claim(conn, version):
+def claim(conn, version, required_versions=()):
     with conn, conn.cursor(cursor_factory=RealDictCursor) as cur:
         cur.execute("""
             UPDATE processing_jobs AS j
@@ -31,6 +31,14 @@ def claim(conn, version):
                 FROM processing_jobs AS j
                 JOIN articles AS a ON a.id = j.article_id AND a.content_revision = j.article_revision
                 WHERE j.pipeline_version = %s AND j.attempts < j.max_attempts
+                  AND NOT EXISTS (
+                    SELECT 1 FROM unnest(%s::text[]) AS needed(pipeline_version)
+                    WHERE NOT EXISTS (
+                        SELECT 1 FROM processing_jobs AS completed
+                        WHERE completed.article_id = j.article_id AND completed.article_revision = j.article_revision
+                          AND completed.pipeline_version = needed.pipeline_version AND completed.status = 'done'
+                    )
+                  )
                   AND ((j.status = 'pending' AND j.available_at <= clock_timestamp())
                     OR (j.status = 'running' AND j.lease_until <= clock_timestamp()))
                 ORDER BY j.available_at, j.id
@@ -43,7 +51,7 @@ def claim(conn, version):
             FROM ready, articles AS a
             WHERE j.id = ready.id AND a.id = j.article_id AND a.content_revision = j.article_revision
             RETURNING j.id, j.article_id, j.article_revision, j.attempts, a.title, a.description
-        """, (version, LEASE_SECONDS))
+        """, (version, list(required_versions), LEASE_SECONDS))
         return cur.fetchone()
 
 
@@ -77,17 +85,18 @@ def fail(conn, job, error):
         """, (f"{type(error).__name__}: {error}"[:1000], delay, job["id"], job["attempts"]))
 
 
-def process_one(conn, analyze, store_result):
-    job = claim(conn, analyze.version)
+def process_one(conn, analyze, store_result, required_versions=(), version=None):
+    job = claim(conn, version or analyze.version, required_versions=required_versions)
     if job is None:
         return False
     try:
-        result = analyze(job["title"], job["description"])
+        result = analyze(job) if version is not None else analyze(job["title"], job["description"])
+        completed = finish(conn, job, result, store_result)
     except Exception as error:
-        LOG.exception("Analysis failed for job %s", job["id"])
+        LOG.exception("Processing failed for job %s", job["id"])
         fail(conn, job, error)
         return True
-    if not finish(conn, job, result, store_result):
+    if not completed:
         LOG.info("Discarded expired or superseded job %s", job["id"])
     return True
 

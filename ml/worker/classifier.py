@@ -3,20 +3,21 @@ import argparse
 import json
 from pathlib import Path
 
-import numpy as np
-import torch
-from transformers import AutoModelForSequenceClassification, AutoTokenizer
-
 from .paths import MODEL_DIR
 
 LABELS = ["politics", "society", "business", "science", "technology", "sport", "entertainment", "health"]
 
 
 def load(directory=MODEL_DIR, device="cpu"):
+    import torch
+    from transformers import AutoModelForSequenceClassification, AutoTokenizer
+
     directory = Path(directory)
     config = json.loads((directory / "encoder.json").read_text(encoding="utf8"))
-    model = AutoModelForSequenceClassification.from_pretrained(directory / "encoder").to(device).eval()
-    tokenizer = AutoTokenizer.from_pretrained(directory / "encoder")
+    model = AutoModelForSequenceClassification.from_pretrained(
+        directory / "encoder", local_files_only=True
+    ).to(device).eval()
+    tokenizer = AutoTokenizer.from_pretrained(directory / "encoder", local_files_only=True)
     if (config["labels"] != LABELS or len(config["thresholds"]) != len(LABELS)
             or [model.config.id2label[i] for i in range(model.config.num_labels)] != LABELS):
         raise ValueError(f"Incompatible labels or thresholds in {directory}")
@@ -29,6 +30,9 @@ def encode(tokenizer, rows):
 
 
 def encoder_scores(model, tokenizer, rows):
+    import numpy as np
+    import torch
+
     if not rows:
         return np.empty((0, len(LABELS)), dtype=np.float32)
     with torch.inference_mode():
@@ -40,6 +44,8 @@ def encoder_scores(model, tokenizer, rows):
 
 def load_predictor(directory=MODEL_DIR):
     """Load once on CPU and return a callable that classifies a list of articles."""
+    import torch
+
     torch.set_num_threads(2)
     model, tokenizer, thresholds = load(directory)
 

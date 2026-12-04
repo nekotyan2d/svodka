@@ -35,13 +35,22 @@ class EmbeddingEncoder:
         text = "\n".join(part.strip() for part in (title, description) if part and part.strip())
         if not text:
             raise ValueError("An article embedding requires a title or a description")
-        inputs = self.tokenizer("passage: " + text, truncation=True, max_length=MAX_TOKENS,
-                                return_tensors="pt")
+        return self.encode_passages([text])[0].tolist()
+
+    def encode_passages(self, texts, max_tokens=MAX_TOKENS):
+        return self._encode(texts, "passage: ", max_tokens)
+
+    def encode_queries(self, texts, max_tokens=MAX_TOKENS):
+        return self._encode(texts, "query: ", max_tokens)
+
+    def _encode(self, texts, prefix, max_tokens):
+        inputs = self.tokenizer([prefix + text for text in texts], padding=True, truncation=True,
+                                max_length=max_tokens, return_tensors="pt")
         with self.torch.inference_mode():
             states = self.model(**inputs).last_hidden_state
             mask = inputs["attention_mask"].unsqueeze(-1)
             pooled = (states * mask).sum(1) / mask.sum(1)
-            vector = self.torch.nn.functional.normalize(pooled, p=2, dim=1)[0]
-            if not self.torch.isfinite(vector).all() or not self.torch.any(vector):
+            vectors = self.torch.nn.functional.normalize(pooled, p=2, dim=1)
+            if not self.torch.isfinite(vectors).all() or not self.torch.all(self.torch.any(vectors, dim=1)):
                 raise ValueError("Embedding model returned an invalid vector")
-            return vector.tolist()
+            return vectors
