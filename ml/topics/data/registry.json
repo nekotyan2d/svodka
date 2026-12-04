@@ -1,5 +1,5 @@
 {
-  "registry_version": "topics-bootstrap-v6",
+  "registry_version": "topics-bootstrap-v7",
   "review_status": "draft",
   "topics": [
     {
@@ -270,6 +270,12 @@
       "description": "Решения и прогнозы по ключевой ставке центрального банка и её влияние на экономику.",
       "category_keys": [
         "business"
+      ],
+      "lexical_rules": [
+        {
+          "mention": ["ключевая ставка", "ключевая процентная ставка"],
+          "context": ["Банк России", "ЦБ", "центробанк", "решение", "установить", "повысить", "снизить", "сохранить"]
+        }
       ]
     },
     {
