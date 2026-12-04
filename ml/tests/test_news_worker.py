@@ -1,8 +1,12 @@
 import os
 import unittest
+from concurrent.futures import ThreadPoolExecutor
+from contextlib import closing
 from functools import partial
 from io import BytesIO
 from pathlib import Path
+from threading import Barrier, Event
+from time import monotonic, sleep
 from unittest.mock import patch
 from uuid import uuid4
 
@@ -379,6 +383,105 @@ class QueueTests(unittest.TestCase):
         """, (ids[1],)), [("airport-disruptions",)])
         self.assertNotIn((ids[1], None), feed())
         self.assertEqual(len(feed()), 3)
+
+    def test_parallel_story_workers_with_delayed_geography(self):
+        if not self.query("SELECT 1 FROM pg_available_extensions WHERE name = 'vector'"):
+            self.skipTest("PostgreSQL requires pgvector for the parallel pipeline test")
+        for migration in sorted((Path(__file__).resolve().parents[1] / "sql").glob("00[2-6]*.sql")):
+            self.query(migration.read_text(encoding="utf-8"))
+        registry, aliases = load_registry(REGISTRY)
+        publish_registry(self.connection, registry, aliases)
+        encoder = EmbeddingEncoder()
+        topics = TopicResolver(registry, aliases)
+        quality = QualityScorer()
+
+        def replay(geography_first):
+            story_version = version_for(topics.version, self.version) + ("-geo-first" if geography_first else "-geo-last")
+            contradiction_version = version_for_story(story_version)
+            versions = (self.version, encoder.version, topics.version, quality.version,
+                        story_version, contradiction_version)
+            article_ids = []
+            with self.connection, self.connection.cursor() as cur:
+                for title in (
+                    "В Минске (Беларусь) открыли выставку фотографий в музее города",
+                    "В Минске (Беларусь) в музее города открылась выставка фотографий",
+                    "В Минске (Россия) открыли выставку фотографий в музее города",
+                ):
+                    cur.execute("INSERT INTO articles (title) VALUES (%s) RETURNING id", (title,))
+                    article_id, = cur.fetchone()
+                    article_ids.append(article_id)
+                    cur.executemany("""
+                        INSERT INTO processing_jobs (article_id, article_revision, pipeline_version)
+                        VALUES (%s, 1, %s)
+                    """, [(article_id, version) for version in versions])
+            completed = {version: Event() for version in versions}
+            start_enrichment = Event()
+            barrier = Barrier(7, timeout=30)
+            checked_story_readiness = Barrier(2, timeout=30)
+
+            def work(version, process):
+                with closing(connect(self.dsn, connect_timeout=5)) as conn:
+                    self.set_search_path(conn)
+                    barrier.wait()
+                    if version == self.version and not geography_first:
+                        self.assertTrue(start_enrichment.wait(30))
+                    if version == story_version:
+                        if geography_first:
+                            self.assertTrue(completed[self.version].wait(30))
+                        else:
+                            for dependency in (encoder.version, topics.version):
+                                self.assertTrue(completed[dependency].wait(30))
+                            self.assertFalse(process(conn), "A story ran before geography was ready")
+                            checked_story_readiness.wait()
+                            start_enrichment.set()
+                    deadline = monotonic() + 30
+                    while monotonic() < deadline:
+                        if process(conn):
+                            continue
+                        with conn, conn.cursor() as cur:
+                            cur.execute("""
+                                SELECT status, last_error FROM processing_jobs
+                                WHERE article_id = ANY(%s) AND pipeline_version = %s
+                            """, (article_ids, version))
+                            states = cur.fetchall()
+                        if any(error for _, error in states):
+                            raise AssertionError(states)
+                        if states == [("done", None)] * len(article_ids):
+                            completed[version].set()
+                            return
+                        sleep(0.02)
+                    raise TimeoutError(f"Jobs for {version} did not finish")
+
+            cluster = partial(process_story, topics_version=topics.version, version=story_version,
+                              enrichment_version=self.version)
+            runners = (
+                (self.version, partial(news_worker.process_one, analyze=type(self).analyze)),
+                (encoder.version, partial(queue.process_one, analyze=encoder, store_result=store_embedding)),
+                (topics.version, partial(queue.process_one, analyze=topics, store_result=store_topics)),
+                (quality.version, partial(queue.process_one, analyze=quality, store_result=store_quality)),
+                (story_version, cluster),
+                (story_version, cluster),
+                (contradiction_version, partial(process_contradiction, stories_version=story_version,
+                                                version=contradiction_version)),
+            )
+            with ThreadPoolExecutor(max_workers=len(runners)) as pool:
+                tasks = [pool.submit(work, *runner) for runner in runners]
+                for task in tasks:
+                    task.result()
+            self.assertEqual(self.query("""
+                SELECT event_country_codes FROM current_article_enrichment
+                WHERE article_id = ANY(%s) ORDER BY article_id
+            """, (article_ids,)), [(["BY"],), (["BY"],), (["RU"],)])
+            return self.query("""
+                SELECT array_agg(article_id ORDER BY article_id)
+                FROM current_story_articles WHERE pipeline_version = %s
+                GROUP BY story_id ORDER BY min(article_id)
+            """, (story_version,)), article_ids
+
+        for geography_first in (True, False):
+            with self.subTest(geography_first=geography_first):
+                assignments, article_ids = replay(geography_first)
+                self.assertEqual(assignments, [(article_ids[:2],), (article_ids[2:],)])
 
     def test_stories_wait_for_topics_and_use_hierarchy(self):
         if not self.query("SELECT 1 FROM pg_available_extensions WHERE name = 'vector'"):

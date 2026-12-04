@@ -61,9 +61,11 @@ def main():
     mode.add_argument("--once", action="store_true")
     mode.add_argument("--print-version", action="store_true")
     parser.add_argument("--registry", type=Path, default=REGISTRY)
+    parser.add_argument("--enrichment-version", default=os.environ.get("STORY_ENRICHMENT_VERSION"),
+                        help="use stories built with this enrichment version")
     args = parser.parse_args()
     registry, _ = load_registry(args.registry)
-    stories_version = version_for(topic_version(registry))
+    stories_version = version_for(topic_version(registry), args.enrichment_version)
     version = version_for_story(stories_version)
     if args.print_version:
         print(version)

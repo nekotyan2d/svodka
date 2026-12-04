@@ -16,12 +16,15 @@ from .matcher import event_match
 LOG = logging.getLogger(__name__)
 
 
-def version_for(topics_version):
-    key = hashlib.sha256(f"{topics_version}\n{EMBEDDING_VERSION}".encode()).hexdigest()[:16]
-    return "stories-v4-" + key
+def version_for(topics_version, enrichment_version=None):
+    dependencies = [topics_version, EMBEDDING_VERSION]
+    if enrichment_version:
+        dependencies.append(enrichment_version)
+    key = hashlib.sha256("\n".join(dependencies).encode()).hexdigest()[:16]
+    return ("stories-v5-" if enrichment_version else "stories-v4-") + key
 
 
-def event_candidates(cur, article_id, topics_version, version):
+def event_candidates(cur, article_id, topics_version, version, enrichment_version=None):
     cur.execute("""
         WITH article_context AS (
             SELECT a.id, coalesce(a.published_at, a.fetched_at) AS story_time, e.embedding,
@@ -30,7 +33,8 @@ def event_candidates(cur, article_id, topics_version, version):
             JOIN current_article_embedding AS e ON e.article_id = a.id AND e.pipeline_version = %s
             LEFT JOIN LATERAL (
                 SELECT event_country_codes FROM current_article_enrichment
-                WHERE article_id = a.id ORDER BY processed_at DESC LIMIT 1
+                WHERE article_id = a.id AND (%s::text IS NULL OR pipeline_version = %s)
+                ORDER BY processed_at DESC LIMIT 1
             ) AS g ON true
             WHERE a.id = %s
         ), compatible_topics AS (
@@ -65,19 +69,21 @@ def event_candidates(cur, article_id, topics_version, version):
         ) AS related ON true
         LEFT JOIN LATERAL (
             SELECT event_country_codes FROM current_article_enrichment
-            WHERE article_id = member.article_id ORDER BY processed_at DESC LIMIT 1
+            WHERE article_id = member.article_id AND (%s::text IS NULL OR pipeline_version = %s)
+            ORDER BY processed_at DESC LIMIT 1
         ) AS geo ON true
         ORDER BY similarity DESC, member.article_id LIMIT 24
-    """, (EMBEDDING_VERSION, article_id, article_id, topics_version, article_id, topics_version,
-          version, EMBEDDING_VERSION, topics_version))
+    """, (EMBEDDING_VERSION, enrichment_version, enrichment_version, article_id, article_id, topics_version,
+          article_id, topics_version, version, EMBEDDING_VERSION, topics_version,
+          enrichment_version, enrichment_version))
     return cur.fetchall()
 
 
 def store_story(cur, job_id, result):
-    job, topics_version, version = result
+    job, topics_version, version, enrichment_version = result
     cur.execute("SELECT pg_advisory_xact_lock(hashtext(%s)::bigint)", (version,))
     with cur.connection.cursor(cursor_factory=RealDictCursor) as reader:
-        candidates = event_candidates(reader, job["article_id"], topics_version, version)
+        candidates = event_candidates(reader, job["article_id"], topics_version, version, enrichment_version)
     agreed = {}
     for candidate in candidates:
         if event_match(job["title"], candidate["title"], candidate["similarity"], candidate["direct"],
@@ -101,12 +107,16 @@ def store_story(cur, job_id, result):
     """, (job_id, story_id, matched_article_id, similarity, reason))
 
 
-def process_one(conn, topics_version, version):
+def process_one(conn, topics_version, version, enrichment_version=None):
+    enrichment_version = enrichment_version or None
+    required_versions = (topics_version, EMBEDDING_VERSION)
+    if enrichment_version:
+        required_versions += (enrichment_version,)
     return queue.process_one(
         conn,
-        lambda job: (job, topics_version, version),
+        lambda job: (job, topics_version, version, enrichment_version),
         store_story,
-        required_versions=(topics_version, EMBEDDING_VERSION),
+        required_versions=required_versions,
         version=version,
     )
 
@@ -117,10 +127,12 @@ def main():
     mode.add_argument("--once", action="store_true")
     mode.add_argument("--print-version", action="store_true")
     parser.add_argument("--registry", type=Path, default=REGISTRY)
+    parser.add_argument("--enrichment-version", default=os.environ.get("STORY_ENRICHMENT_VERSION"),
+                        help="wait for this enrichment version and use its geography")
     args = parser.parse_args()
     registry, _ = load_registry(args.registry)
     topics_version = topic_version(registry)
-    version = version_for(topics_version)
+    version = version_for(topics_version, args.enrichment_version)
     if args.print_version:
         print(version)
         return
@@ -129,7 +141,8 @@ def main():
         parser.error("set DATABASE_URL")
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     try:
-        queue.run(dsn, partial(process_one, topics_version=topics_version, version=version),
+        queue.run(dsn, partial(process_one, topics_version=topics_version, version=version,
+                               enrichment_version=args.enrichment_version),
                   args.once, "svodka-story-worker")
     except KeyboardInterrupt:
         LOG.info("Story worker stopped")
