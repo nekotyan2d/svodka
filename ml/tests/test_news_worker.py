@@ -1,17 +1,21 @@
 import os
 import unittest
+from functools import partial
+from io import BytesIO
 from pathlib import Path
 from unittest.mock import patch
 from uuid import uuid4
 
 from ml.contradictions.__main__ import process_one as process_contradiction, version_for_story
 from ml.embeddings.__main__ import store_embedding
-from ml.embeddings.encoder import DIMENSIONS, VERSION
+from ml.embeddings.encoder import DIMENSIONS, VERSION, EmbeddingEncoder
 from ml.quality.__main__ import store_quality
 from ml.quality.scorer import QualityScorer
 from ml.stories.__main__ import process_one as process_story, version_for
+from ml.topics.bootstrap import canonical_url
 from ml.topics.review import REGISTRY, load_registry
-from ml.topics.service import pipeline_version as topic_version, publish_registry, store_topics
+from ml.topics.rss import fetch as fetch_rss
+from ml.topics.service import TopicResolver, pipeline_version as topic_version, publish_registry, store_topics
 from ml.worker import service as news_worker
 from ml.worker import queue
 from ml.worker.entities import EntityExtractor
@@ -247,6 +251,134 @@ class QueueTests(unittest.TestCase):
                          [("pending",)])
         self.query("UPDATE articles SET content_revision = 2 WHERE id = %s", (article_id,))
         self.assertEqual(self.query("SELECT article_id FROM current_article_quality"), [])
+
+    def test_rss_to_feed_with_real_models(self):
+        if not self.query("SELECT 1 FROM pg_available_extensions WHERE name = 'vector'"):
+            self.skipTest("PostgreSQL requires pgvector for the RSS-to-feed test")
+        for migration in sorted((Path(__file__).resolve().parents[1] / "sql").glob("*.sql")):
+            if migration.name != "001_news_worker.sql":
+                self.query(migration.read_text(encoding="utf-8"))
+        self.query("ALTER TABLE articles ADD COLUMN canonical_url text UNIQUE")
+        registry, aliases = load_registry(REGISTRY)
+        publish_registry(self.connection, registry, aliases)
+        encoder = EmbeddingEncoder()
+        topics = TopicResolver(registry, aliases, encoder=encoder)
+        quality = QualityScorer()
+        stories = version_for(topics.version)
+        contradictions = version_for_story(stories)
+        versions = (self.version, encoder.version, quality.version, topics.version, stories, contradictions)
+
+        def ingest(rows):
+            with self.connection, self.connection.cursor() as cur:
+                for row in rows:
+                    cur.execute("""
+                        INSERT INTO articles (canonical_url, title, description, published_at)
+                        VALUES (%s, %s, %s, %s)
+                        ON CONFLICT (canonical_url) DO UPDATE SET
+                            title = excluded.title, description = excluded.description,
+                            published_at = excluded.published_at, content_revision = articles.content_revision + 1
+                        WHERE (articles.title, articles.description, articles.published_at)
+                            IS DISTINCT FROM (excluded.title, excluded.description, excluded.published_at)
+                        RETURNING id, content_revision
+                    """, (canonical_url(row["url"]), row["title"], row["description"], row["published_at"]))
+                    saved = cur.fetchone()
+                    if saved:
+                        cur.executemany("""
+                            INSERT INTO processing_jobs (article_id, article_revision, pipeline_version)
+                            VALUES (%s, %s, %s) ON CONFLICT DO NOTHING
+                        """, [(*saved, version) for version in versions])
+
+        def feed():
+            return self.query("""
+                SELECT a.id, s.story_id
+                FROM articles AS a
+                LEFT JOIN current_story_articles AS s ON s.article_id = a.id AND s.pipeline_version = %s
+                LEFT JOIN current_story_previews AS p ON p.story_id = s.story_id
+                WHERE NOT a.hidden AND (s.story_id IS NULL OR p.article_id = a.id)
+                ORDER BY a.id
+            """, (stories,))
+
+        def drain(runner, expected):
+            for _ in range(expected):
+                self.assertTrue(runner(self.connection))
+            self.assertFalse(runner(self.connection))
+
+        process_story_job = partial(process_story, topics_version=topics.version, version=stories)
+        process_contradiction_job = partial(process_contradiction, stories_version=stories, version=contradictions)
+        phases = (
+            partial(news_worker.process_one, analyze=type(self).analyze),
+            partial(queue.process_one, analyze=encoder, store_result=store_embedding),
+            partial(queue.process_one, analyze=quality, store_result=store_quality),
+            partial(queue.process_one, analyze=topics, store_result=store_topics),
+            process_story_job,
+            process_contradiction_job,
+        )
+        rss = (Path(__file__).parent / "fixtures/pipeline.rss").read_bytes()
+        with patch("ml.topics.rss.urlopen", return_value=BytesIO(rss)):
+            rows, stats = fetch_rss(("fixture", "https://fixture.example/rss"))
+        self.assertEqual(stats["items"], 3)
+        self.assertEqual("".join(rows[0]["description"].split()),
+                         "3декабря2026годаБанкРоссииустановилключевуюставкунауровне10%.")
+        self.assertEqual(rows[2]["description"], "")
+        ingest(rows)
+        ingest([rows[0] | {"url": "https://economy.example/central-bank?utm_medium=rss"}, *rows[1:]])
+        self.assertEqual(self.query("SELECT count(*) FROM processing_jobs"), [(18,)])
+        ids = [row[0] for row in self.query("SELECT id FROM articles ORDER BY id")]
+        self.assertEqual(len(ids), 3)
+        self.assertEqual(feed(), [(key, None) for key in ids])
+        self.assertFalse(process_story_job(self.connection))
+        self.assertFalse(process_contradiction_job(self.connection))
+        drain(phases[1], 3)
+        self.assertFalse(process_story_job(self.connection))
+        for index in (0, 2, 3):
+            drain(phases[index], 3)
+        self.assertEqual(self.query("SELECT count(*) FROM current_article_topics WHERE topic_id = 'key-rate'"), [(3,)])
+        drain(process_story_job, 3)
+        drain(process_contradiction_job, 3)
+        self.assertEqual(self.query("SELECT status, count(*) FROM processing_jobs GROUP BY status"), [("done", 18)])
+        members = self.query("""
+            SELECT s.article_id, s.story_id, s.match_reason FROM current_story_articles AS s ORDER BY s.article_id
+        """)
+        self.assertEqual(len(members), 3)
+        rate_story = members[0][1]
+        mortgage_story = members[2][1]
+        self.assertNotEqual(rate_story, mortgage_story)
+        self.assertEqual(members, [(ids[0], rate_story, "separate_event"),
+                                   (ids[1], rate_story, "direct_topic"), (ids[2], mortgage_story, "separate_event")])
+        cards = feed()
+        self.assertEqual(len(cards), 2)
+        self.assertIn(cards[0][0], ids[:2])
+        self.assertEqual(cards[0][1], rate_story)
+        self.assertEqual(cards[1], (ids[2], mortgage_story))
+        self.assertEqual(self.query("SELECT count(*) FROM current_article_embedding"), [(3,)])
+        self.assertEqual(self.query("SELECT count(*) FROM current_article_quality"), [(3,)])
+        self.assertEqual(self.query("SELECT count(*) FROM current_article_enrichment"), [(3,)])
+        self.assertEqual(self.query("SELECT status FROM current_article_contradictions"), [("possible_conflict",)])
+        preview = cards[0][0]
+        other_member = next(key for key in ids[:2] if key != preview)
+        self.query("UPDATE articles SET hidden = true WHERE id = %s", (preview,))
+        self.assertEqual(feed(), [(other_member, rate_story), (ids[2], mortgage_story)])
+        self.assertEqual(self.query("SELECT status FROM current_article_contradictions"), [])
+        self.query("UPDATE articles SET hidden = false WHERE id = %s", (preview,))
+
+        revised = rows[1] | {"title": "Аэропорт Пулково приостановил прием и выпуск рейсов",
+                             "description": "В Санкт-Петербурге ввели временные ограничения на прием самолетов."}
+        ingest([revised])
+        self.assertEqual(self.query("SELECT content_revision FROM articles WHERE id = %s", (ids[1],)), [(2,)])
+        for view in ("current_article_enrichment", "current_article_embedding", "current_article_quality",
+                     "current_article_topics", "current_story_articles"):
+            self.assertEqual(self.query(f"SELECT count(*) FROM {view} WHERE article_id = %s", (ids[1],)), [(0,)])
+        self.assertEqual(self.query("SELECT status FROM current_article_contradictions"), [])
+        self.assertIn((ids[1], None), feed())
+        self.assertEqual(len(feed()), 3)
+        for phase in phases:
+            drain(phase, 1)
+        self.assertEqual(self.query("SELECT status, count(*) FROM processing_jobs GROUP BY status"), [("done", 24)])
+        self.assertEqual(self.query("""
+            SELECT topic_id FROM current_article_topics WHERE article_id = %s AND topic_id = 'airport-disruptions'
+        """, (ids[1],)), [("airport-disruptions",)])
+        self.assertNotIn((ids[1], None), feed())
+        self.assertEqual(len(feed()), 3)
 
     def test_stories_wait_for_topics_and_use_hierarchy(self):
         if not self.query("SELECT 1 FROM pg_available_extensions WHERE name = 'vector'"):

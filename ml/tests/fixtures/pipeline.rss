@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Svodka pipeline fixture</title>
+    <item>
+      <title>Банк России сообщил сегодняшнее решение по ключевой ставке</title>
+      <link>https://economy.example/central-bank?utm_source=newsletter</link>
+      <description><![CDATA[<p>3 декабря 2026 года Банк России установил ключевую ставку на уровне <b>10%</b>.</p>]]></description>
+      <pubDate>Thu, 03 Dec 2026 10:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Банк России объявил сегодняшнее решение по ключевой ставке</title>
+      <link>https://finance.example/rate-decision</link>
+      <description>3 декабря 2026 года Банк России установил ключевую ставку на уровне 11%.</description>
+      <pubDate>Thu, 03 Dec 2026 10:02:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ключевая ставка и ипотека: как сэкономить на рефинансировании</title>
+      <link>https://housing.example/mortgage</link>
+      <pubDate>Thu, 03 Dec 2026 10:10:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
