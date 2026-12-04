@@ -13,7 +13,9 @@ from ml.worker.classifier import load_predictor
 from ml.worker.entities import EVENT_WORDS, EntityExtractor
 from ml.worker.paths import MODEL_DIR
 
+from .claims import action_and_object, headline_claim
 from .evaluate import counts, topic_compatibility
+from .event_profile import article_profile, region_codes
 from .matcher import conflicting_titles, event_match, figure_set, title_terms
 from .precision_rules import named_airports, statement
 
@@ -49,12 +51,13 @@ def load_samples(names):
     return articles, groups
 
 
-def extract_evidence(articles, *, include_actions=False):
+def extract_evidence(articles, *, include_actions=False, include_profiles=False, include_claims=False):
     keys = sorted(articles)
     rows = [articles[key] for key in keys]
     classify = load_predictor()
     categories = classify([{"title": row["title"], "description": row["description_excerpt"]} for row in rows])
     extract = EntityExtractor()
+    regions = region_codes(extract.gazetteer) if include_profiles else {}
     enrichments = [extract(row["title"], row["description_excerpt"]) for row in rows]
     encoder = EmbeddingEncoder()
     embeddings = encoder.torch.cat([
@@ -75,6 +78,19 @@ def extract_evidence(articles, *, include_actions=False):
             evidence[key]["actions"] = set(extract.lemmas(headline.casefold())) & EVENT_WORDS
             evidence[key]["headline_airports"] = named_airports(headline, excerpt)
             evidence[key]["statement"] = statement(headline, enrichment["entities"])
+        if include_profiles:
+            evidence[key]["profile"] = article_profile(headline, excerpt, enrichment["locations"], regions)
+        if include_claims:
+            claim = headline_claim(headline, enrichment["entities"])
+            evidence[key]["claim"] = claim
+            evidence[key]["claim_fact"] = action_and_object(claim[1], extract.morph) if claim else None
+    if include_claims:
+        claimed = [row for row in evidence.values() if row["claim"]]
+        for offset in range(0, len(claimed), 16):
+            batch = claimed[offset:offset + 16]
+            vectors = encoder.encode_passages([row["claim"][1] for row in batch], max_tokens=96)
+            for row, vector in zip(batch, vectors, strict=True):
+                row["claim_vector"] = vector
     return evidence, hierarchy
 
 

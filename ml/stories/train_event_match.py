@@ -40,7 +40,7 @@ def load_story_groups(path, articles):
     return labels
 
 
-def simulate_stories(articles, pairs, accepted, route):
+def simulate_stories(articles, pairs, accepted, route, compatible=None):
     pair_by_ids = {frozenset((pair["left"], pair["right"])): pair for pair in pairs}
     assigned = {}
     stories = []
@@ -52,7 +52,9 @@ def simulate_stories(articles, pairs, accepted, route):
         for other, pair in related[:24]:
             if pair[accepted]:
                 agreements[assigned[other]] += 1
-        story = next((story for story, count in agreements.items() if count >= min(2, len(stories[story]))), None)
+        story = next((story for story, count in agreements.items()
+                      if count >= min(2, len(stories[story]))
+                      and (compatible is None or compatible(key, tuple(stories[story])))), None)
         if story is None:
             story = len(stories)
             stories.append([])

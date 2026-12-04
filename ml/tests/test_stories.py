@@ -3,11 +3,77 @@ import unittest
 from ml.stories.matcher import event_match
 from ml.stories.evaluate import topic_compatibility
 from ml.stories.category_fallback import accepted_at, choose_threshold
+from ml.stories.claims import action_and_object, claim_fact_conflict, headline_claim
+from ml.stories.event_profile import article_profile, confirmed_profile, conflict
 from ml.stories.precision_rules import named_airports, object_conflict, statement
 from ml.stories.train_event_match import simulate_stories, story_summary
 
 
 class EventMatcherTests(unittest.TestCase):
+    def test_action_and_object_separate_forecasts_and_preserve_paraphrases(self):
+        from pymorphy3 import MorphAnalyzer
+
+        morph = MorphAnalyzer()
+        revenue = action_and_object("до 80% выручки Tesla будут приносить человекоподобные роботы", morph)
+        paraphrase = action_and_object("роботам 80 процентов выручки Tesla", morph)
+        vehicle = action_and_object("в будущем роботы смогут построить летающую машину каждому", morph)
+        synonym = action_and_object("производитель обещает создать новый автомобиль", morph)
+        self.assertEqual(revenue, ("financial_forecast", "business_metric", "выручка"))
+        self.assertEqual(vehicle, ("artifact_creation", "vehicle", "машина"))
+        self.assertEqual(synonym, ("artifact_creation", "vehicle", "автомобиль"))
+        self.assertFalse(claim_fact_conflict(revenue, paraphrase))
+        self.assertFalse(claim_fact_conflict(vehicle, synonym))
+        self.assertTrue(claim_fact_conflict(revenue, vehicle))
+        self.assertIsNone(action_and_object("компания рассказала о роботах и выручке", morph))
+        self.assertFalse(claim_fact_conflict(revenue, None))
+
+    def test_headline_claim_keeps_the_action_and_removes_attribution(self):
+        speaker = [{"field": "title", "kind": "person", "text": "Ле Пен", "start": 0, "end": 6}]
+        self.assertEqual(
+            headline_claim("Ле Пен пообещала остановить финансирование Украины в случае победы на выборах", speaker),
+            ("пен", "остановить финансирование Украины"),
+        )
+        self.assertEqual(
+            headline_claim("Ле Пен при победе на выборах намерена призвать Зеленского к переговорам", speaker),
+            ("пен", "намерена призвать Зеленского к переговорам"),
+        )
+        self.assertIsNone(headline_claim("В Париже пообещали рассмотреть предложение", []))
+
+    def test_forecast_profile_uses_target_and_explicit_forecast_date(self):
+        headline = "Минус 7 градусов прогнозируют в Коми 4 декабря"
+        locations = [{"field": "title", "geonames_id": 1, "start": headline.index("Коми"),
+                      "feature_code": "ADM1"}]
+        profile = article_profile(headline, "", locations, {1: "RU.11"})
+        self.assertEqual(profile, {"forecast_region": {"RU.11"}, "forecast_date": {"4 декабря"}})
+        self.assertEqual(conflict(profile, {"forecast_region": {"RU.13"}}), "forecast_region")
+        self.assertIsNone(conflict(profile, {"forecast_date": {"4 декабря"}}))
+        combined = "Депутат предложил законопроект и подал в отставку"
+        self.assertEqual(article_profile(combined, "", [], {}), {})
+
+    def test_confirmed_profile_blocks_a_link_through_members_without_an_object(self):
+        articles = {
+            key: {"published_at": f"2026-12-03T0{i}:00:00+00:00", "source": key,
+                  "profile": {"airport": frozenset({airport})} if airport else {}}
+            for i, (key, airport) in enumerate((
+                ("a", "шереметьево"), ("b", "шереметьево"), ("c", None),
+                ("d", None), ("e", "внуково"),
+            ))
+        }
+        pairs = [
+            {"left": a, "right": b, "route": True, "accepted": b != "e" or a in {"c", "d"}, "cosine": 0.95}
+            for i, a in enumerate(articles) for b in list(articles)[i + 1:]
+        ]
+
+        def compatible(key, members):
+            profile = confirmed_profile(articles[member] for member in members)
+            return conflict(articles[key]["profile"], profile) is None
+
+        self.assertEqual(simulate_stories(articles, pairs, "accepted", "route"), [list(articles)])
+        self.assertEqual(simulate_stories(articles, pairs, "accepted", "route", compatible),
+                         [["a", "b", "c", "d"], ["e"]])
+        self.assertEqual(confirmed_profile([articles["a"], articles["a"]]), {})
+        self.assertEqual(confirmed_profile([articles["a"], articles["b"], articles["e"]]), {})
+
     def test_explicit_airport_names_distinguish_operational_updates_in_one_city(self):
         sheremetyevo = named_airports("Шереметьево продолжает работать по расписанию", "")
         other = named_airports("Внуково принимает и отправляет рейсы", "")

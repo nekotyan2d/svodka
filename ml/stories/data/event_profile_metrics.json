@@ -1,0 +1,1150 @@
+{
+  "model_threshold": -1.8493923700074673,
+  "samples": {
+    "event_fit_stories": {
+      "article_count": 27,
+      "reference_events": 17,
+      "positive_pairs": 14,
+      "moscow_dates": [
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "profiled_articles": 3,
+      "outcomes": {
+        "strict": {
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 13,
+          "story_count": 26,
+          "merged_stories": 0,
+          "fragmented_events": 6,
+          "stories": [
+            [
+              "rss-5d29128c82786d87"
+            ],
+            [
+              "rss-41686f84eb3aebbf",
+              "rss-a2032fc6622301fa"
+            ],
+            [
+              "rss-8cb89118bb319088"
+            ],
+            [
+              "rss-8abde94f1e00621d"
+            ],
+            [
+              "rss-49d248cf5f366208"
+            ],
+            [
+              "rss-beb22bb69c66cf18"
+            ],
+            [
+              "rss-570b135f5ef0c71b"
+            ],
+            [
+              "rss-92e0ba5f517509b8"
+            ],
+            [
+              "rss-7b3a3ef3cbb4da96"
+            ],
+            [
+              "rss-52e54c500c6480f2"
+            ],
+            [
+              "rss-4a7d7649fee5069d"
+            ],
+            [
+              "rss-221835b37fe01844"
+            ],
+            [
+              "rss-aee3e220c4ccf885"
+            ],
+            [
+              "rss-ef250d16d0067a03"
+            ],
+            [
+              "rss-642ede726f5ffc58"
+            ],
+            [
+              "rss-bcba559c0930dcbc"
+            ],
+            [
+              "rss-774b82675a14f2ff"
+            ],
+            [
+              "rss-5e1a7ff0318c9a76"
+            ],
+            [
+              "rss-41ee21594eb39b97"
+            ],
+            [
+              "rss-9c2faa0a5d43b75f"
+            ],
+            [
+              "rss-567ebd149fbfa32a"
+            ],
+            [
+              "rss-5a3b5c01a860eca2"
+            ],
+            [
+              "rss-5528641a414408d6"
+            ],
+            [
+              "rss-4e1046a1ff2e35ed"
+            ],
+            [
+              "rss-35bb215ce70a569c"
+            ],
+            [
+              "rss-d1cad9d7841ff3c9"
+            ]
+          ]
+        },
+        "previous": {
+          "true_positive": 5,
+          "false_positive": 1,
+          "false_negative": 9,
+          "story_count": 21,
+          "merged_stories": 1,
+          "fragmented_events": 3,
+          "stories": [
+            [
+              "rss-5d29128c82786d87",
+              "rss-8cb89118bb319088"
+            ],
+            [
+              "rss-41686f84eb3aebbf",
+              "rss-a2032fc6622301fa"
+            ],
+            [
+              "rss-8abde94f1e00621d"
+            ],
+            [
+              "rss-49d248cf5f366208"
+            ],
+            [
+              "rss-beb22bb69c66cf18",
+              "rss-570b135f5ef0c71b"
+            ],
+            [
+              "rss-92e0ba5f517509b8"
+            ],
+            [
+              "rss-7b3a3ef3cbb4da96"
+            ],
+            [
+              "rss-52e54c500c6480f2"
+            ],
+            [
+              "rss-4a7d7649fee5069d"
+            ],
+            [
+              "rss-221835b37fe01844"
+            ],
+            [
+              "rss-aee3e220c4ccf885"
+            ],
+            [
+              "rss-ef250d16d0067a03"
+            ],
+            [
+              "rss-642ede726f5ffc58",
+              "rss-5e1a7ff0318c9a76"
+            ],
+            [
+              "rss-bcba559c0930dcbc",
+              "rss-35bb215ce70a569c"
+            ],
+            [
+              "rss-774b82675a14f2ff",
+              "rss-d1cad9d7841ff3c9"
+            ],
+            [
+              "rss-41ee21594eb39b97"
+            ],
+            [
+              "rss-9c2faa0a5d43b75f"
+            ],
+            [
+              "rss-567ebd149fbfa32a"
+            ],
+            [
+              "rss-5a3b5c01a860eca2"
+            ],
+            [
+              "rss-5528641a414408d6"
+            ],
+            [
+              "rss-4e1046a1ff2e35ed"
+            ]
+          ]
+        },
+        "pair_guarded": {
+          "true_positive": 6,
+          "false_positive": 0,
+          "false_negative": 8,
+          "story_count": 21,
+          "merged_stories": 0,
+          "fragmented_events": 2,
+          "stories": [
+            [
+              "rss-5d29128c82786d87",
+              "rss-8cb89118bb319088"
+            ],
+            [
+              "rss-41686f84eb3aebbf",
+              "rss-a2032fc6622301fa"
+            ],
+            [
+              "rss-8abde94f1e00621d"
+            ],
+            [
+              "rss-49d248cf5f366208"
+            ],
+            [
+              "rss-beb22bb69c66cf18",
+              "rss-570b135f5ef0c71b"
+            ],
+            [
+              "rss-92e0ba5f517509b8"
+            ],
+            [
+              "rss-7b3a3ef3cbb4da96"
+            ],
+            [
+              "rss-52e54c500c6480f2"
+            ],
+            [
+              "rss-4a7d7649fee5069d"
+            ],
+            [
+              "rss-221835b37fe01844"
+            ],
+            [
+              "rss-aee3e220c4ccf885"
+            ],
+            [
+              "rss-ef250d16d0067a03"
+            ],
+            [
+              "rss-642ede726f5ffc58",
+              "rss-5e1a7ff0318c9a76"
+            ],
+            [
+              "rss-bcba559c0930dcbc"
+            ],
+            [
+              "rss-774b82675a14f2ff",
+              "rss-d1cad9d7841ff3c9"
+            ],
+            [
+              "rss-41ee21594eb39b97"
+            ],
+            [
+              "rss-9c2faa0a5d43b75f"
+            ],
+            [
+              "rss-567ebd149fbfa32a"
+            ],
+            [
+              "rss-5a3b5c01a860eca2"
+            ],
+            [
+              "rss-5528641a414408d6",
+              "rss-35bb215ce70a569c"
+            ],
+            [
+              "rss-4e1046a1ff2e35ed"
+            ]
+          ]
+        },
+        "story_guarded": {
+          "true_positive": 6,
+          "false_positive": 0,
+          "false_negative": 8,
+          "story_count": 21,
+          "merged_stories": 0,
+          "fragmented_events": 2,
+          "stories": [
+            [
+              "rss-5d29128c82786d87",
+              "rss-8cb89118bb319088"
+            ],
+            [
+              "rss-41686f84eb3aebbf",
+              "rss-a2032fc6622301fa"
+            ],
+            [
+              "rss-8abde94f1e00621d"
+            ],
+            [
+              "rss-49d248cf5f366208"
+            ],
+            [
+              "rss-beb22bb69c66cf18",
+              "rss-570b135f5ef0c71b"
+            ],
+            [
+              "rss-92e0ba5f517509b8"
+            ],
+            [
+              "rss-7b3a3ef3cbb4da96"
+            ],
+            [
+              "rss-52e54c500c6480f2"
+            ],
+            [
+              "rss-4a7d7649fee5069d"
+            ],
+            [
+              "rss-221835b37fe01844"
+            ],
+            [
+              "rss-aee3e220c4ccf885"
+            ],
+            [
+              "rss-ef250d16d0067a03"
+            ],
+            [
+              "rss-642ede726f5ffc58",
+              "rss-5e1a7ff0318c9a76"
+            ],
+            [
+              "rss-bcba559c0930dcbc"
+            ],
+            [
+              "rss-774b82675a14f2ff",
+              "rss-d1cad9d7841ff3c9"
+            ],
+            [
+              "rss-41ee21594eb39b97"
+            ],
+            [
+              "rss-9c2faa0a5d43b75f"
+            ],
+            [
+              "rss-567ebd149fbfa32a"
+            ],
+            [
+              "rss-5a3b5c01a860eca2"
+            ],
+            [
+              "rss-5528641a414408d6",
+              "rss-35bb215ce70a569c"
+            ],
+            [
+              "rss-4e1046a1ff2e35ed"
+            ]
+          ]
+        }
+      },
+      "rejected_by_story_profile": [],
+      "removed_accepted_pairs": [
+        {
+          "left": "rss-35bb215ce70a569c",
+          "right": "rss-bcba559c0930dcbc",
+          "same_event": false,
+          "object_conflict": "different_airports",
+          "profile_conflict": "airport"
+        }
+      ]
+    },
+    "event_precision_stories": {
+      "article_count": 36,
+      "reference_events": 23,
+      "positive_pairs": 13,
+      "moscow_dates": [
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "profiled_articles": 4,
+      "outcomes": {
+        "strict": {
+          "true_positive": 6,
+          "false_positive": 1,
+          "false_negative": 7,
+          "story_count": 29,
+          "merged_stories": 1,
+          "fragmented_events": 7,
+          "stories": [
+            [
+              "rss-b2a41423b2cb627b"
+            ],
+            [
+              "rss-7287603c9d157614"
+            ],
+            [
+              "rss-c28e5e8876264bb5"
+            ],
+            [
+              "rss-42b638f7928c1db1"
+            ],
+            [
+              "rss-d15a61e7904dac8b"
+            ],
+            [
+              "rss-f1beba4c39da2e5d"
+            ],
+            [
+              "rss-e00134c5f345fca1"
+            ],
+            [
+              "rss-08f35f62f570709b"
+            ],
+            [
+              "rss-85f3ae74d277d813"
+            ],
+            [
+              "rss-aa8d53c89f073ac3",
+              "rss-9c9a4bd597c1af48"
+            ],
+            [
+              "rss-4138e7e2e069db83",
+              "rss-d9876bb4f9fb2cfc"
+            ],
+            [
+              "rss-1dc67fbc417bbcf2"
+            ],
+            [
+              "rss-5604044a0faa1a4d"
+            ],
+            [
+              "rss-4605be8fb2538f62"
+            ],
+            [
+              "rss-6258edcba6498744"
+            ],
+            [
+              "rss-0922673bc9727f31",
+              "rss-ba7d10a3de79ca0f"
+            ],
+            [
+              "rss-da051ac9f60956ad",
+              "rss-bb967a74946a2520"
+            ],
+            [
+              "rss-05580d85a6df482a"
+            ],
+            [
+              "rss-b87c3f3050c4f582"
+            ],
+            [
+              "rss-4e2204bedc5638f7"
+            ],
+            [
+              "rss-c997963e8c6acae0"
+            ],
+            [
+              "rss-5900f15e6ad4fa7a"
+            ],
+            [
+              "rss-8b9a40de97075a32",
+              "rss-c25930d09d9ccfd5"
+            ],
+            [
+              "rss-49b600a9e5022b78"
+            ],
+            [
+              "rss-b939da4a4196fc81",
+              "rss-77734197854b09a0"
+            ],
+            [
+              "rss-5f779268127a9f9b"
+            ],
+            [
+              "rss-cfbcef6770125810"
+            ],
+            [
+              "rss-37e10ca9f90130b9"
+            ],
+            [
+              "rss-00aa9805890dcd0c",
+              "rss-c26656cbac426a5d"
+            ]
+          ]
+        },
+        "previous": {
+          "true_positive": 10,
+          "false_positive": 3,
+          "false_negative": 3,
+          "story_count": 23,
+          "merged_stories": 3,
+          "fragmented_events": 3,
+          "stories": [
+            [
+              "rss-b2a41423b2cb627b"
+            ],
+            [
+              "rss-7287603c9d157614"
+            ],
+            [
+              "rss-c28e5e8876264bb5"
+            ],
+            [
+              "rss-42b638f7928c1db1"
+            ],
+            [
+              "rss-d15a61e7904dac8b"
+            ],
+            [
+              "rss-f1beba4c39da2e5d",
+              "rss-49b600a9e5022b78"
+            ],
+            [
+              "rss-e00134c5f345fca1"
+            ],
+            [
+              "rss-08f35f62f570709b"
+            ],
+            [
+              "rss-85f3ae74d277d813",
+              "rss-5f779268127a9f9b"
+            ],
+            [
+              "rss-aa8d53c89f073ac3",
+              "rss-9c9a4bd597c1af48"
+            ],
+            [
+              "rss-4138e7e2e069db83",
+              "rss-d9876bb4f9fb2cfc"
+            ],
+            [
+              "rss-1dc67fbc417bbcf2",
+              "rss-4605be8fb2538f62"
+            ],
+            [
+              "rss-5604044a0faa1a4d"
+            ],
+            [
+              "rss-6258edcba6498744",
+              "rss-05580d85a6df482a"
+            ],
+            [
+              "rss-0922673bc9727f31",
+              "rss-ba7d10a3de79ca0f"
+            ],
+            [
+              "rss-da051ac9f60956ad",
+              "rss-bb967a74946a2520"
+            ],
+            [
+              "rss-b87c3f3050c4f582",
+              "rss-c997963e8c6acae0"
+            ],
+            [
+              "rss-4e2204bedc5638f7"
+            ],
+            [
+              "rss-5900f15e6ad4fa7a",
+              "rss-37e10ca9f90130b9"
+            ],
+            [
+              "rss-8b9a40de97075a32",
+              "rss-c25930d09d9ccfd5"
+            ],
+            [
+              "rss-b939da4a4196fc81",
+              "rss-77734197854b09a0"
+            ],
+            [
+              "rss-cfbcef6770125810"
+            ],
+            [
+              "rss-00aa9805890dcd0c",
+              "rss-c26656cbac426a5d"
+            ]
+          ]
+        },
+        "pair_guarded": {
+          "true_positive": 10,
+          "false_positive": 2,
+          "false_negative": 3,
+          "story_count": 24,
+          "merged_stories": 2,
+          "fragmented_events": 3,
+          "stories": [
+            [
+              "rss-b2a41423b2cb627b"
+            ],
+            [
+              "rss-7287603c9d157614"
+            ],
+            [
+              "rss-c28e5e8876264bb5"
+            ],
+            [
+              "rss-42b638f7928c1db1"
+            ],
+            [
+              "rss-d15a61e7904dac8b"
+            ],
+            [
+              "rss-f1beba4c39da2e5d"
+            ],
+            [
+              "rss-e00134c5f345fca1"
+            ],
+            [
+              "rss-08f35f62f570709b"
+            ],
+            [
+              "rss-85f3ae74d277d813",
+              "rss-5f779268127a9f9b"
+            ],
+            [
+              "rss-aa8d53c89f073ac3",
+              "rss-9c9a4bd597c1af48"
+            ],
+            [
+              "rss-4138e7e2e069db83",
+              "rss-d9876bb4f9fb2cfc"
+            ],
+            [
+              "rss-1dc67fbc417bbcf2",
+              "rss-4605be8fb2538f62"
+            ],
+            [
+              "rss-5604044a0faa1a4d"
+            ],
+            [
+              "rss-6258edcba6498744",
+              "rss-05580d85a6df482a"
+            ],
+            [
+              "rss-0922673bc9727f31",
+              "rss-ba7d10a3de79ca0f"
+            ],
+            [
+              "rss-da051ac9f60956ad",
+              "rss-bb967a74946a2520"
+            ],
+            [
+              "rss-b87c3f3050c4f582",
+              "rss-c997963e8c6acae0"
+            ],
+            [
+              "rss-4e2204bedc5638f7"
+            ],
+            [
+              "rss-5900f15e6ad4fa7a",
+              "rss-37e10ca9f90130b9"
+            ],
+            [
+              "rss-8b9a40de97075a32",
+              "rss-c25930d09d9ccfd5"
+            ],
+            [
+              "rss-49b600a9e5022b78"
+            ],
+            [
+              "rss-b939da4a4196fc81",
+              "rss-77734197854b09a0"
+            ],
+            [
+              "rss-cfbcef6770125810"
+            ],
+            [
+              "rss-00aa9805890dcd0c",
+              "rss-c26656cbac426a5d"
+            ]
+          ]
+        },
+        "story_guarded": {
+          "true_positive": 10,
+          "false_positive": 2,
+          "false_negative": 3,
+          "story_count": 24,
+          "merged_stories": 2,
+          "fragmented_events": 3,
+          "stories": [
+            [
+              "rss-b2a41423b2cb627b"
+            ],
+            [
+              "rss-7287603c9d157614"
+            ],
+            [
+              "rss-c28e5e8876264bb5"
+            ],
+            [
+              "rss-42b638f7928c1db1"
+            ],
+            [
+              "rss-d15a61e7904dac8b"
+            ],
+            [
+              "rss-f1beba4c39da2e5d"
+            ],
+            [
+              "rss-e00134c5f345fca1"
+            ],
+            [
+              "rss-08f35f62f570709b"
+            ],
+            [
+              "rss-85f3ae74d277d813",
+              "rss-5f779268127a9f9b"
+            ],
+            [
+              "rss-aa8d53c89f073ac3",
+              "rss-9c9a4bd597c1af48"
+            ],
+            [
+              "rss-4138e7e2e069db83",
+              "rss-d9876bb4f9fb2cfc"
+            ],
+            [
+              "rss-1dc67fbc417bbcf2",
+              "rss-4605be8fb2538f62"
+            ],
+            [
+              "rss-5604044a0faa1a4d"
+            ],
+            [
+              "rss-6258edcba6498744",
+              "rss-05580d85a6df482a"
+            ],
+            [
+              "rss-0922673bc9727f31",
+              "rss-ba7d10a3de79ca0f"
+            ],
+            [
+              "rss-da051ac9f60956ad",
+              "rss-bb967a74946a2520"
+            ],
+            [
+              "rss-b87c3f3050c4f582",
+              "rss-c997963e8c6acae0"
+            ],
+            [
+              "rss-4e2204bedc5638f7"
+            ],
+            [
+              "rss-5900f15e6ad4fa7a",
+              "rss-37e10ca9f90130b9"
+            ],
+            [
+              "rss-8b9a40de97075a32",
+              "rss-c25930d09d9ccfd5"
+            ],
+            [
+              "rss-49b600a9e5022b78"
+            ],
+            [
+              "rss-b939da4a4196fc81",
+              "rss-77734197854b09a0"
+            ],
+            [
+              "rss-cfbcef6770125810"
+            ],
+            [
+              "rss-00aa9805890dcd0c",
+              "rss-c26656cbac426a5d"
+            ]
+          ]
+        }
+      },
+      "rejected_by_story_profile": [],
+      "removed_accepted_pairs": [
+        {
+          "left": "rss-f1beba4c39da2e5d",
+          "right": "rss-49b600a9e5022b78",
+          "same_event": false,
+          "object_conflict": null,
+          "profile_conflict": "public_action"
+        }
+      ]
+    },
+    "event_profile_stories": {
+      "article_count": 41,
+      "reference_events": 19,
+      "positive_pairs": 40,
+      "moscow_dates": [
+        "2026-12-04"
+      ],
+      "profiled_articles": 7,
+      "outcomes": {
+        "strict": {
+          "true_positive": 21,
+          "false_positive": 0,
+          "false_negative": 19,
+          "story_count": 27,
+          "merged_stories": 0,
+          "fragmented_events": 5,
+          "stories": [
+            [
+              "rss-a59c7c77954d6a1f"
+            ],
+            [
+              "rss-737049e39192d67c",
+              "rss-7f9d41f7af152e72"
+            ],
+            [
+              "rss-861ce6baeb1355d5",
+              "rss-53513b647422c723"
+            ],
+            [
+              "rss-d70148e05a2156e9"
+            ],
+            [
+              "rss-ecd5d1c49f89aea4"
+            ],
+            [
+              "rss-5205068e9b62a38d"
+            ],
+            [
+              "rss-7edcc46b0d0e7b47",
+              "rss-b378d6b3066684c2",
+              "rss-e83b7f3d2861c3a5",
+              "rss-578cbdb884030c62",
+              "rss-cef2d8cb92caaa76"
+            ],
+            [
+              "rss-bfdeed5938cd97c6"
+            ],
+            [
+              "rss-e5c51e344ced30ae"
+            ],
+            [
+              "rss-c0d34abcb572bb46",
+              "rss-c2dd698ee09018d2"
+            ],
+            [
+              "rss-7466f5a3405df460"
+            ],
+            [
+              "rss-9c004f898c79b9ce",
+              "rss-1f36171f9545972f"
+            ],
+            [
+              "rss-03424396a8864ee6"
+            ],
+            [
+              "rss-104dd3fdf31bd100"
+            ],
+            [
+              "rss-8b6492582023691e"
+            ],
+            [
+              "rss-dd532196e81443eb",
+              "rss-f0296a89058acb0f",
+              "rss-be0da305e844800f"
+            ],
+            [
+              "rss-f4ed7d07ef910be0"
+            ],
+            [
+              "rss-2dc51cfedc1e91e5"
+            ],
+            [
+              "rss-cdd08972043d48a7",
+              "rss-3afcfcec978a7f9b"
+            ],
+            [
+              "rss-752d69cfe29c319b"
+            ],
+            [
+              "rss-248afd42d0ea2501"
+            ],
+            [
+              "rss-0334baa3f7878a71",
+              "rss-5811982936970173"
+            ],
+            [
+              "rss-bbfa4c5ee31a1e16",
+              "rss-be33ebc90ae7ebaa"
+            ],
+            [
+              "rss-2b0036c97326df34"
+            ],
+            [
+              "rss-3a0c885b3b5579f1"
+            ],
+            [
+              "rss-8ab3a9b04b089934"
+            ],
+            [
+              "rss-e1a2e9ab4b09f29e",
+              "rss-7afd8df10dbe816c"
+            ]
+          ]
+        },
+        "previous": {
+          "true_positive": 36,
+          "false_positive": 9,
+          "false_negative": 4,
+          "story_count": 18,
+          "merged_stories": 4,
+          "fragmented_events": 3,
+          "stories": [
+            [
+              "rss-a59c7c77954d6a1f"
+            ],
+            [
+              "rss-737049e39192d67c",
+              "rss-7f9d41f7af152e72"
+            ],
+            [
+              "rss-861ce6baeb1355d5",
+              "rss-53513b647422c723"
+            ],
+            [
+              "rss-d70148e05a2156e9",
+              "rss-7edcc46b0d0e7b47",
+              "rss-b378d6b3066684c2",
+              "rss-e83b7f3d2861c3a5",
+              "rss-578cbdb884030c62",
+              "rss-7466f5a3405df460",
+              "rss-cef2d8cb92caaa76"
+            ],
+            [
+              "rss-ecd5d1c49f89aea4",
+              "rss-8ab3a9b04b089934"
+            ],
+            [
+              "rss-5205068e9b62a38d"
+            ],
+            [
+              "rss-bfdeed5938cd97c6",
+              "rss-3a0c885b3b5579f1"
+            ],
+            [
+              "rss-e5c51e344ced30ae",
+              "rss-03424396a8864ee6"
+            ],
+            [
+              "rss-c0d34abcb572bb46",
+              "rss-c2dd698ee09018d2"
+            ],
+            [
+              "rss-9c004f898c79b9ce",
+              "rss-1f36171f9545972f"
+            ],
+            [
+              "rss-104dd3fdf31bd100",
+              "rss-f4ed7d07ef910be0",
+              "rss-0334baa3f7878a71",
+              "rss-2b0036c97326df34",
+              "rss-5811982936970173"
+            ],
+            [
+              "rss-8b6492582023691e",
+              "rss-cdd08972043d48a7"
+            ],
+            [
+              "rss-dd532196e81443eb",
+              "rss-f0296a89058acb0f",
+              "rss-be0da305e844800f"
+            ],
+            [
+              "rss-2dc51cfedc1e91e5",
+              "rss-bbfa4c5ee31a1e16"
+            ],
+            [
+              "rss-752d69cfe29c319b",
+              "rss-248afd42d0ea2501"
+            ],
+            [
+              "rss-3afcfcec978a7f9b"
+            ],
+            [
+              "rss-e1a2e9ab4b09f29e",
+              "rss-7afd8df10dbe816c"
+            ],
+            [
+              "rss-be33ebc90ae7ebaa"
+            ]
+          ]
+        },
+        "pair_guarded": {
+          "true_positive": 36,
+          "false_positive": 8,
+          "false_negative": 4,
+          "story_count": 19,
+          "merged_stories": 3,
+          "fragmented_events": 3,
+          "stories": [
+            [
+              "rss-a59c7c77954d6a1f"
+            ],
+            [
+              "rss-737049e39192d67c",
+              "rss-7f9d41f7af152e72"
+            ],
+            [
+              "rss-861ce6baeb1355d5",
+              "rss-53513b647422c723"
+            ],
+            [
+              "rss-d70148e05a2156e9",
+              "rss-7edcc46b0d0e7b47",
+              "rss-b378d6b3066684c2",
+              "rss-e83b7f3d2861c3a5",
+              "rss-578cbdb884030c62",
+              "rss-7466f5a3405df460",
+              "rss-cef2d8cb92caaa76"
+            ],
+            [
+              "rss-ecd5d1c49f89aea4",
+              "rss-8ab3a9b04b089934"
+            ],
+            [
+              "rss-5205068e9b62a38d"
+            ],
+            [
+              "rss-bfdeed5938cd97c6",
+              "rss-3a0c885b3b5579f1"
+            ],
+            [
+              "rss-e5c51e344ced30ae"
+            ],
+            [
+              "rss-c0d34abcb572bb46",
+              "rss-c2dd698ee09018d2"
+            ],
+            [
+              "rss-9c004f898c79b9ce",
+              "rss-1f36171f9545972f"
+            ],
+            [
+              "rss-03424396a8864ee6"
+            ],
+            [
+              "rss-104dd3fdf31bd100",
+              "rss-f4ed7d07ef910be0",
+              "rss-0334baa3f7878a71",
+              "rss-2b0036c97326df34",
+              "rss-5811982936970173"
+            ],
+            [
+              "rss-8b6492582023691e",
+              "rss-cdd08972043d48a7"
+            ],
+            [
+              "rss-dd532196e81443eb",
+              "rss-f0296a89058acb0f",
+              "rss-be0da305e844800f"
+            ],
+            [
+              "rss-2dc51cfedc1e91e5",
+              "rss-bbfa4c5ee31a1e16"
+            ],
+            [
+              "rss-752d69cfe29c319b",
+              "rss-248afd42d0ea2501"
+            ],
+            [
+              "rss-3afcfcec978a7f9b"
+            ],
+            [
+              "rss-e1a2e9ab4b09f29e",
+              "rss-7afd8df10dbe816c"
+            ],
+            [
+              "rss-be33ebc90ae7ebaa"
+            ]
+          ]
+        },
+        "story_guarded": {
+          "true_positive": 36,
+          "false_positive": 8,
+          "false_negative": 4,
+          "story_count": 19,
+          "merged_stories": 3,
+          "fragmented_events": 3,
+          "stories": [
+            [
+              "rss-a59c7c77954d6a1f"
+            ],
+            [
+              "rss-737049e39192d67c",
+              "rss-7f9d41f7af152e72"
+            ],
+            [
+              "rss-861ce6baeb1355d5",
+              "rss-53513b647422c723"
+            ],
+            [
+              "rss-d70148e05a2156e9",
+              "rss-7edcc46b0d0e7b47",
+              "rss-b378d6b3066684c2",
+              "rss-e83b7f3d2861c3a5",
+              "rss-578cbdb884030c62",
+              "rss-7466f5a3405df460",
+              "rss-cef2d8cb92caaa76"
+            ],
+            [
+              "rss-ecd5d1c49f89aea4",
+              "rss-8ab3a9b04b089934"
+            ],
+            [
+              "rss-5205068e9b62a38d"
+            ],
+            [
+              "rss-bfdeed5938cd97c6",
+              "rss-3a0c885b3b5579f1"
+            ],
+            [
+              "rss-e5c51e344ced30ae"
+            ],
+            [
+              "rss-c0d34abcb572bb46",
+              "rss-c2dd698ee09018d2"
+            ],
+            [
+              "rss-9c004f898c79b9ce",
+              "rss-1f36171f9545972f"
+            ],
+            [
+              "rss-03424396a8864ee6"
+            ],
+            [
+              "rss-104dd3fdf31bd100",
+              "rss-f4ed7d07ef910be0",
+              "rss-0334baa3f7878a71",
+              "rss-2b0036c97326df34",
+              "rss-5811982936970173"
+            ],
+            [
+              "rss-8b6492582023691e",
+              "rss-cdd08972043d48a7"
+            ],
+            [
+              "rss-dd532196e81443eb",
+              "rss-f0296a89058acb0f",
+              "rss-be0da305e844800f"
+            ],
+            [
+              "rss-2dc51cfedc1e91e5",
+              "rss-bbfa4c5ee31a1e16"
+            ],
+            [
+              "rss-752d69cfe29c319b",
+              "rss-248afd42d0ea2501"
+            ],
+            [
+              "rss-3afcfcec978a7f9b"
+            ],
+            [
+              "rss-e1a2e9ab4b09f29e",
+              "rss-7afd8df10dbe816c"
+            ],
+            [
+              "rss-be33ebc90ae7ebaa"
+            ]
+          ]
+        }
+      },
+      "rejected_by_story_profile": [],
+      "removed_accepted_pairs": [
+        {
+          "left": "rss-e5c51e344ced30ae",
+          "right": "rss-03424396a8864ee6",
+          "same_event": false,
+          "object_conflict": null,
+          "profile_conflict": "forecast_region"
+        }
+      ]
+    }
+  }
+}
